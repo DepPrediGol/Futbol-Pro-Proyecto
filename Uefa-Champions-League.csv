@@ -1,112 +1,112 @@
 ﻿matchday,date,time,home_team,away_team,result,status
-1,08/09/2026,11:45,Club Brugge KV,Aston Villa,,
-1,08/09/2026,11:45,AEK Athen,LASK,,
-1,08/09/2026,14:00,Real Madrid,Inter,,
-1,08/09/2026,14:00,FC Porto,Manchester City,,
-1,08/09/2026,14:00,Borussia Dortmund,Villarreal CF,,
-1,08/09/2026,14:00,Lille OSC,Real Betis,,
-1,09/09/2026,11:45,FC Barcelona,Feyenoord,,
-1,09/09/2026,11:45,VfB Stuttgart,Viking FK,,
-1,09/09/2026,14:00,Liverpool FC,Atlético de Madrid,,
-1,09/09/2026,14:00,Paris Saint-Germain,Slovan Bratislava,,
-1,09/09/2026,14:00,SSC Napoli,Arsenal FC,,
-1,09/09/2026,14:00,Sporting CP,Galatasaray,,
-1,10/09/2026,11:45,Fenerbahçe,AS Roma,,
-1,10/09/2026,11:45,PSV Eindhoven,Shajtar Donetsk,,
-1,10/09/2026,14:00,Bayern Munich,FK Bodø/Glimt,,
-1,10/09/2026,14:00,Manchester United,Sabah FK,,
-1,10/09/2026,14:00,Como 1907,RB Leipzig,,
-1,10/09/2026,14:00,Slavia Praha,RC Lens,,
-2,13/10/2026,11:45,RC Lens,Sporting CP,,
-2,13/10/2026,11:45,Sabah FK,Slavia Praha,,
-2,13/10/2026,14:00,Inter,Club Brugge KV,,
-2,13/10/2026,14:00,Galatasaray,FC Barcelona,,
-2,13/10/2026,14:00,Atlético de Madrid,Manchester United,,
-2,13/10/2026,14:00,Arsenal FC,Lille OSC,,
-2,13/10/2026,14:00,Viking FK,Bayern Munich,,
-2,13/10/2026,14:00,RB Leipzig,PSV Eindhoven,,
-2,13/10/2026,14:00,Villarreal CF,SSC Napoli,,
-2,14/10/2026,11:45,LASK,Liverpool FC,,
-2,14/10/2026,11:45,Feyenoord,Como 1907,,
-2,14/10/2026,14:00,AS Roma,Real Madrid,,
-2,14/10/2026,14:00,Manchester City,Paris Saint-Germain,,
-2,14/10/2026,14:00,FK Bodø/Glimt,Borussia Dortmund,,
-2,14/10/2026,14:00,Aston Villa,Fenerbahçe,,
-2,14/10/2026,14:00,Real Betis,FC Porto,,
-2,14/10/2026,14:00,Shajtar Donetsk,AEK Athen,,
-2,14/10/2026,14:00,Slovan Bratislava,VfB Stuttgart,,
-3,20/10/2026,11:45,Sabah FK,Borussia Dortmund,,
-3,20/10/2026,11:45,Fenerbahçe,Slavia Praha,,
-3,20/10/2026,14:00,Manchester City,AEK Athen,,
-3,20/10/2026,14:00,VfB Stuttgart,Atlético de Madrid,,
-3,20/10/2026,14:00,Liverpool FC,Villarreal CF,,
-3,20/10/2026,14:00,AS Roma,Slovan Bratislava,,
-3,20/10/2026,14:00,FC Porto,PSV Eindhoven,,
-3,20/10/2026,14:00,SSC Napoli,FK Bodø/Glimt,,
-3,20/10/2026,14:00,Paris Saint-Germain,FC Barcelona,,
-3,21/10/2026,11:45,Como 1907,Manchester United,,
-3,21/10/2026,11:45,Lille OSC,Galatasaray,,
-3,21/10/2026,14:00,Real Madrid,RB Leipzig,,
-3,21/10/2026,14:00,Inter,Shajtar Donetsk,,
-3,21/10/2026,14:00,Bayern Munich,Arsenal FC,,
-3,21/10/2026,14:00,Club Brugge KV,RC Lens,,
-3,21/10/2026,14:00,Aston Villa,Viking FK,,
-3,21/10/2026,14:00,Sporting CP,LASK,,
-3,21/10/2026,14:00,Real Betis,Feyenoord,,
-4,03/11/2026,11:45,Shajtar Donetsk,Sporting CP,,
-4,03/11/2026,11:45,Galatasaray,VfB Stuttgart,,
-4,03/11/2026,14:00,Feyenoord,Inter,,
-4,03/11/2026,14:00,FC Barcelona,Aston Villa,,
-4,03/11/2026,14:00,Atlético de Madrid,Bayern Munich,,
-4,03/11/2026,14:00,Villarreal CF,Paris Saint-Germain,,
-4,03/11/2026,14:00,Manchester United,AS Roma,,
-4,03/11/2026,14:00,FK Bodø/Glimt,Lille OSC,,
-4,03/11/2026,14:00,LASK,Slovan Bratislava,,
-4,04/11/2026,11:45,AEK Athen,Real Madrid,,
-4,04/11/2026,11:45,Fenerbahçe,Liverpool FC,,
-4,04/11/2026,14:00,RB Leipzig,Manchester City,,
-4,04/11/2026,14:00,Slavia Praha,Arsenal FC,,
-4,04/11/2026,14:00,PSV Eindhoven,Club Brugge KV,,
-4,04/11/2026,14:00,Borussia Dortmund,Real Betis,,
-4,04/11/2026,14:00,FC Porto,SSC Napoli,,
-4,04/11/2026,14:00,RC Lens,Como 1907,,
-4,04/11/2026,14:00,Viking FK,Sabah FK,,
-5,24/11/2026,11:45,Galatasaray,Aston Villa,,
-5,24/11/2026,11:45,FK Bodø/Glimt,LASK,,
-5,24/11/2026,14:00,Real Madrid,PSV Eindhoven,,
-5,24/11/2026,14:00,Manchester City,SSC Napoli,,
-5,24/11/2026,14:00,Arsenal FC,Borussia Dortmund,,
-5,24/11/2026,14:00,Feyenoord,FC Porto,,
-5,24/11/2026,14:00,Slovan Bratislava,Real Betis,,
-5,24/11/2026,14:00,RB Leipzig,RC Lens,,
-5,24/11/2026,14:00,Como 1907,AEK Athen,,
-5,25/11/2026,11:45,Sabah FK,FC Barcelona,,
-5,25/11/2026,11:45,Slavia Praha,Villarreal CF,,
-5,25/11/2026,14:00,Inter,VfB Stuttgart,,
-5,25/11/2026,14:00,Atlético de Madrid,Viking FK,,
-5,25/11/2026,14:00,Paris Saint-Germain,AS Roma,,
-5,25/11/2026,14:00,Club Brugge KV,Liverpool FC,,
-5,25/11/2026,14:00,Lille OSC,Bayern Munich,,
-5,25/11/2026,14:00,Sporting CP,Manchester United,,
-5,25/11/2026,14:00,Shajtar Donetsk,Fenerbahçe,,
-6,08/12/2026,11:45,Villarreal CF,Sabah FK,,
-6,08/12/2026,11:45,Viking FK,Feyenoord,,
-6,08/12/2026,14:00,FC Barcelona,Manchester City,,
-6,08/12/2026,14:00,Aston Villa,Paris Saint-Germain,,
-6,08/12/2026,14:00,Bayern Munich,Slavia Praha,,
-6,08/12/2026,14:00,SSC Napoli,Club Brugge KV,,
-6,08/12/2026,14:00,AS Roma,Sporting CP,,
-6,08/12/2026,14:00,Manchester United,RB Leipzig,,
-6,08/12/2026,14:00,AEK Athen,Galatasaray,,
-6,09/12/2026,11:45,Real Betis,Como 1907,,
-6,09/12/2026,11:45,Slovan Bratislava,Shajtar Donetsk,,
-6,09/12/2026,14:00,Arsenal FC,Real Madrid,,
-6,09/12/2026,14:00,Borussia Dortmund,Inter,,
-6,09/12/2026,14:00,PSV Eindhoven,Atlético de Madrid,,
-6,09/12/2026,14:00,Liverpool FC,FC Porto,,
-6,09/12/2026,14:00,RC Lens,FK Bodø/Glimt,,
-6,09/12/2026,14:00,LASK,Fenerbahçe,,
-6,09/12/2026,14:00,VfB Stuttgart,Lille OSC,,
+1,08/09/2026,03:00,Club Brugge KV,Aston Villa,2-3,Final
+1,08/09/2026,03:00,AEK Athen,LASK,1-0,Final
+1,08/09/2026,03:00,Real Madrid,Inter,2-1,Final
+1,08/09/2026,03:00,FC Porto,Manchester City,0-2,Final
+1,08/09/2026,03:00,Borussia Dortmund,Villarreal CF,3-2,Final
+1,08/09/2026,03:00,Lille OSC,Real Betis,2-3,Final
+1,09/09/2026,03:00,FC Barcelona,Feyenoord,5-1,Final
+1,09/09/2026,03:00,VfB Stuttgart,Viking FK,3-1,Final
+1,09/09/2026,03:00,Liverpool FC,Atlético de Madrid,2-1,Final
+1,09/09/2026,03:00,Paris Saint-Germain,Slovan Bratislava,6-1,Final
+1,09/09/2026,03:00,SSC Napoli,Arsenal FC,0-1,Final
+1,09/09/2026,03:00,Sporting CP,Galatasaray,3-1,Final
+1,10/09/2026,03:00,Fenerbahçe,AS Roma,1-1,Final
+1,10/09/2026,03:00,PSV Eindhoven,Shajtar Donetsk,1-1,Final
+1,10/09/2026,03:00,Bayern Munich,FK Bodø/Glimt,5-0,Final
+1,10/09/2026,03:00,Manchester United,Sabah FK,4-0,Final
+1,10/09/2026,03:00,Como 1907,RB Leipzig,4-1,Final
+1,10/09/2026,03:00,Slavia Praha,RC Lens,2-3,Final
+2,13/10/2026,03:00,RC Lens,Sporting CP,0-2,Final
+2,13/10/2026,03:00,Sabah FK,Slavia Praha,2-0,Final
+2,13/10/2026,03:00,Inter,Club Brugge KV,3-4,Final
+2,13/10/2026,03:00,Galatasaray,FC Barcelona,1-4,Final
+2,13/10/2026,03:00,Atlético de Madrid,Manchester United,2-0,Final
+2,13/10/2026,03:00,Arsenal FC,Lille OSC,3-0,Final
+2,13/10/2026,03:00,Viking FK,Bayern Munich,3-3,Final
+2,13/10/2026,03:00,RB Leipzig,PSV Eindhoven,1-0,Final
+2,13/10/2026,03:00,Villarreal CF,SSC Napoli,3-1,Final
+2,14/10/2026,03:00,LASK,Liverpool FC,3-6,Final
+2,14/10/2026,03:00,Feyenoord,Como 1907,3-2,Final
+2,14/10/2026,03:00,AS Roma,Real Madrid,3-4,Final
+2,14/10/2026,03:00,Manchester City,Paris Saint-Germain,2-4,Final
+2,14/10/2026,03:00,FK Bodø/Glimt,Borussia Dortmund,1-0,Final
+2,14/10/2026,03:00,Aston Villa,Fenerbahçe,6-0,Final
+2,14/10/2026,03:00,Real Betis,FC Porto,3-2,Final
+2,14/10/2026,03:00,Shajtar Donetsk,AEK Athen,3-1,Final
+2,14/10/2026,03:00,Slovan Bratislava,VfB Stuttgart,0-3,Final
+3,20/10/2026,03:00,Sabah FK,Borussia Dortmund,1-2,Final
+3,20/10/2026,03:00,Fenerbahçe,Slavia Praha,2-2,Final
+3,20/10/2026,03:00,Manchester City,AEK Athen,5-1,Final
+3,20/10/2026,03:00,VfB Stuttgart,Atlético de Madrid,1-1,Final
+3,20/10/2026,03:00,Liverpool FC,Villarreal CF,4-3,Final
+3,20/10/2026,03:00,AS Roma,Slovan Bratislava,4-0,Final
+3,20/10/2026,03:00,FC Porto,PSV Eindhoven,0-1,Final
+3,20/10/2026,03:00,SSC Napoli,FK Bodø/Glimt,4-3,Final
+3,20/10/2026,03:00,Paris Saint-Germain,FC Barcelona,4-2,Final
+3,21/10/2026,03:00,Como 1907,Manchester United,4-1,Final
+3,21/10/2026,03:00,Lille OSC,Galatasaray,2-4,Final
+3,21/10/2026,03:00,Real Madrid,RB Leipzig,4-1,Final
+3,21/10/2026,03:00,Inter,Shajtar Donetsk,1-0,Final
+3,21/10/2026,03:00,Bayern Munich,Arsenal FC,2-2,Final
+3,21/10/2026,03:00,Club Brugge KV,RC Lens,3-0,Final
+3,21/10/2026,03:00,Aston Villa,Viking FK,3-1,Final
+3,21/10/2026,03:00,Sporting CP,LASK,2-3,Final
+3,21/10/2026,03:00,Real Betis,Feyenoord,1-0,Final
+4,03/11/2026,03:00,Shajtar Donetsk,Sporting CP,0-1,Final
+4,03/11/2026,03:00,Galatasaray,VfB Stuttgart,2-0,Final
+4,03/11/2026,03:00,Feyenoord,Inter,0-3,Final
+4,03/11/2026,03:00,FC Barcelona,Aston Villa,3-0,Final
+4,03/11/2026,03:00,Atlético de Madrid,Bayern Munich,0-2,Final
+4,03/11/2026,03:00,Villarreal CF,Paris Saint-Germain,0-6,Final
+4,03/11/2026,03:00,Manchester United,AS Roma,3-2,Final
+4,03/11/2026,03:00,FK Bodø/Glimt,Lille OSC,0-0,Final
+4,03/11/2026,03:00,LASK,Slovan Bratislava,4-0,Final
+4,04/11/2026,03:00,AEK Athen,Real Madrid,2-3,Final
+4,04/11/2026,03:00,Fenerbahçe,Liverpool FC,3-2,Final
+4,04/11/2026,03:00,RB Leipzig,Manchester City,2-3,Final
+4,04/11/2026,03:00,Slavia Praha,Arsenal FC,1-2,Final
+4,04/11/2026,03:00,PSV Eindhoven,Club Brugge KV,1-2,Final
+4,04/11/2026,03:00,Borussia Dortmund,Real Betis,2-1,Final
+4,04/11/2026,03:00,FC Porto,SSC Napoli,4-1,Final
+4,04/11/2026,03:00,RC Lens,Como 1907,1-9,Final
+4,04/11/2026,03:00,Viking FK,Sabah FK,4-1,Final
+5,24/11/2026,03:00,Galatasaray,Aston Villa,1-0,Final
+5,24/11/2026,03:00,FK Bodø/Glimt,LASK,1-0,Final
+5,24/11/2026,03:00,Real Madrid,PSV Eindhoven,5-1,Final
+5,24/11/2026,03:00,Manchester City,SSC Napoli,2-2,Final
+5,24/11/2026,03:00,Arsenal FC,Borussia Dortmund,1-1,Final
+5,24/11/2026,03:00,Feyenoord,FC Porto,0-1,Final
+5,24/11/2026,03:00,Slovan Bratislava,Real Betis,0-2,Final
+5,24/11/2026,03:00,RB Leipzig,RC Lens,3-1,Final
+5,24/11/2026,03:00,Como 1907,AEK Athen,1-0,Final
+5,25/11/2026,03:00,Sabah FK,FC Barcelona,1-4,Final
+5,25/11/2026,03:00,Slavia Praha,Villarreal CF,0-1,Final
+5,25/11/2026,03:00,Inter,VfB Stuttgart,2-0,Final
+5,25/11/2026,03:00,Atlético de Madrid,Viking FK,2-0,Final
+5,25/11/2026,03:00,Paris Saint-Germain,AS Roma,2-2,Final
+5,25/11/2026,03:00,Club Brugge KV,Liverpool FC,0-3,Final
+5,25/11/2026,03:00,Lille OSC,Bayern Munich,2-1,Final
+5,25/11/2026,03:00,Sporting CP,Manchester United,2-2,Final
+5,25/11/2026,03:00,Shajtar Donetsk,Fenerbahçe,0-1,Final
+6,08/12/2026,03:00,Villarreal CF,Sabah FK,4-2,Final
+6,08/12/2026,03:00,Viking FK,Feyenoord,3-2,Final
+6,08/12/2026,03:00,FC Barcelona,Manchester City,2-1,Final
+6,08/12/2026,03:00,Aston Villa,Paris Saint-Germain,1-1,Final
+6,08/12/2026,03:00,Bayern Munich,Slavia Praha,3-5,Final
+6,08/12/2026,03:00,SSC Napoli,Club Brugge KV,2-1,Final
+6,08/12/2026,03:00,AS Roma,Sporting CP,0-0,Final
+6,08/12/2026,03:00,Manchester United,RB Leipzig,1-1,Final
+6,08/12/2026,03:00,AEK Athen,Galatasaray,3-3,Final
+6,09/12/2026,03:00,Real Betis,Como 1907,0-0,Final
+6,09/12/2026,03:00,Slovan Bratislava,Shajtar Donetsk,0-3,Final
+6,09/12/2026,03:00,Arsenal FC,Real Madrid,2-4,Final
+6,09/12/2026,03:00,Borussia Dortmund,Inter,2-1,Final
+6,09/12/2026,03:00,PSV Eindhoven,Atlético de Madrid,1-1,Final
+6,09/12/2026,03:00,Liverpool FC,FC Porto,1-2,Final
+6,09/12/2026,03:00,RC Lens,FK Bodø/Glimt,4-0,Final
+6,09/12/2026,03:00,LASK,Fenerbahçe,2-2,Final
+6,09/12/2026,03:00,VfB Stuttgart,Lille OSC,0-1,Final
 7,19/01/2027,11:45,FK Bodø/Glimt,Atlético de Madrid,,
 7,19/01/2027,11:45,Galatasaray,Feyenoord,,
 7,19/01/2027,14:00,Real Madrid,LASK,,

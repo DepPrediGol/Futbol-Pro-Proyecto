@@ -14,7 +14,7 @@
 2,21/03/2026,03:00,Meizhou Hakka,Suzhou Dongwu,1-2,Final
 2,21/03/2026,03:00,Nanjing City,Yanbian Longding,0-0,Final
 2,21/03/2026,03:00,Shijiazhuang Gongfu FC,Changchun Yatai,1-0,Final
-2,27/09/2026,06:00,Shaanxi Union,Dalian K'un City,,
+2,27/09/2026,03:00,Shaanxi Union,Dalian K'un City,3-0,Final
 3,04/04/2026,03:00,Dalian K'un City,Jiangxi Dingnan United,1-1,Final
 3,04/04/2026,03:00,Ningbo Professional,Wuxi Wugou,2-3,Final
 3,04/04/2026,03:00,Shenzhen Juniors,Yanbian Longding,1-0,Final
@@ -109,8 +109,8 @@
 14,11/07/2026,03:00,Guangdong GZ-Power,Shijiazhuang Gongfu FC,2-0,Final
 14,12/07/2026,03:00,Shenzhen Juniors,Jiangxi Dingnan United,3-3,Final
 14,13/07/2026,03:00,Ningbo Professional,Foshan Nanshi,1-0,Final
-14,26/09/2026,06:00,Wuxi Wugou,Guangxi Hengchen,,
-14,26/09/2026,06:30,Nantong Zhiyun,Changchun Yatai,,
+14,25/09/2026,03:00,Wuxi Wugou,Guangxi Hengchen,0-1,Final
+14,26/09/2026,03:00,Nantong Zhiyun,Changchun Yatai,2-0,Final
 15,17/07/2026,03:00,Changchun Yatai,Wuxi Wugou,1-5,Final
 15,17/07/2026,03:00,Suzhou Dongwu,Shenzhen Juniors,0-0,Final
 15,17/07/2026,03:00,Foshan Nanshi,Nantong Zhiyun,1-2,Final
@@ -142,7 +142,7 @@
 18,08/08/2026,03:00,Jiangxi Dingnan United,Dalian K'un City,2-1,Final
 18,09/08/2026,03:00,Yanbian Longding,Shenzhen Juniors,0-1,Final
 18,09/08/2026,03:00,Guangdong GZ-Power,Guangxi Hengchen,2-0,Final
-18,29/09/2026,06:00,Wuxi Wugou,Ningbo Professional,,
+18,29/09/2026,03:00,Wuxi Wugou,Ningbo Professional,1-0,Final
 19,14/08/2026,03:00,Shaanxi Union,Changchun Yatai,2-1,Final
 19,15/08/2026,03:00,Yanbian Longding,Dalian K'un City,3-1,Final
 19,15/08/2026,03:00,Wuxi Wugou,Guangdong GZ-Power,0-3,Final
@@ -167,75 +167,75 @@
 21,30/08/2026,03:00,Dalian K'un City,Nantong Zhiyun,3-2,Final
 21,30/08/2026,03:00,Ningbo Professional,Meizhou Hakka,1-1,Final
 21,30/08/2026,03:00,Guangdong GZ-Power,Changchun Yatai,3-0,Final
-22,05/09/2026,06:00,Changchun Yatai,Ningbo Professional,,
-22,05/09/2026,06:00,Shaanxi Union,Jiangxi Dingnan United,,
-22,05/09/2026,06:00,Wuxi Wugou,Yanbian Longding,,
-22,05/09/2026,06:30,Foshan Nanshi,Dalian K'un City,,
-22,05/09/2026,06:30,Nantong Zhiyun,Guangdong GZ-Power,,
-22,06/09/2026,06:00,Shenzhen Juniors,Meizhou Hakka,,
-22,06/09/2026,06:00,Suzhou Dongwu,Nanjing City,,
-22,06/09/2026,06:30,Guangxi Hengchen,Shijiazhuang Gongfu FC,,
-23,12/09/2026,06:00,Changchun Yatai,Jiangxi Dingnan United,,
-23,12/09/2026,06:00,Ningbo Professional,Shaanxi Union,,
-23,12/09/2026,06:00,Suzhou Dongwu,Foshan Nanshi,,
-23,12/09/2026,06:30,Guangdong GZ-Power,Dalian K'un City,,
-23,12/09/2026,06:30,Guangxi Hengchen,Yanbian Longding,,
-23,13/09/2026,06:00,Wuxi Wugou,Nantong Zhiyun,,
-23,13/09/2026,06:30,Meizhou Hakka,Nanjing City,,
-23,13/09/2026,06:30,Shijiazhuang Gongfu FC,Shenzhen Juniors,,
-24,18/09/2026,05:00,Yanbian Longding,Guangdong GZ-Power,,
-24,18/09/2026,06:00,Dalian K'un City,Ningbo Professional,,
-24,18/09/2026,06:30,Nantong Zhiyun,Guangxi Hengchen,,
-24,19/09/2026,06:00,Shaanxi Union,Suzhou Dongwu,,
-24,19/09/2026,06:00,Shenzhen Juniors,Changchun Yatai,,
-24,19/09/2026,06:30,Jiangxi Dingnan United,Foshan Nanshi,,
-24,19/09/2026,06:30,Meizhou Hakka,Shijiazhuang Gongfu FC,,
-24,19/09/2026,06:30,Nanjing City,Wuxi Wugou,,
-25,06/10/2026,06:00,Changchun Yatai,Yanbian Longding,,
-25,06/10/2026,06:00,Wuxi Wugou,Suzhou Dongwu,,
-25,06/10/2026,06:30,Jiangxi Dingnan United,Meizhou Hakka,,
-25,06/10/2026,06:30,Nantong Zhiyun,Ningbo Professional,,
-25,06/10/2026,06:30,Shijiazhuang Gongfu FC,Dalian K'un City,,
-25,07/10/2026,06:00,Shenzhen Juniors,Guangdong GZ-Power,,
-25,07/10/2026,06:30,Foshan Nanshi,Guangxi Hengchen,,
-25,07/10/2026,06:30,Nanjing City,Shaanxi Union,,
-26,10/10/2026,06:00,Dalian K'un City,Changchun Yatai,,
-26,10/10/2026,06:00,Suzhou Dongwu,Shijiazhuang Gongfu FC,,
-26,10/10/2026,06:30,Meizhou Hakka,Wuxi Wugou,,
-26,11/10/2026,02:00,Yanbian Longding,Nantong Zhiyun,,
-26,11/10/2026,06:00,Ningbo Professional,Nanjing City,,
-26,11/10/2026,06:00,Shaanxi Union,Foshan Nanshi,,
-26,11/10/2026,06:30,Guangdong GZ-Power,Jiangxi Dingnan United,,
-26,11/10/2026,06:30,Guangxi Hengchen,Shenzhen Juniors,,
-27,17/10/2026,02:00,Yanbian Longding,Foshan Nanshi,,
-27,17/10/2026,06:00,Ningbo Professional,Suzhou Dongwu,,
-27,17/10/2026,06:00,Shenzhen Juniors,Dalian K'un City,,
-27,17/10/2026,06:00,Wuxi Wugou,Jiangxi Dingnan United,,
-27,17/10/2026,06:30,Guangxi Hengchen,Changchun Yatai,,
-27,18/10/2026,06:00,Shaanxi Union,Guangdong GZ-Power,,
-27,18/10/2026,06:30,Meizhou Hakka,Nantong Zhiyun,,
-27,18/10/2026,06:30,Nanjing City,Shijiazhuang Gongfu FC,,
-28,24/10/2026,02:00,Dalian K'un City,Guangxi Hengchen,,
-28,24/10/2026,02:30,Changchun Yatai,Meizhou Hakka,,
-28,24/10/2026,06:30,Foshan Nanshi,Nanjing City,,
-28,24/10/2026,06:30,Nantong Zhiyun,Shenzhen Juniors,,
-28,24/10/2026,06:30,Shijiazhuang Gongfu FC,Ningbo Professional,,
-28,25/10/2026,05:00,Wuxi Wugou,Shaanxi Union,,
-28,25/10/2026,05:30,Jiangxi Dingnan United,Yanbian Longding,,
-28,25/10/2026,05:30,Guangdong GZ-Power,Suzhou Dongwu,,
-29,31/10/2026,00:30,Changchun Yatai,Nantong Zhiyun,,
-29,31/10/2026,00:30,Jiangxi Dingnan United,Shenzhen Juniors,,
-29,31/10/2026,00:30,Foshan Nanshi,Ningbo Professional,,
-29,31/10/2026,00:30,Guangxi Hengchen,Wuxi Wugou,,
-29,31/10/2026,00:30,Meizhou Hakka,Shaanxi Union,,
-29,31/10/2026,00:30,Nanjing City,Dalian K'un City,,
-29,31/10/2026,00:30,Shijiazhuang Gongfu FC,Guangdong GZ-Power,,
-29,31/10/2026,00:30,Suzhou Dongwu,Yanbian Longding,,
-30,07/11/2026,00:30,Dalian K'un City,Meizhou Hakka,,
-30,07/11/2026,00:30,Guangdong GZ-Power,Nanjing City,,
-30,07/11/2026,00:30,Nantong Zhiyun,Foshan Nanshi,,
-30,07/11/2026,00:30,Ningbo Professional,Jiangxi Dingnan United,,
-30,07/11/2026,00:30,Shaanxi Union,Guangxi Hengchen,,
-30,07/11/2026,00:30,Shenzhen Juniors,Suzhou Dongwu,,
-30,07/11/2026,00:30,Wuxi Wugou,Changchun Yatai,,
-30,07/11/2026,00:30,Yanbian Longding,Shijiazhuang Gongfu FC,,
+22,05/09/2026,03:00,Shaanxi Union,Jiangxi Dingnan United,2-1,Final
+22,05/09/2026,03:00,Changchun Yatai,Ningbo Professional,2-0,Final
+22,05/09/2026,03:00,Wuxi Wugou,Yanbian Longding,2-0,Final
+22,05/09/2026,03:00,Foshan Nanshi,Dalian K'un City,0-0,Final
+22,05/09/2026,03:00,Nantong Zhiyun,Guangdong GZ-Power,1-1,Final
+22,06/09/2026,03:00,Shenzhen Juniors,Meizhou Hakka,5-1,Final
+22,06/09/2026,03:00,Suzhou Dongwu,Nanjing City,2-0,Final
+22,06/09/2026,03:00,Guangxi Hengchen,Shijiazhuang Gongfu FC,0-1,Final
+23,12/09/2026,03:00,Changchun Yatai,Jiangxi Dingnan United,1-0,Final
+23,12/09/2026,03:00,Ningbo Professional,Shaanxi Union,1-0,Final
+23,12/09/2026,03:00,Suzhou Dongwu,Foshan Nanshi,3-2,Final
+23,12/09/2026,03:00,Guangdong GZ-Power,Dalian K'un City,1-1,Final
+23,12/09/2026,03:00,Guangxi Hengchen,Yanbian Longding,2-1,Final
+23,13/09/2026,03:00,Wuxi Wugou,Nantong Zhiyun,1-3,Final
+23,13/09/2026,03:00,Meizhou Hakka,Nanjing City,2-1,Final
+23,13/09/2026,03:00,Shijiazhuang Gongfu FC,Shenzhen Juniors,0-0,Final
+24,18/09/2026,03:00,Yanbian Longding,Guangdong GZ-Power,1-2,Final
+24,18/09/2026,03:00,Dalian K'un City,Ningbo Professional,1-0,Final
+24,18/09/2026,03:00,Nantong Zhiyun,Guangxi Hengchen,0-1,Final
+24,19/09/2026,03:00,Shaanxi Union,Suzhou Dongwu,2-2,Final
+24,19/09/2026,03:00,Shenzhen Juniors,Changchun Yatai,1-1,Final
+24,19/09/2026,03:00,Jiangxi Dingnan United,Foshan Nanshi,1-1,Final
+24,19/09/2026,03:00,Meizhou Hakka,Shijiazhuang Gongfu FC,1-3,Final
+24,19/09/2026,03:00,Nanjing City,Wuxi Wugou,0-3,Final
+25,06/10/2026,03:00,Changchun Yatai,Yanbian Longding,1-1,Final
+25,06/10/2026,03:00,Wuxi Wugou,Suzhou Dongwu,2-2,Final
+25,06/10/2026,03:00,Jiangxi Dingnan United,Meizhou Hakka,0-0,Final
+25,06/10/2026,03:00,Nantong Zhiyun,Ningbo Professional,1-0,Final
+25,06/10/2026,03:00,Shijiazhuang Gongfu FC,Dalian K'un City,1-0,Final
+25,07/10/2026,03:00,Shenzhen Juniors,Guangdong GZ-Power,1-4,Final
+25,07/10/2026,03:00,Foshan Nanshi,Guangxi Hengchen,1-0,Final
+25,07/10/2026,03:00,Nanjing City,Shaanxi Union,1-4,Final
+26,10/10/2026,03:00,Dalian K'un City,Changchun Yatai,1-1,Final
+26,10/10/2026,03:00,Suzhou Dongwu,Shijiazhuang Gongfu FC,0-0,Final
+26,10/10/2026,03:00,Meizhou Hakka,Wuxi Wugou,0-3,Final
+26,11/10/2026,03:00,Yanbian Longding,Nantong Zhiyun,0-1,Final
+26,11/10/2026,03:00,Shaanxi Union,Foshan Nanshi,5-1,Final
+26,11/10/2026,03:00,Ningbo Professional,Nanjing City,0-0,Final
+26,11/10/2026,03:00,Guangxi Hengchen,Shenzhen Juniors,1-1,Final
+26,11/10/2026,03:00,Guangdong GZ-Power,Jiangxi Dingnan United,3-1,Final
+27,17/10/2026,03:00,Yanbian Longding,Foshan Nanshi,5-0,Final
+27,17/10/2026,03:00,Ningbo Professional,Suzhou Dongwu,1-1,Final
+27,17/10/2026,03:00,Shenzhen Juniors,Dalian K'un City,1-1,Final
+27,17/10/2026,03:00,Wuxi Wugou,Jiangxi Dingnan United,0-2,Final
+27,17/10/2026,03:00,Guangxi Hengchen,Changchun Yatai,2-2,Final
+27,18/10/2026,03:00,Shaanxi Union,Guangdong GZ-Power,4-0,Final
+27,18/10/2026,03:00,Meizhou Hakka,Nantong Zhiyun,0-1,Final
+27,18/10/2026,03:00,Nanjing City,Shijiazhuang Gongfu FC,1-0,Final
+28,24/10/2026,03:00,Dalian K'un City,Guangxi Hengchen,3-2,Final
+28,24/10/2026,03:00,Changchun Yatai,Meizhou Hakka,4-1,Final
+28,24/10/2026,03:00,Foshan Nanshi,Nanjing City,2-5,Final
+28,24/10/2026,03:00,Nantong Zhiyun,Shenzhen Juniors,1-0,Final
+28,24/10/2026,03:00,Shijiazhuang Gongfu FC,Ningbo Professional,3-2,Final
+28,25/10/2026,03:00,Wuxi Wugou,Shaanxi Union,2-0,Final
+28,25/10/2026,03:00,Jiangxi Dingnan United,Yanbian Longding,1-2,Final
+28,25/10/2026,03:00,Guangdong GZ-Power,Suzhou Dongwu,1-1,Final
+29,31/10/2026,03:00,Changchun Yatai,Nantong Zhiyun,1-0,Final
+29,31/10/2026,03:00,Jiangxi Dingnan United,Shenzhen Juniors,0-0,Final
+29,31/10/2026,03:00,Foshan Nanshi,Ningbo Professional,1-4,Final
+29,31/10/2026,03:00,Guangxi Hengchen,Wuxi Wugou,1-2,Final
+29,31/10/2026,03:00,Meizhou Hakka,Shaanxi Union,0-2,Final
+29,31/10/2026,03:00,Nanjing City,Dalian K'un City,2-0,Final
+29,31/10/2026,03:00,Shijiazhuang Gongfu FC,Guangdong GZ-Power,1-1,Final
+29,31/10/2026,03:00,Suzhou Dongwu,Yanbian Longding,0-1,Final
+30,07/11/2026,03:00,Dalian K'un City,Meizhou Hakka,3-0,Final
+30,07/11/2026,03:00,Guangdong GZ-Power,Nanjing City,1-3,Final
+30,07/11/2026,03:00,Nantong Zhiyun,Foshan Nanshi,3-1,Final
+30,07/11/2026,03:00,Ningbo Professional,Jiangxi Dingnan United,2-1,Final
+30,07/11/2026,03:00,Shaanxi Union,Guangxi Hengchen,4-0,Final
+30,07/11/2026,03:00,Shenzhen Juniors,Suzhou Dongwu,1-4,Final
+30,07/11/2026,03:00,Wuxi Wugou,Changchun Yatai,1-1,Final
+30,07/11/2026,03:00,Yanbian Longding,Shijiazhuang Gongfu FC,1-1,Final

@@ -1,241 +1,226 @@
 ﻿matchday,date,time,home_team,away_team,result,status
-1,24/07/2026,03:00,Belgrano de Córdoba,Rosario Central,2-1,Final
-1,24/07/2026,03:00,Sarmiento de Junín,Argentinos Juniors,2-3,Final
-1,24/07/2026,03:00,Defensa y Justicia,Aldosivi,1-1,Final
-1,24/07/2026,03:00,Gimnasia de Mendoza,Central Córdoba SdE,1-0,Final
-1,25/07/2026,03:00,Racing Club,Gimnasia de La Plata,2-1,Final
-1,25/07/2026,03:00,Vélez Sarsfield,Instituto de Córdoba,1-0,Final
-1,25/07/2026,03:00,Huracán,Banfield,1-0,Final
-1,25/07/2026,03:00,Platense,Unión de Santa Fe,2-2,Final
-1,25/07/2026,03:00,Estudiantes de Río Cuarto,Tigre,1-0,Final
-1,25/07/2026,03:00,Newell's Old Boys,Talleres de Córdoba,1-0,Final
-1,26/07/2026,03:00,River Plate,Barracas Central,0-1,Final
-1,26/07/2026,03:00,Lanús,San Lorenzo,1-0,Final
-1,26/07/2026,03:00,Atlético Tucumán,Independiente Rivadavia,0-0,Final
-1,26/07/2026,03:00,Estudiantes,Independiente,0-2,Final
-1,27/07/2026,03:00,Deportivo Riestra,Boca Juniors,3-0,Final
-2,29/07/2026,03:00,Banfield,Sarmiento de Junín,3-2,Final
-2,29/07/2026,03:00,San Lorenzo,Gimnasia de Mendoza,1-0,Final
-2,29/07/2026,03:00,Argentinos Juniors,Estudiantes de Río Cuarto,3-0,Final
-2,29/07/2026,03:00,Rosario Central,Racing Club,0-0,Final
-2,29/07/2026,03:00,Barracas Central,Aldosivi,1-0,Final
-2,29/07/2026,03:00,Defensa y Justicia,Deportivo Riestra,2-1,Final
-2,30/07/2026,03:00,Gimnasia de La Plata,River Plate,1-0,Final
-2,30/07/2026,03:00,Instituto de Córdoba,Platense,2-1,Final
-2,31/07/2026,03:00,Independiente Rivadavia,Huracán,2-1,Final
-2,31/07/2026,03:00,Talleres de Córdoba,Vélez Sarsfield,1-3,Final
-2,31/07/2026,03:00,Central Córdoba SdE,Atlético Tucumán,0-2,Final
-2,31/07/2026,03:00,Independiente,Newell's Old Boys,1-0,Final
-2,06/08/2026,03:00,Boca Juniors,Estudiantes,1-0,Final
-2,06/08/2026,03:00,Tigre,Belgrano de Córdoba,0-0,Final
-2,07/08/2026,03:00,Unión de Santa Fe,Lanús,2-1,Final
-3,01/08/2026,03:00,Estudiantes de Río Cuarto,Banfield,0-0,Final
-3,01/08/2026,03:00,Gimnasia de Mendoza,Unión de Santa Fe,2-0,Final
-3,01/08/2026,03:00,Belgrano de Córdoba,Argentinos Juniors,0-1,Final
-3,01/08/2026,03:00,Estudiantes,Defensa y Justicia,3-0,Final
-3,02/08/2026,03:00,Racing Club,Tigre,1-3,Final
-3,02/08/2026,03:00,Deportivo Riestra,Barracas Central,0-1,Final
-3,02/08/2026,03:00,Aldosivi,Gimnasia de La Plata,1-2,Final
-3,02/08/2026,03:00,Newell's Old Boys,Boca Juniors,2-2,Final
-3,03/08/2026,03:00,River Plate,Rosario Central,0-1,Final
-3,03/08/2026,03:00,Lanús,Instituto de Córdoba,0-1,Final
-3,03/08/2026,03:00,Sarmiento de Junín,Independiente Rivadavia,2-1,Final
-3,04/08/2026,03:00,Platense,Talleres de Córdoba,0-4,Final
-3,04/08/2026,03:00,Vélez Sarsfield,Independiente,1-0,Final
-3,04/08/2026,03:00,Huracán,Atlético Tucumán,0-0,Final
-3,04/08/2026,03:00,Central Córdoba SdE,San Lorenzo,1-0,Final
-4,08/08/2026,03:00,Rosario Central,Aldosivi,2-1,Final
-4,08/08/2026,03:00,Independiente Rivadavia,Estudiantes de Río Cuarto,2-1,Final
-4,08/08/2026,03:00,Atlético Tucumán,Sarmiento de Junín,1-2,Final
-4,08/08/2026,03:00,Deportivo Riestra,Estudiantes,2-0,Final
-4,08/08/2026,03:00,Tigre,River Plate,1-0,Final
-4,09/08/2026,03:00,Boca Juniors,Vélez Sarsfield,1-1,Final
-4,09/08/2026,03:00,Independiente,Platense,0-1,Final
-4,09/08/2026,03:00,Instituto de Córdoba,Gimnasia de Mendoza,1-0,Final
-4,09/08/2026,03:00,San Lorenzo,Huracán,0-2,Final
-4,09/08/2026,03:00,Defensa y Justicia,Newell's Old Boys,2-1,Final
-4,09/08/2026,03:00,Gimnasia de La Plata,Barracas Central,2-0,Final
-4,10/08/2026,03:00,Argentinos Juniors,Racing Club,2-1,Final
-4,11/08/2026,03:00,Banfield,Belgrano de Córdoba,0-2,Final
-4,11/08/2026,03:00,Unión de Santa Fe,Central Córdoba SdE,1-2,Final
-4,12/08/2026,03:00,Talleres de Córdoba,Lanús,0-3,Final
-5,15/08/2026,03:00,Racing Club,Banfield,0-1,Final
-5,15/08/2026,03:00,Aldosivi,Tigre,0-0,Final
-5,15/08/2026,03:00,San Lorenzo,Unión de Santa Fe,1-0,Final
-5,15/08/2026,03:00,Estudiantes,Gimnasia de La Plata,4-0,Final
-5,16/08/2026,03:00,Belgrano de Córdoba,Independiente Rivadavia,2-0,Final
-5,16/08/2026,03:00,Newell's Old Boys,Deportivo Riestra,2-0,Final
-5,16/08/2026,03:00,Platense,Boca Juniors,1-1,Final
-5,16/08/2026,03:00,Sarmiento de Junín,Huracán,2-0,Final
-5,16/08/2026,03:00,River Plate,Argentinos Juniors,2-0,Final
-5,17/08/2026,03:00,Barracas Central,Rosario Central,0-1,Final
-5,17/08/2026,03:00,Central Córdoba SdE,Instituto de Córdoba,0-1,Final
-5,17/08/2026,03:00,Estudiantes de Río Cuarto,Atlético Tucumán,0-1,Final
-5,17/08/2026,03:00,Lanús,Independiente,1-3,Final
-5,18/08/2026,03:00,Vélez Sarsfield,Defensa y Justicia,1-1,Final
-5,18/08/2026,03:00,Gimnasia de Mendoza,Talleres de Córdoba,3-1,Final
-6,21/08/2026,03:00,Aldosivi,Unión de Santa Fe,1-3,Final
-6,22/08/2026,03:00,Estudiantes de Río Cuarto,San Lorenzo,0-0,Final
-6,22/08/2026,03:00,Atlético Tucumán,Instituto de Córdoba,0-0,Final
-6,22/08/2026,03:00,Gimnasia de La Plata,Gimnasia de Mendoza,2-3,Final
-6,22/08/2026,03:00,Independiente,Independiente Rivadavia,0-0,Final
-6,23/08/2026,03:00,Huracán,Deportivo Riestra,0-0,Final
-6,23/08/2026,03:00,Newell's Old Boys,Banfield,2-1,Final
-6,23/08/2026,03:00,Barracas Central,Platense,1-2,Final
-6,23/08/2026,03:00,Sarmiento de Junín,Estudiantes,2-0,Final
-6,23/08/2026,03:00,Belgrano de Córdoba,Defensa y Justicia,1-2,Final
-6,24/08/2026,03:00,River Plate,Vélez Sarsfield,2-2,Final
-6,24/08/2026,03:00,Racing Club,Boca Juniors,1-1,Final
-6,25/08/2026,03:00,Tigre,Central Córdoba SdE,2-1,Final
-6,25/08/2026,03:00,Lanús,Argentinos Juniors,1-1,Final
-6,25/08/2026,03:00,Talleres de Córdoba,Rosario Central,2-2,Final
-7,29/08/2026,03:00,Unión de Santa Fe,Sarmiento de Junín,4-1,Final
-7,29/08/2026,03:00,Boca Juniors,Lanús,1-0,Final
-7,29/08/2026,03:00,Deportivo Riestra,Vélez Sarsfield,1-1,Final
-7,29/08/2026,03:00,Rosario Central,Gimnasia de La Plata,1-2,Final
-7,30/08/2026,03:00,Huracán,Estudiantes de Río Cuarto,1-1,Final
-7,30/08/2026,03:00,Atlético Tucumán,Belgrano de Córdoba,0-0,Final
-7,30/08/2026,03:00,Talleres de Córdoba,Central Córdoba SdE,0-0,Final
-7,30/08/2026,03:00,Banfield,River Plate,2-3,Final
-7,30/08/2026,03:00,Argentinos Juniors,Aldosivi,2-1,Final
-7,31/08/2026,03:00,Independiente,Gimnasia de Mendoza,0-3,Final
-7,31/08/2026,03:00,Independiente Rivadavia,En vivo,2-1,Final
-7,31/08/2026,17:00,Defensa y Justicia,Platense,,
-7,31/08/2026,17:00,Estudiantes,Newell's Old Boys,,
-7,31/08/2026,19:15,Tigre,Barracas Central,,
-7,31/08/2026,19:15,Instituto de Córdoba,San Lorenzo,,
-8,06/09/2026,03:00,Barracas Central,Argentinos Juniors,,
-8,06/09/2026,03:00,Aldosivi,Banfield,,
-8,06/09/2026,03:00,Belgrano de Córdoba,Huracán,,
-8,06/09/2026,03:00,Lanús,Defensa y Justicia,,
-8,05/09/2026,17:00,San Lorenzo,Talleres de Córdoba,,
-8,06/09/2026,03:00,Central Córdoba SdE,Independiente,,
-8,06/09/2026,03:00,Estudiantes de Río Cuarto,Sarmiento de Junín,,
-8,06/09/2026,03:00,Gimnasia de Mendoza,Boca Juniors,,
-8,06/09/2026,03:00,Gimnasia de La Plata,Tigre,,
-8,06/09/2026,03:00,Platense,Deportivo Riestra,,
-8,06/09/2026,03:00,Racing Club,Atlético Tucumán,,
-8,06/09/2026,03:00,River Plate,Independiente Rivadavia,,
-8,06/09/2026,03:00,Rosario Central,Newell's Old Boys,,
-8,06/09/2026,03:00,Unión de Santa Fe,Instituto de Córdoba,,
-8,06/09/2026,03:00,Vélez Sarsfield,Estudiantes,,
-9,13/09/2026,03:00,Argentinos Juniors,Gimnasia de La Plata,,
-9,13/09/2026,03:00,Atlético Tucumán,River Plate,,
-9,13/09/2026,03:00,Boca Juniors,Central Córdoba SdE,,
-9,13/09/2026,03:00,Banfield,Barracas Central,,
-9,13/09/2026,03:00,Huracán,Racing Club,,
-9,13/09/2026,03:00,Sarmiento de Junín,Belgrano de Córdoba,,
-9,13/09/2026,03:00,Tigre,Rosario Central,,
-9,13/09/2026,03:00,Defensa y Justicia,Gimnasia de Mendoza,,
-9,13/09/2026,03:00,Deportivo Riestra,Lanús,,
-9,13/09/2026,03:00,Estudiantes,Platense,,
-9,13/09/2026,03:00,Independiente Rivadavia,Aldosivi,,
-9,13/09/2026,03:00,Independiente,San Lorenzo,,
-9,13/09/2026,03:00,Instituto de Córdoba,Estudiantes de Río Cuarto,,
-9,13/09/2026,03:00,Newell's Old Boys,Vélez Sarsfield,,
-9,13/09/2026,03:00,Talleres de Córdoba,Unión de Santa Fe,,
-10,20/09/2026,03:00,Barracas Central,Independiente Rivadavia,,
-10,20/09/2026,03:00,Aldosivi,Atlético Tucumán,,
-10,20/09/2026,03:00,Belgrano de Córdoba,Estudiantes de Río Cuarto,,
-10,20/09/2026,03:00,Lanús,Estudiantes,,
-10,20/09/2026,03:00,San Lorenzo,Boca Juniors,,
-10,20/09/2026,03:00,Central Córdoba SdE,Defensa y Justicia,,
-10,20/09/2026,03:00,Gimnasia de Mendoza,Deportivo Riestra,,
-10,20/09/2026,03:00,Gimnasia de La Plata,Banfield,,
-10,20/09/2026,03:00,Instituto de Córdoba,Talleres de Córdoba,,
-10,20/09/2026,03:00,Platense,Newell's Old Boys,,
-10,20/09/2026,03:00,Racing Club,Sarmiento de Junín,,
-10,20/09/2026,03:00,River Plate,Huracán,,
-10,20/09/2026,03:00,Rosario Central,Argentinos Juniors,,
-10,20/09/2026,03:00,Unión de Santa Fe,Independiente,,
-10,20/09/2026,03:00,Vélez Sarsfield,Tigre,,
-11,04/10/2026,03:00,Argentinos Juniors,Tigre,,
-11,04/10/2026,03:00,Atlético Tucumán,Barracas Central,,
-11,04/10/2026,03:00,Boca Juniors,Unión de Santa Fe,,
-11,04/10/2026,03:00,Banfield,Rosario Central,,
-11,04/10/2026,03:00,Huracán,Aldosivi,,
-11,04/10/2026,03:00,Sarmiento de Junín,River Plate,,
-11,04/10/2026,03:00,Defensa y Justicia,San Lorenzo,,
-11,04/10/2026,03:00,Deportivo Riestra,Central Córdoba SdE,,
-11,04/10/2026,03:00,Estudiantes,Gimnasia de Mendoza,,
-11,04/10/2026,03:00,Estudiantes de Río Cuarto,Racing Club,,
-11,04/10/2026,03:00,Independiente Rivadavia,Gimnasia de La Plata,,
-11,04/10/2026,03:00,Independiente,Instituto de Córdoba,,
-11,04/10/2026,03:00,Newell's Old Boys,Lanús,,
-11,04/10/2026,03:00,Talleres de Córdoba,Belgrano de Córdoba,,
-11,04/10/2026,03:00,Vélez Sarsfield,Platense,,
-12,11/10/2026,03:00,Barracas Central,Huracán,,
-12,11/10/2026,03:00,Aldosivi,Sarmiento de Junín,,
-12,11/10/2026,03:00,Lanús,Vélez Sarsfield,,
-12,11/10/2026,03:00,San Lorenzo,Deportivo Riestra,,
-12,11/10/2026,03:00,Tigre,Banfield,,
-12,11/10/2026,03:00,Central Córdoba SdE,Estudiantes,,
-12,11/10/2026,03:00,Gimnasia de Mendoza,Newell's Old Boys,,
-12,11/10/2026,03:00,Gimnasia de La Plata,Atlético Tucumán,,
-12,11/10/2026,03:00,Instituto de Córdoba,Boca Juniors,,
-12,11/10/2026,03:00,Platense,Argentinos Juniors,,
-12,11/10/2026,03:00,Racing Club,Belgrano de Córdoba,,
-12,11/10/2026,03:00,River Plate,Estudiantes de Río Cuarto,,
-12,11/10/2026,03:00,Rosario Central,Independiente Rivadavia,,
-12,11/10/2026,03:00,Talleres de Córdoba,Independiente,,
-12,11/10/2026,03:00,Unión de Santa Fe,Defensa y Justicia,,
-13,18/10/2026,03:00,Atlético Tucumán,Rosario Central,,
-13,18/10/2026,03:00,Boca Juniors,Talleres de Córdoba,,
-13,18/10/2026,03:00,Banfield,Argentinos Juniors,,
-13,18/10/2026,03:00,Belgrano de Córdoba,River Plate,,
-13,18/10/2026,03:00,Huracán,Gimnasia de La Plata,,
-13,18/10/2026,03:00,Sarmiento de Junín,Barracas Central,,
-13,18/10/2026,03:00,Defensa y Justicia,Instituto de Córdoba,,
-13,18/10/2026,03:00,Deportivo Riestra,Unión de Santa Fe,,
-13,18/10/2026,03:00,Estudiantes de Río Cuarto,Aldosivi,,
-13,18/10/2026,03:00,Estudiantes,San Lorenzo,,
-13,18/10/2026,03:00,Independiente Rivadavia,Tigre,,
-13,18/10/2026,03:00,Newell's Old Boys,Central Córdoba SdE,,
-13,18/10/2026,03:00,Platense,Lanús,,
-13,18/10/2026,03:00,Racing Club,Independiente,,
-13,18/10/2026,03:00,Vélez Sarsfield,Gimnasia de Mendoza,,
-14,25/10/2026,03:00,Argentinos Juniors,Independiente Rivadavia,,
-14,25/10/2026,03:00,Barracas Central,Estudiantes de Río Cuarto,,
-14,25/10/2026,03:00,Aldosivi,Belgrano de Córdoba,,
-14,25/10/2026,03:00,Banfield,Lanús,,
-14,25/10/2026,03:00,San Lorenzo,Newell's Old Boys,,
-14,25/10/2026,03:00,Tigre,Atlético Tucumán,,
-14,25/10/2026,03:00,Central Córdoba SdE,Vélez Sarsfield,,
-14,25/10/2026,03:00,Gimnasia de Mendoza,Platense,,
-14,25/10/2026,03:00,Gimnasia de La Plata,Sarmiento de Junín,,
-14,25/10/2026,03:00,Independiente,Boca Juniors,,
-14,25/10/2026,03:00,Instituto de Córdoba,Deportivo Riestra,,
-14,25/10/2026,03:00,River Plate,Racing Club,,
-14,25/10/2026,03:00,Rosario Central,Huracán,,
-14,25/10/2026,03:00,Talleres de Córdoba,Defensa y Justicia,,
-14,25/10/2026,03:00,Unión de Santa Fe,Estudiantes,,
-15,01/11/2026,03:00,Atlético Tucumán,Argentinos Juniors,,
-15,01/11/2026,03:00,Boca Juniors,River Plate,,
-15,01/11/2026,03:00,Belgrano de Córdoba,Barracas Central,,
-15,01/11/2026,03:00,Huracán,Tigre,,
-15,01/11/2026,03:00,Lanús,Gimnasia de Mendoza,,
-15,01/11/2026,03:00,Sarmiento de Junín,Rosario Central,,
-15,01/11/2026,03:00,Defensa y Justicia,Independiente,,
-15,01/11/2026,03:00,Deportivo Riestra,Talleres de Córdoba,,
-15,01/11/2026,03:00,Estudiantes de Río Cuarto,Gimnasia de La Plata,,
-15,01/11/2026,03:00,Estudiantes,Instituto de Córdoba,,
-15,01/11/2026,03:00,Independiente Rivadavia,Banfield,,
-15,01/11/2026,03:00,Newell's Old Boys,Unión de Santa Fe,,
-15,01/11/2026,03:00,Platense,Central Córdoba SdE,,
-15,01/11/2026,03:00,Racing Club,Aldosivi,,
-15,01/11/2026,03:00,Vélez Sarsfield,San Lorenzo,,
-16,08/11/2026,03:00,Argentinos Juniors,Huracán,,
-16,08/11/2026,03:00,Barracas Central,Racing Club,,
-16,08/11/2026,03:00,Boca Juniors,Defensa y Justicia,,
-16,08/11/2026,03:00,Aldosivi,River Plate,,
-16,08/11/2026,03:00,Banfield,Atlético Tucumán,,
-16,08/11/2026,03:00,San Lorenzo,Platense,,
-16,08/11/2026,03:00,Tigre,Sarmiento de Junín,,
-16,08/11/2026,03:00,Central Córdoba SdE,Lanús,,
-16,08/11/2026,03:00,Gimnasia de Mendoza,Independiente Rivadavia,,
-16,08/11/2026,03:00,Gimnasia de La Plata,Belgrano de Córdoba,,
-16,08/11/2026,03:00,Independiente,Deportivo Riestra,,
-16,08/11/2026,03:00,Instituto de Córdoba,Newell's Old Boys,,
-16,08/11/2026,03:00,Rosario Central,Estudiantes de Río Cuarto,,
-16,08/11/2026,03:00,Talleres de Córdoba,Estudiantes,,
-16,08/11/2026,03:00,Unión de Santa Fe,Vélez Sarsfield,,
+1,24/01/2027,03:00,Argentinos Juniors,Gimnasia de Mendoza,,
+1,24/01/2027,03:00,Racing Club,Godoy Cruz,,
+1,24/01/2027,03:00,River Plate,Gimnasia de La Plata,,
+1,24/01/2027,03:00,Unión de Santa Fe,Belgrano de Córdoba,,
+1,24/01/2027,03:00,Lanús,San Lorenzo,,
+1,24/01/2027,03:00,Newell's Old Boys,Barracas Central,,
+1,24/01/2027,03:00,Central Córdoba SdE,Defensa y Justicia,,
+1,24/01/2027,03:00,Independiente Rivadavia,Platense,,
+1,24/01/2027,03:00,Deportivo Madryn,Independiente,,
+1,24/01/2027,03:00,Estudiantes,Boca Juniors,,
+1,24/01/2027,03:00,Talleres de Córdoba,Instituto de Córdoba,,
+1,24/01/2027,03:00,Huracán,Banfield,,
+1,24/01/2027,03:00,Deportivo Riestra,Rosario Central,,
+1,24/01/2027,03:00,Sarmiento de Junín,Atlético Tucumán,,
+1,24/01/2027,03:00,Tigre,Vélez Sarsfield,,
+2,31/01/2027,03:00,Defensa y Justicia,Newell's Old Boys,,
+2,31/01/2027,03:00,Barracas Central,Lanús,,
+2,31/01/2027,03:00,San Lorenzo,Unión de Santa Fe,,
+2,31/01/2027,03:00,Belgrano de Córdoba,River Plate,,
+2,31/01/2027,03:00,Gimnasia de La Plata,Racing Club,,
+2,31/01/2027,03:00,Godoy Cruz,Argentinos Juniors,,
+2,31/01/2027,03:00,Gimnasia de Mendoza,Tigre,,
+2,31/01/2027,03:00,Rosario Central,Sarmiento de Junín,,
+2,31/01/2027,03:00,Banfield,Deportivo Riestra,,
+2,31/01/2027,03:00,Instituto de Córdoba,Huracán,,
+2,31/01/2027,03:00,Boca Juniors,Talleres de Córdoba,,
+2,31/01/2027,03:00,Independiente,Estudiantes,,
+2,31/01/2027,03:00,Platense,Deportivo Madryn,,
+2,31/01/2027,03:00,Vélez Sarsfield,Independiente Rivadavia,,
+2,31/01/2027,03:00,Atlético Tucumán,Central Córdoba SdE,,
+3,07/02/2027,03:00,Tigre,Godoy Cruz,,
+3,07/02/2027,03:00,Argentinos Juniors,Gimnasia de La Plata,,
+3,07/02/2027,03:00,Racing Club,Belgrano de Córdoba,,
+3,07/02/2027,03:00,Boca Juniors,San Lorenzo,,
+3,07/02/2027,03:00,Unión de Santa Fe,Barracas Central,,
+3,07/02/2027,03:00,Lanús,Defensa y Justicia,,
+3,07/02/2027,03:00,Newell's Old Boys,Central Córdoba SdE,,
+3,07/02/2027,03:00,Deportivo Madryn,Vélez Sarsfield,,
+3,07/02/2027,03:00,Estudiantes,Platense,,
+3,07/02/2027,03:00,Talleres de Córdoba,Independiente,,
+3,07/02/2027,03:00,Huracán,River Plate,,
+3,07/02/2027,03:00,Deportivo Riestra,Instituto de Córdoba,,
+3,07/02/2027,03:00,Sarmiento de Junín,Banfield,,
+3,07/02/2027,03:00,Rosario Central,Atlético Tucumán,,
+3,07/02/2027,03:00,Gimnasia de Mendoza,Independiente Rivadavia,,
+4,14/02/2027,03:00,Central Córdoba SdE,Lanús,,
+4,14/02/2027,03:00,Defensa y Justicia,Unión de Santa Fe,,
+4,14/02/2027,03:00,Barracas Central,Boca Juniors,,
+4,14/02/2027,03:00,San Lorenzo,Racing Club,,
+4,14/02/2027,03:00,Belgrano de Córdoba,Argentinos Juniors,,
+4,14/02/2027,03:00,Gimnasia de La Plata,Tigre,,
+4,14/02/2027,03:00,Godoy Cruz,Gimnasia de Mendoza,,
+4,14/02/2027,03:00,Banfield,Atlético Tucumán,,
+4,14/02/2027,03:00,Instituto de Córdoba,Sarmiento de Junín,,
+4,14/02/2027,03:00,River Plate,Deportivo Riestra,,
+4,14/02/2027,03:00,Independiente,Huracán,,
+4,14/02/2027,03:00,Platense,Talleres de Córdoba,,
+4,14/02/2027,03:00,Vélez Sarsfield,Estudiantes,,
+4,14/02/2027,03:00,Independiente Rivadavia,Deportivo Madryn,,
+4,14/02/2027,03:00,Newell's Old Boys,Rosario Central,,
+5,21/02/2027,03:00,Gimnasia de Mendoza,Gimnasia de La Plata,,
+5,21/02/2027,03:00,Tigre,Belgrano de Córdoba,,
+5,21/02/2027,03:00,Argentinos Juniors,San Lorenzo,,
+5,21/02/2027,03:00,Racing Club,Barracas Central,,
+5,21/02/2027,03:00,River Plate,Defensa y Justicia,,
+5,21/02/2027,03:00,Unión de Santa Fe,Central Córdoba SdE,,
+5,21/02/2027,03:00,Lanús,Newell's Old Boys,,
+5,21/02/2027,03:00,Estudiantes,Independiente Rivadavia,,
+5,21/02/2027,03:00,Talleres de Córdoba,Vélez Sarsfield,,
+5,21/02/2027,03:00,Huracán,Platense,,
+5,21/02/2027,03:00,Deportivo Riestra,Independiente,,
+5,21/02/2027,03:00,Sarmiento de Junín,Boca Juniors,,
+5,21/02/2027,03:00,Atlético Tucumán,Instituto de Córdoba,,
+5,21/02/2027,03:00,Rosario Central,Banfield,,
+5,21/02/2027,03:00,Godoy Cruz,Deportivo Madryn,,
+6,28/02/2027,03:00,Newell's Old Boys,Unión de Santa Fe,,
+6,28/02/2027,03:00,Central Córdoba SdE,River Plate,,
+6,28/02/2027,03:00,Defensa y Justicia,Racing Club,,
+6,28/02/2027,03:00,Barracas Central,Argentinos Juniors,,
+6,28/02/2027,03:00,San Lorenzo,Tigre,,
+6,28/02/2027,03:00,Belgrano de Córdoba,Gimnasia de Mendoza,,
+6,28/02/2027,03:00,Gimnasia de La Plata,Godoy Cruz,,
+6,28/02/2027,03:00,Instituto de Córdoba,Rosario Central,,
+6,28/02/2027,03:00,Boca Juniors,Atlético Tucumán,,
+6,28/02/2027,03:00,Independiente,Sarmiento de Junín,,
+6,28/02/2027,03:00,Platense,Deportivo Riestra,,
+6,28/02/2027,03:00,Vélez Sarsfield,Huracán,,
+6,28/02/2027,03:00,Independiente Rivadavia,Talleres de Córdoba,,
+6,28/02/2027,03:00,Deportivo Madryn,Estudiantes,,
+6,28/02/2027,03:00,Lanús,Banfield,,
+7,07/03/2027,03:00,Godoy Cruz,Belgrano de Córdoba,,
+7,07/03/2027,03:00,Gimnasia de Mendoza,San Lorenzo,,
+7,07/03/2027,03:00,Tigre,Barracas Central,,
+7,07/03/2027,03:00,Argentinos Juniors,Defensa y Justicia,,
+7,07/03/2027,03:00,Racing Club,Central Córdoba SdE,,
+7,07/03/2027,03:00,Boca Juniors,Newell's Old Boys,,
+7,07/03/2027,03:00,Unión de Santa Fe,Lanús,,
+7,07/03/2027,03:00,Talleres de Córdoba,Deportivo Madryn,,
+7,07/03/2027,03:00,Huracán,Independiente Rivadavia,,
+7,07/03/2027,03:00,Deportivo Riestra,Vélez Sarsfield,,
+7,07/03/2027,03:00,Sarmiento de Junín,Platense,,
+7,07/03/2027,03:00,Atlético Tucumán,Independiente,,
+7,07/03/2027,03:00,Rosario Central,River Plate,,
+7,07/03/2027,03:00,Banfield,Instituto de Córdoba,,
+7,07/03/2027,03:00,Gimnasia de La Plata,Estudiantes,,
+8,14/03/2027,03:00,Lanús,Boca Juniors,,
+8,14/03/2027,03:00,Newell's Old Boys,Racing Club,,
+8,14/03/2027,03:00,Central Córdoba SdE,Argentinos Juniors,,
+8,14/03/2027,03:00,Defensa y Justicia,Tigre,,
+8,14/03/2027,03:00,Barracas Central,Gimnasia de Mendoza,,
+8,14/03/2027,03:00,San Lorenzo,Godoy Cruz,,
+8,14/03/2027,03:00,Belgrano de Córdoba,Gimnasia de La Plata,,
+8,14/03/2027,03:00,River Plate,Banfield,,
+8,14/03/2027,03:00,Independiente,Rosario Central,,
+8,14/03/2027,03:00,Platense,Atlético Tucumán,,
+8,14/03/2027,03:00,Vélez Sarsfield,Sarmiento de Junín,,
+8,14/03/2027,03:00,Independiente Rivadavia,Deportivo Riestra,,
+8,14/03/2027,03:00,Deportivo Madryn,Huracán,,
+8,14/03/2027,03:00,Estudiantes,Talleres de Córdoba,,
+8,14/03/2027,03:00,Unión de Santa Fe,Instituto de Córdoba,,
+9,21/03/2027,03:00,Gimnasia de La Plata,San Lorenzo,,
+9,21/03/2027,03:00,Godoy Cruz,Barracas Central,,
+9,21/03/2027,03:00,Gimnasia de Mendoza,Defensa y Justicia,,
+9,21/03/2027,03:00,Tigre,Central Córdoba SdE,,
+9,21/03/2027,03:00,Argentinos Juniors,Newell's Old Boys,,
+9,21/03/2027,03:00,Racing Club,Lanús,,
+9,21/03/2027,03:00,River Plate,Unión de Santa Fe,,
+9,21/03/2027,03:00,Huracán,Estudiantes,,
+9,21/03/2027,03:00,Deportivo Riestra,Deportivo Madryn,,
+9,21/03/2027,03:00,Sarmiento de Junín,Independiente Rivadavia,,
+9,21/03/2027,03:00,Atlético Tucumán,Vélez Sarsfield,,
+9,21/03/2027,03:00,Rosario Central,Platense,,
+9,21/03/2027,03:00,Banfield,Independiente,,
+9,21/03/2027,03:00,Instituto de Córdoba,Boca Juniors,,
+9,21/03/2027,03:00,Belgrano de Córdoba,Talleres de Córdoba,,
+10,05/04/2027,03:00,Unión de Santa Fe,Racing Club,,
+10,05/04/2027,03:00,Lanús,Argentinos Juniors,,
+10,05/04/2027,03:00,Newell's Old Boys,Tigre,,
+10,05/04/2027,03:00,Central Córdoba SdE,Gimnasia de Mendoza,,
+10,05/04/2027,03:00,Defensa y Justicia,Godoy Cruz,,
+10,05/04/2027,03:00,Barracas Central,Gimnasia de La Plata,,
+10,05/04/2027,03:00,San Lorenzo,Belgrano de Córdoba,,
+10,05/04/2027,03:00,Independiente,Instituto de Córdoba,,
+10,05/04/2027,03:00,Platense,Banfield,,
+10,05/04/2027,03:00,Vélez Sarsfield,Rosario Central,,
+10,05/04/2027,03:00,Independiente Rivadavia,Atlético Tucumán,,
+10,05/04/2027,03:00,Deportivo Madryn,Sarmiento de Junín,,
+10,05/04/2027,03:00,Estudiantes,Deportivo Riestra,,
+10,05/04/2027,03:00,Talleres de Córdoba,Huracán,,
+10,05/04/2027,03:00,Boca Juniors,River Plate,,
+11,12/04/2027,03:00,Belgrano de Córdoba,Barracas Central,,
+11,12/04/2027,03:00,Gimnasia de La Plata,Defensa y Justicia,,
+11,12/04/2027,03:00,Godoy Cruz,Central Córdoba SdE,,
+11,12/04/2027,03:00,Gimnasia de Mendoza,Newell's Old Boys,,
+11,12/04/2027,03:00,Tigre,Lanús,,
+11,12/04/2027,03:00,Argentinos Juniors,Unión de Santa Fe,,
+11,12/04/2027,03:00,Racing Club,River Plate,,
+11,12/04/2027,03:00,Deportivo Riestra,Talleres de Córdoba,,
+11,12/04/2027,03:00,Sarmiento de Junín,Estudiantes,,
+11,12/04/2027,03:00,Atlético Tucumán,Deportivo Madryn,,
+11,12/04/2027,03:00,Rosario Central,Independiente Rivadavia,,
+11,12/04/2027,03:00,Banfield,Vélez Sarsfield,,
+11,12/04/2027,03:00,Instituto de Córdoba,Platense,,
+11,12/04/2027,03:00,Boca Juniors,Independiente,,
+11,12/04/2027,03:00,San Lorenzo,Huracán,,
+12,19/04/2027,03:00,River Plate,Argentinos Juniors,,
+12,19/04/2027,03:00,Unión de Santa Fe,Tigre,,
+12,19/04/2027,03:00,Lanús,Gimnasia de Mendoza,,
+12,19/04/2027,03:00,Newell's Old Boys,Godoy Cruz,,
+12,19/04/2027,03:00,Central Córdoba SdE,Gimnasia de La Plata,,
+12,19/04/2027,03:00,Defensa y Justicia,Belgrano de Córdoba,,
+12,19/04/2027,03:00,Barracas Central,San Lorenzo,,
+12,19/04/2027,03:00,Platense,Boca Juniors,,
+12,19/04/2027,03:00,Vélez Sarsfield,Instituto de Córdoba,,
+12,19/04/2027,03:00,Independiente Rivadavia,Banfield,,
+12,19/04/2027,03:00,Deportivo Madryn,Rosario Central,,
+12,19/04/2027,03:00,Estudiantes,Atlético Tucumán,,
+12,19/04/2027,03:00,Talleres de Córdoba,Sarmiento de Junín,,
+12,19/04/2027,03:00,Huracán,Deportivo Riestra,,
+12,19/04/2027,03:00,Racing Club,Independiente,,
+13,26/04/2027,03:00,San Lorenzo,Defensa y Justicia,,
+13,26/04/2027,03:00,Belgrano de Córdoba,Central Córdoba SdE,,
+13,26/04/2027,03:00,Gimnasia de La Plata,Newell's Old Boys,,
+13,26/04/2027,03:00,Godoy Cruz,Lanús,,
+13,26/04/2027,03:00,Gimnasia de Mendoza,Unión de Santa Fe,,
+13,26/04/2027,03:00,Tigre,River Plate,,
+13,26/04/2027,03:00,Argentinos Juniors,Racing Club,,
+13,26/04/2027,03:00,Sarmiento de Junín,Huracán,,
+13,26/04/2027,03:00,Atlético Tucumán,Talleres de Córdoba,,
+13,26/04/2027,03:00,Rosario Central,Estudiantes,,
+13,26/04/2027,03:00,Banfield,Deportivo Madryn,,
+13,26/04/2027,03:00,Instituto de Córdoba,Independiente Rivadavia,,
+13,26/04/2027,03:00,Boca Juniors,Vélez Sarsfield,,
+13,26/04/2027,03:00,Independiente,Platense,,
+13,26/04/2027,03:00,Barracas Central,Deportivo Riestra,,
+14,03/05/2027,03:00,Racing Club,Tigre,,
+14,03/05/2027,03:00,River Plate,Gimnasia de Mendoza,,
+14,03/05/2027,03:00,Unión de Santa Fe,Godoy Cruz,,
+14,03/05/2027,03:00,Lanús,Gimnasia de La Plata,,
+14,03/05/2027,03:00,Newell's Old Boys,Belgrano de Córdoba,,
+14,03/05/2027,03:00,Central Córdoba SdE,San Lorenzo,,
+14,03/05/2027,03:00,Defensa y Justicia,Barracas Central,,
+14,03/05/2027,03:00,Vélez Sarsfield,Independiente,,
+14,03/05/2027,03:00,Independiente Rivadavia,Boca Juniors,,
+14,03/05/2027,03:00,Deportivo Madryn,Instituto de Córdoba,,
+14,03/05/2027,03:00,Estudiantes,Banfield,,
+14,03/05/2027,03:00,Talleres de Córdoba,Rosario Central,,
+14,03/05/2027,03:00,Huracán,Atlético Tucumán,,
+14,03/05/2027,03:00,Deportivo Riestra,Sarmiento de Junín,,
+14,03/05/2027,03:00,Argentinos Juniors,Platense,,
+15,10/05/2027,03:00,Barracas Central,Central Córdoba SdE,,
+15,10/05/2027,03:00,San Lorenzo,Newell's Old Boys,,
+15,10/05/2027,03:00,Talleres de Córdoba,Lanús,,
+15,10/05/2027,03:00,Gimnasia de La Plata,Unión de Santa Fe,,
+15,10/05/2027,03:00,Godoy Cruz,River Plate,,
+15,10/05/2027,03:00,Gimnasia de Mendoza,Racing Club,,
+15,10/05/2027,03:00,Tigre,Argentinos Juniors,,
+15,10/05/2027,03:00,Atlético Tucumán,Deportivo Riestra,,
+15,10/05/2027,03:00,Rosario Central,Huracán,,
+15,10/05/2027,03:00,Banfield,Belgrano de Córdoba,,
+15,10/05/2027,03:00,Instituto de Córdoba,Estudiantes,,
+15,10/05/2027,03:00,Boca Juniors,Deportivo Madryn,,
+15,10/05/2027,03:00,Independiente,Independiente Rivadavia,,
+15,10/05/2027,03:00,Platense,Vélez Sarsfield,,
+15,10/05/2027,03:00,Sarmiento de Junín,Defensa y Justicia,,

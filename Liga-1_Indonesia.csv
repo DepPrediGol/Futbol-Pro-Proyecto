@@ -1,157 +1,157 @@
 ﻿matchday,date,time,home_team,away_team,result,status
-1,04/09/2026,03:30,Arema Cronus FC,Isenmulang Kalteng,,
-1,04/09/2026,07:00,Bali United,PSS Sleman,,
-1,05/09/2026,03:30,Bhayangkara Presisi Indonesia,Persebaya Surabaya,,
-1,05/09/2026,03:30,Persik Kediri,Dewa United FC,,
-1,05/09/2026,03:30,PSIM Yogyakarta,Persita Tangerang,,
-1,05/09/2026,07:00,Borneo FC,Persija Jakarta,,
-1,06/09/2026,03:30,Java United,Garudayaksa F.C,,
-1,06/09/2026,07:00,Madura United,Persijap Jepara,,
-1,06/09/2026,07:00,Persib Bandung,PSM Makassar,,
-2,11/09/2026,03:30,Garudayaksa F.C,Persik Kediri,,
-2,11/09/2026,07:00,Dewa United FC,Bhayangkara Presisi Indonesia,,
-2,12/09/2026,03:30,Isenmulang Kalteng,Bali United,,
-2,12/09/2026,03:30,Persija Jakarta,Persib Bandung,,
-2,12/09/2026,03:30,PSS Sleman,Madura United,,
-2,12/09/2026,07:00,Persijap Jepara,Borneo FC,,
-2,13/09/2026,03:30,Persita Tangerang,Java United,,
-2,13/09/2026,03:30,PSM Makassar,Arema Cronus FC,,
-2,13/09/2026,07:00,Persebaya Surabaya,PSIM Yogyakarta,,
-3,18/09/2026,03:30,Arema Cronus FC,Persik Kediri,,
-3,18/09/2026,07:00,Madura United,PSIM Yogyakarta,,
-3,19/09/2026,03:30,Persebaya Surabaya,Garudayaksa F.C,,
-3,19/09/2026,03:30,PSM Makassar,Persita Tangerang,,
-3,19/09/2026,07:00,Bhayangkara Presisi Indonesia,Isenmulang Kalteng,,
-3,19/09/2026,07:00,Persija Jakarta,Java United,,
-3,20/09/2026,03:30,Borneo FC,Bali United,,
-3,20/09/2026,03:30,Dewa United FC,PSS Sleman,,
-3,20/09/2026,07:00,Persijap Jepara,Persib Bandung,,
-4,09/10/2026,03:30,Persik Kediri,Madura United,,
-4,09/10/2026,07:00,Isenmulang Kalteng,Persebaya Surabaya,,
-4,10/10/2026,03:30,Arema Cronus FC,Bhayangkara Presisi Indonesia,,
-4,10/10/2026,03:30,Persita Tangerang,Garudayaksa F.C,,
-4,10/10/2026,07:00,Bali United,Persijap Jepara,,
-4,10/10/2026,07:00,PSIM Yogyakarta,Persija Jakarta,,
-4,11/10/2026,03:30,Java United,Borneo FC,,
-4,11/10/2026,07:00,Persib Bandung,Dewa United FC,,
-4,11/10/2026,07:00,PSS Sleman,PSM Makassar,,
-5,16/09/2026,03:30,Borneo FC,Dewa United FC,,
-5,16/10/2026,03:30,PSIM Yogyakarta,PSM Makassar,,
-5,16/10/2026,07:00,Java United,Bali United,,
-5,16/10/2026,07:00,Madura United,Bhayangkara Presisi Indonesia,,
-5,16/10/2026,07:00,Persijap Jepara,Isenmulang Kalteng,,
-5,17/10/2026,03:30,Garudayaksa F.C,Arema Cronus FC,,
-5,17/10/2026,07:00,Persita Tangerang,Persija Jakarta,,
-5,18/10/2026,03:30,Persebaya Surabaya,PSS Sleman,,
-5,18/10/2026,07:00,Persib Bandung,Persik Kediri,,
-6,20/10/2026,03:30,Isenmulang Kalteng,Java United,,
-6,20/10/2026,07:00,Dewa United FC,Persijap Jepara,,
-6,20/10/2026,07:00,Bhayangkara Presisi Indonesia,PSIM Yogyakarta,,
-6,21/10/2026,03:30,Bali United,Garudayaksa F.C,,
-6,21/10/2026,07:00,Persija Jakarta,Arema Cronus FC,,
-6,22/10/2026,03:30,Persik Kediri,PSS Sleman,,
-6,22/10/2026,03:30,PSM Makassar,Persebaya Surabaya,,
-6,22/10/2026,07:00,Madura United,Persib Bandung,,
-6,26/11/2026,02:30,Borneo FC,Persita Tangerang,,
-7,24/10/2026,03:30,Isenmulang Kalteng,PSIM Yogyakarta,,
-7,24/10/2026,07:00,Persijap Jepara,Java United,,
-7,25/10/2026,02:30,Arema Cronus FC,Dewa United FC,,
-7,25/10/2026,02:30,Persita Tangerang,Bali United,,
-7,26/10/2026,02:30,Garudayaksa F.C,Persib Bandung,,
-7,26/10/2026,06:00,Bhayangkara Presisi Indonesia,PSM Makassar,,
-7,26/10/2026,06:00,Persebaya Surabaya,Madura United,,
-7,26/10/2026,06:00,Persija Jakarta,Persik Kediri,,
-7,28/10/2026,02:30,PSS Sleman,Borneo FC,,
-8,30/10/2026,02:30,Java United,Bhayangkara Presisi Indonesia,,
-8,30/10/2026,06:00,Persebaya Surabaya,Persijap Jepara,,
-8,31/10/2026,02:30,Arema Cronus FC,Bali United,,
-8,31/10/2026,02:30,PSM Makassar,Madura United,,
-8,31/10/2026,06:00,Dewa United FC,Persija Jakarta,,
-8,01/11/2026,02:30,Persik Kediri,Persita Tangerang,,
-8,01/11/2026,02:30,PSIM Yogyakarta,Borneo FC,,
-8,01/11/2026,06:00,Garudayaksa F.C,PSS Sleman,,
-8,01/11/2026,06:00,Persib Bandung,Isenmulang Kalteng,,
-9,06/11/2026,02:30,PSIM Yogyakarta,Dewa United FC,,
-9,06/11/2026,06:00,Madura United,Arema Cronus FC,,
-9,07/11/2026,02:30,Borneo FC,PSM Makassar,,
-9,07/11/2026,06:00,Persija Jakarta,Persebaya Surabaya,,
-9,07/11/2026,06:00,Persijap Jepara,Garudayaksa F.C,,
-9,07/11/2026,06:00,Persita Tangerang,Isenmulang Kalteng,,
-9,08/11/2026,02:30,Bali United,Persik Kediri,,
-9,08/11/2026,02:30,PSS Sleman,Bhayangkara Presisi Indonesia,,
-9,08/11/2026,06:00,Java United,Persib Bandung,,
-10,20/11/2026,02:30,Garudayaksa F.C,Madura United,,
-10,20/11/2026,02:30,PSS Sleman,Arema Cronus FC,,
-10,20/11/2026,06:00,Dewa United FC,Persita Tangerang,,
-10,21/11/2026,02:30,Persebaya Surabaya,Java United,,
-10,21/11/2026,02:30,Persik Kediri,PSIM Yogyakarta,,
-10,21/11/2026,06:00,Bhayangkara Presisi Indonesia,Persijap Jepara,,
-10,21/11/2026,06:00,PSM Makassar,Persija Jakarta,,
-10,22/11/2026,02:30,Isenmulang Kalteng,Borneo FC,,
-10,22/11/2026,06:00,Persib Bandung,Bali United,,
-11,27/11/2026,02:30,Isenmulang Kalteng,PSS Sleman,,
-11,27/11/2026,06:00,Borneo FC,Persik Kediri,,
-11,28/11/2026,02:30,Bali United,Bhayangkara Presisi Indonesia,,
-11,28/11/2026,02:30,PSIM Yogyakarta,Persijap Jepara,,
-11,28/11/2026,02:30,PSM Makassar,Dewa United FC,,
-11,28/11/2026,06:00,Madura United,Java United,,
-11,28/11/2026,06:00,Persija Jakarta,Garudayaksa F.C,,
-11,29/11/2026,02:30,Arema Cronus FC,Persebaya Surabaya,,
-11,29/11/2026,06:00,Persita Tangerang,Persib Bandung,,
-12,04/12/2026,02:30,Bali United,PSM Makassar,,
-12,04/12/2026,02:30,Persik Kediri,Isenmulang Kalteng,,
-12,04/12/2026,06:00,Dewa United FC,Madura United,,
-12,04/12/2026,06:00,Bhayangkara Presisi Indonesia,Persija Jakarta,,
-12,05/12/2026,02:30,Persijap Jepara,Arema Cronus FC,,
-12,05/12/2026,06:00,Garudayaksa F.C,Borneo FC,,
-12,05/12/2026,06:00,Java United,PSIM Yogyakarta,,
-12,06/12/2026,02:30,Persebaya Surabaya,Persib Bandung,,
-12,06/12/2026,06:00,PSS Sleman,Persita Tangerang,,
-13,08/12/2026,02:30,PSM Makassar,Persik Kediri,,
-13,08/12/2026,06:00,Isenmulang Kalteng,Persija Jakarta,,
-13,08/12/2026,06:00,Madura United,Bali United,,
-13,09/12/2026,02:30,Arema Cronus FC,Java United,,
-13,09/12/2026,06:00,Bhayangkara Presisi Indonesia,Garudayaksa F.C,,
-13,09/12/2026,06:00,Persebaya Surabaya,Dewa United FC,,
-13,10/12/2026,02:30,PSIM Yogyakarta,PSS Sleman,,
-13,10/12/2026,06:00,Persijap Jepara,Persita Tangerang,,
+1,04/09/2026,03:00,Arema Cronus FC,Isenmulang Kalteng,4-0,Final
+1,04/09/2026,03:00,Bali United,PSS Sleman,2-1,Final
+1,05/09/2026,03:00,Bhayangkara Presisi Indonesia,Persebaya Surabaya,1-1,Final
+1,05/09/2026,03:00,Persik Kediri,Dewa United FC,0-1,Final
+1,05/09/2026,03:00,PSIM Yogyakarta,Persita Tangerang,1-1,Final
+1,05/09/2026,03:00,Borneo FC,Persija Jakarta,0-1,Final
+1,06/09/2026,03:00,Java United,Garudayaksa F.C,1-1,Final
+1,06/09/2026,03:00,Madura United,Persijap Jepara,2-0,Final
+1,06/09/2026,03:00,Persib Bandung,PSM Makassar,3-1,Final
+2,11/09/2026,03:00,Garudayaksa F.C,Persik Kediri,0-2,Final
+2,11/09/2026,03:00,Dewa United FC,Bhayangkara Presisi Indonesia,2-2,Final
+2,12/09/2026,03:00,Persija Jakarta,Persib Bandung,2-1,Final
+2,12/09/2026,03:00,PSS Sleman,Madura United,1-3,Final
+2,12/09/2026,03:00,Bali United,Isenmulang Kalteng,4-1,Final
+2,12/09/2026,03:00,Persijap Jepara,Borneo FC,0-1,Final
+2,13/09/2026,03:00,Persita Tangerang,Java United,3-2,Final
+2,13/09/2026,03:00,PSM Makassar,Arema Cronus FC,3-3,Final
+2,13/09/2026,03:00,Persebaya Surabaya,PSIM Yogyakarta,1-0,Final
+3,18/09/2026,03:00,Arema Cronus FC,Persik Kediri,1-1,Final
+3,18/09/2026,03:00,Madura United,PSIM Yogyakarta,2-1,Final
+3,19/09/2026,03:00,Persebaya Surabaya,Garudayaksa F.C,1-1,Final
+3,19/09/2026,03:00,PSM Makassar,Persita Tangerang,2-2,Final
+3,19/09/2026,03:00,Bhayangkara Presisi Indonesia,Isenmulang Kalteng,2-0,Final
+3,19/09/2026,03:00,Persija Jakarta,Java United,1-0,Final
+3,20/09/2026,03:00,Borneo FC,Bali United,1-0,Final
+3,20/09/2026,03:00,Dewa United FC,PSS Sleman,2-1,Final
+3,20/09/2026,03:00,Persijap Jepara,Persib Bandung,1-2,Final
+4,09/10/2026,03:00,Persik Kediri,Madura United,2-0,Final
+4,09/10/2026,03:00,Isenmulang Kalteng,Persebaya Surabaya,0-1,Final
+4,10/10/2026,03:00,Arema Cronus FC,Bhayangkara Presisi Indonesia,2-2,Final
+4,10/10/2026,03:00,Persita Tangerang,Garudayaksa F.C,2-1,Final
+4,10/10/2026,03:00,PSIM Yogyakarta,Persija Jakarta,0-4,Final
+4,10/10/2026,03:00,Bali United,Persijap Jepara,6-1,Final
+4,11/10/2026,03:00,Java United,Borneo FC,2-1,Final
+4,11/10/2026,03:00,PSS Sleman,PSM Makassar,3-0,Final
+4,11/10/2026,03:00,Persib Bandung,Dewa United FC,2-2,Final
+5,16/09/2026,03:00,Borneo FC,Dewa United FC,1-3,Final
+5,16/10/2026,03:00,PSIM Yogyakarta,PSM Makassar,1-2,Final
+5,16/10/2026,03:00,Java United,Bali United,3-2,Final
+5,16/10/2026,03:00,Madura United,Bhayangkara Presisi Indonesia,3-3,Final
+5,16/10/2026,03:00,Persijap Jepara,Isenmulang Kalteng,0-1,Final
+5,17/10/2026,03:00,Garudayaksa F.C,Arema Cronus FC,3-1,Final
+5,17/10/2026,03:00,Persita Tangerang,Persija Jakarta,3-2,Final
+5,18/10/2026,03:00,Persebaya Surabaya,PSS Sleman,2-2,Final
+5,18/10/2026,03:00,Persib Bandung,Persik Kediri,1-0,Final
+6,20/10/2026,03:00,Isenmulang Kalteng,Java United,1-1,Final
+6,20/10/2026,03:00,Dewa United FC,Persijap Jepara,2-0,Final
+6,20/10/2026,03:00,Bhayangkara Presisi Indonesia,PSIM Yogyakarta,1-0,Final
+6,21/10/2026,03:00,Bali United,Garudayaksa F.C,5-0,Final
+6,21/10/2026,03:00,Persija Jakarta,Arema Cronus FC,5-1,Final
+6,22/10/2026,03:00,Persik Kediri,PSS Sleman,2-1,Final
+6,22/10/2026,03:00,PSM Makassar,Persebaya Surabaya,1-0,Final
+6,22/10/2026,03:00,Madura United,Persib Bandung,1-0,Final
+6,26/11/2026,03:00,Borneo FC,Persita Tangerang,2-3,Final
+7,24/10/2026,03:00,Isenmulang Kalteng,PSIM Yogyakarta,0-0,Final
+7,24/10/2026,03:00,Persijap Jepara,Java United,1-1,Final
+7,25/10/2026,03:00,Arema Cronus FC,Dewa United FC,4-0,Final
+7,25/10/2026,03:00,Persita Tangerang,Bali United,1-1,Final
+7,25/10/2026,03:00,Garudayaksa F.C,Persib Bandung,1-2,Final
+7,26/10/2026,03:00,Bhayangkara Presisi Indonesia,PSM Makassar,0-0,Final
+7,26/10/2026,03:00,Persebaya Surabaya,Madura United,3-1,Final
+7,26/10/2026,03:00,Persija Jakarta,Persik Kediri,2-1,Final
+7,27/10/2026,03:00,PSS Sleman,Borneo FC,1-2,Final
+8,30/10/2026,03:00,Java United,Bhayangkara Presisi Indonesia,2-0,Final
+8,30/10/2026,03:00,Persebaya Surabaya,Persijap Jepara,1-1,Final
+8,31/10/2026,03:00,Arema Cronus FC,Bali United,1-3,Final
+8,31/10/2026,03:00,PSM Makassar,Madura United,0-1,Final
+8,31/10/2026,03:00,Persik Kediri,Persita Tangerang,1-5,Final
+8,31/10/2026,03:00,Dewa United FC,Persija Jakarta,2-1,Final
+8,01/11/2026,03:00,PSIM Yogyakarta,Borneo FC,2-1,Final
+8,01/11/2026,03:00,Persib Bandung,Isenmulang Kalteng,4-0,Final
+8,01/11/2026,03:00,Garudayaksa F.C,PSS Sleman,3-1,Final
+9,06/11/2026,03:00,PSIM Yogyakarta,Dewa United FC,1-2,Final
+9,06/11/2026,03:00,Madura United,Arema Cronus FC,3-0,Final
+9,07/11/2026,03:00,Borneo FC,PSM Makassar,1-1,Final
+9,07/11/2026,03:00,Persija Jakarta,Persebaya Surabaya,1-0,Final
+9,07/11/2026,03:00,Persijap Jepara,Garudayaksa F.C,1-2,Final
+9,07/11/2026,03:00,Persita Tangerang,Isenmulang Kalteng,0-1,Final
+9,08/11/2026,03:00,Bali United,Persik Kediri,3-0,Final
+9,08/11/2026,03:00,PSS Sleman,Bhayangkara Presisi Indonesia,1-1,Final
+9,08/11/2026,03:00,Java United,Persib Bandung,2-1,Final
+10,20/11/2026,03:00,Garudayaksa F.C,Madura United,1-0,Final
+10,20/11/2026,03:00,PSS Sleman,Arema Cronus FC,0-3,Final
+10,20/11/2026,03:00,Dewa United FC,Persita Tangerang,0-1,Final
+10,21/11/2026,03:00,Persebaya Surabaya,Java United,1-1,Final
+10,21/11/2026,03:00,Persik Kediri,PSIM Yogyakarta,2-2,Final
+10,21/11/2026,03:00,Bhayangkara Presisi Indonesia,Persijap Jepara,1-0,Final
+10,21/11/2026,03:00,PSM Makassar,Persija Jakarta,1-1,Final
+10,22/11/2026,03:00,Isenmulang Kalteng,Borneo FC,0-0,Final
+10,22/11/2026,03:00,Persib Bandung,Bali United,2-1,Final
+11,28/11/2026,03:00,Isenmulang Kalteng,PSS Sleman,4-2,Final
+11,28/11/2026,03:00,Bali United,Bhayangkara Presisi Indonesia,4-0,Final
+11,28/11/2026,03:00,PSIM Yogyakarta,Persijap Jepara,2-1,Final
+11,28/11/2026,03:00,PSM Makassar,Dewa United FC,0-3,Final
+11,28/11/2026,03:00,Madura United,Java United,2-2,Final
+11,28/11/2026,03:00,Persija Jakarta,Garudayaksa F.C,5-1,Final
+11,29/11/2026,03:00,Arema Cronus FC,Persebaya Surabaya,1-0,Final
+11,29/11/2026,03:00,Persita Tangerang,Persib Bandung,2-1,Final
+11,29/11/2026,03:00,Borneo FC,Persik Kediri,3-2,Final
+12,04/12/2026,03:00,Bali United,PSM Makassar,1-1,Final
+12,04/12/2026,03:00,Persik Kediri,Isenmulang Kalteng,4-2,Final
+12,04/12/2026,03:00,Dewa United FC,Madura United,1-1,Final
+12,04/12/2026,03:00,Bhayangkara Presisi Indonesia,Persija Jakarta,0-0,Final
+12,05/12/2026,03:00,Persijap Jepara,Arema Cronus FC,2-4,Final
+12,05/12/2026,03:00,Garudayaksa F.C,Borneo FC,0-2,Final
+12,05/12/2026,03:00,Java United,PSIM Yogyakarta,1-0,Final
+12,06/12/2026,03:00,Persebaya Surabaya,Persib Bandung,1-3,Final
+12,06/12/2026,03:00,PSS Sleman,Persita Tangerang,3-2,Final
+13,08/12/2026,03:00,PSM Makassar,Persik Kediri,2-1,Final
+13,08/12/2026,03:00,Isenmulang Kalteng,Persija Jakarta,1-0,Final
+13,08/12/2026,03:00,Madura United,Bali United,2-0,Final
+13,09/12/2026,03:00,Arema Cronus FC,Java United,0-3,Final
+13,09/12/2026,03:00,PSIM Yogyakarta,PSS Sleman,2-1,Final
+13,09/12/2026,03:00,Bhayangkara Presisi Indonesia,Garudayaksa F.C,2-0,Final
+13,09/12/2026,03:00,Persebaya Surabaya,Dewa United FC,0-3,Final
+13,10/12/2026,03:00,Persijap Jepara,Persita Tangerang,0-3,Final
 13,03/02/2027,03:00,Persib Bandung,Borneo FC,,
-14,12/12/2026,02:30,Madura United,Isenmulang Kalteng,,
-14,12/12/2026,06:00,Persija Jakarta,Bali United,,
-14,13/12/2026,02:30,Java United,PSM Makassar,,
-14,13/12/2026,06:00,Borneo FC,Persebaya Surabaya,,
-14,13/12/2026,06:00,Garudayaksa F.C,Dewa United FC,,
-14,14/12/2026,02:30,Persita Tangerang,Bhayangkara Presisi Indonesia,,
-14,14/12/2026,02:30,PSIM Yogyakarta,Arema Cronus FC,,
-14,14/12/2026,06:00,Persib Bandung,PSS Sleman,,
-14,14/12/2026,06:00,Persik Kediri,Persijap Jepara,,
-15,16/12/2026,02:30,Persija Jakarta,Madura United,,
-15,17/12/2026,02:30,PSM Makassar,Garudayaksa F.C,,
-15,17/12/2026,06:00,Dewa United FC,Isenmulang Kalteng,,
-15,18/12/2026,02:30,Persik Kediri,Java United,,
-15,18/12/2026,02:30,PSS Sleman,Persijap Jepara,,
-15,18/12/2026,06:00,Bali United,PSIM Yogyakarta,,
-15,18/12/2026,06:00,Persita Tangerang,Persebaya Surabaya,,
-15,20/12/2026,02:30,Bhayangkara Presisi Indonesia,Borneo FC,,
-15,20/12/2026,06:00,Arema Cronus FC,Persib Bandung,,
-16,21/12/2026,02:30,Isenmulang Kalteng,PSM Makassar,,
-16,22/12/2026,02:30,Dewa United FC,Bali United,,
-16,22/12/2026,02:30,Java United,PSS Sleman,,
-16,22/12/2026,02:30,PSIM Yogyakarta,Garudayaksa F.C,,
-16,22/12/2026,06:00,Persebaya Surabaya,Persik Kediri,,
-16,22/12/2026,06:00,Persijap Jepara,Persija Jakarta,,
-16,23/12/2026,02:30,Borneo FC,Arema Cronus FC,,
-16,23/12/2026,06:00,Madura United,Persita Tangerang,,
-16,23/12/2026,06:00,Persib Bandung,Bhayangkara Presisi Indonesia,,
-17,26/12/2026,02:30,Bali United,Persebaya Surabaya,,
-17,26/12/2026,02:30,Java United,Dewa United FC,,
-17,26/12/2026,06:00,Garudayaksa F.C,Isenmulang Kalteng,,
-17,26/12/2026,06:00,Persijap Jepara,PSM Makassar,,
-17,26/12/2026,06:00,PSS Sleman,Persija Jakarta,,
-17,27/12/2026,02:30,Arema Cronus FC,Persita Tangerang,,
-17,27/12/2026,02:30,Borneo FC,Madura United,,
-17,27/12/2026,06:00,Bhayangkara Presisi Indonesia,Persik Kediri,,
-17,27/12/2026,06:00,Persib Bandung,PSIM Yogyakarta,,
+14,12/12/2026,03:00,Madura United,Isenmulang Kalteng,0-1,Final
+14,12/12/2026,03:00,Persija Jakarta,Bali United,3-0,Final
+14,13/12/2026,03:00,Java United,PSM Makassar,0-1,Final
+14,13/12/2026,03:00,Borneo FC,Persebaya Surabaya,1-0,Final
+14,13/12/2026,03:00,Garudayaksa F.C,Dewa United FC,0-6,Final
+14,14/12/2026,03:00,Persita Tangerang,Bhayangkara Presisi Indonesia,1-1,Final
+14,14/12/2026,03:00,PSIM Yogyakarta,Arema Cronus FC,2-0,Final
+14,14/12/2026,03:00,Persib Bandung,PSS Sleman,4-2,Final
+14,14/12/2026,03:00,Persik Kediri,Persijap Jepara,4-1,Final
+15,16/12/2026,03:00,Persija Jakarta,Madura United,1-0,Final
+15,17/12/2026,03:00,PSM Makassar,Garudayaksa F.C,2-3,Final
+15,17/12/2026,03:00,Dewa United FC,Isenmulang Kalteng,2-1,Final
+15,18/12/2026,03:00,Persik Kediri,Java United,2-1,Final
+15,18/12/2026,03:00,PSS Sleman,Persijap Jepara,2-1,Final
+15,18/12/2026,03:00,Bali United,PSIM Yogyakarta,3-2,Final
+15,18/12/2026,03:00,Persita Tangerang,Persebaya Surabaya,1-0,Final
+15,20/12/2026,03:00,Bhayangkara Presisi Indonesia,Borneo FC,1-0,Final
+15,20/12/2026,03:00,Arema Cronus FC,Persib Bandung,3-6,Final
+16,21/12/2026,03:00,Isenmulang Kalteng,PSM Makassar,2-2,Final
+16,22/12/2026,03:00,Dewa United FC,Bali United,1-1,Final
+16,22/12/2026,03:00,Java United,PSS Sleman,3-3,Final
+16,22/12/2026,03:00,PSIM Yogyakarta,Garudayaksa F.C,3-1,Final
+16,22/12/2026,03:00,Persebaya Surabaya,Persik Kediri,0-2,Final
+16,22/12/2026,03:00,Persijap Jepara,Persija Jakarta,1-4,Final
+16,23/12/2026,03:00,Madura United,Persita Tangerang,1-1,Final
+16,23/12/2026,03:00,Persib Bandung,Bhayangkara Presisi Indonesia,0-0,Final
+16,24/12/2026,03:00,Borneo FC,Arema Cronus FC,4-0,Final
+17,26/12/2026,03:00,Bali United,Persebaya Surabaya,4-0,Final
+17,26/12/2026,03:00,Java United,Dewa United FC,0-5,Final
+17,26/12/2026,03:00,Garudayaksa F.C,Isenmulang Kalteng,0-1,Final
+17,26/12/2026,03:00,Persijap Jepara,PSM Makassar,1-2,Final
+17,26/12/2026,03:00,PSS Sleman,Persija Jakarta,2-2,Final
+17,27/12/2026,03:00,Bhayangkara Presisi Indonesia,Persik Kediri,2-0,Final
+17,27/12/2026,03:00,Persib Bandung,PSIM Yogyakarta,0-0,Final
+17,28/12/2026,03:00,Arema Cronus FC,Persita Tangerang,1-0,Final
+17,28/12/2026,03:00,Borneo FC,Madura United,2-0,Final
 18,07/02/2027,03:00,Dewa United FC,Persib Bandung,,
 18,07/02/2027,03:00,Persita Tangerang,PSS Sleman,,
 18,08/02/2027,03:00,Bhayangkara Presisi Indonesia,Java United,,

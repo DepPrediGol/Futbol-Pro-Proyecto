@@ -1,132 +1,132 @@
 ﻿matchday,date,time,home_team,away_team,result,status
-1,04/09/2026,07:00,Pattani FC,BG Pathum United,,
-1,05/09/2026,06:00,Chiangrai United,Chonburi FC,,
-1,05/09/2026,06:30,Bangkok United,Sisaket United,,
-1,05/09/2026,07:00,Rasisalai United,Port FC,,
-1,05/09/2026,07:30,Rayong FC,PT Prachuap FC,,
-1,06/09/2026,06:00,Ayutthaya United,Ratchaburi FC,,
-1,06/09/2026,06:30,Lamphun Warriors,Uthai Thani FC,,
-1,06/09/2026,07:00,Sukhothai FC,Buriram United,,
-2,11/09/2026,06:00,Buriram United,Chiangrai United,,
-2,11/09/2026,06:30,Port FC,Lamphun Warriors,,
-2,11/09/2026,07:00,Ratchaburi FC,Bangkok United,,
-2,12/09/2026,06:00,Sisaket United,Ayutthaya United,,
-2,12/09/2026,06:30,Uthai Thani FC,Pattani FC,,
-2,12/09/2026,07:00,BG Pathum United,Rasisalai United,,
-2,13/09/2026,06:00,PT Prachuap FC,Sukhothai FC,,
-2,13/09/2026,07:00,Chonburi FC,Rayong FC,,
-3,18/09/2026,07:00,Ayutthaya United,Uthai Thani FC,,
-3,19/09/2026,06:00,Rasisalai United,Lamphun Warriors,,
-3,19/09/2026,06:30,Pattani FC,PT Prachuap FC,,
-3,19/09/2026,07:00,Chiangrai United,Sisaket United,,
-3,20/09/2026,06:00,Chonburi FC,Buriram United,,
-3,20/09/2026,06:00,Rayong FC,Ratchaburi FC,,
-3,20/09/2026,06:30,Sukhothai FC,Port FC,,
-3,20/09/2026,07:00,Bangkok United,BG Pathum United,,
-4,10/10/2026,06:00,BG Pathum United,Ayutthaya United,,
-4,10/10/2026,06:30,Buriram United,Rayong FC,,
-4,10/10/2026,07:00,Ratchaburi FC,Sukhothai FC,,
-4,10/10/2026,07:30,Uthai Thani FC,Rasisalai United,,
-4,11/10/2026,06:00,Lamphun Warriors,Bangkok United,,
-4,11/10/2026,06:00,PT Prachuap FC,Chiangrai United,,
-4,11/10/2026,06:30,Sisaket United,Chonburi FC,,
-4,11/10/2026,07:00,Port FC,Pattani FC,,
-5,16/10/2026,07:00,Ayutthaya United,Lamphun Warriors,,
-5,17/10/2026,06:00,Sukhothai FC,Rasisalai United,,
-5,17/10/2026,06:30,Chonburi FC,PT Prachuap FC,,
-5,17/10/2026,07:00,Rayong FC,Uthai Thani FC,,
-5,18/10/2026,06:00,Bangkok United,Port FC,,
-5,18/10/2026,06:00,Sisaket United,BG Pathum United,,
-5,18/10/2026,06:30,Chiangrai United,Ratchaburi FC,,
-5,18/10/2026,07:00,Pattani FC,Buriram United,,
-6,24/10/2026,06:00,Port FC,Rayong FC,,
-6,24/10/2026,06:30,Buriram United,Sisaket United,,
-6,24/10/2026,07:00,BG Pathum United,Chiangrai United,,
-6,24/10/2026,07:30,Ratchaburi FC,Chonburi FC,,
-6,25/10/2026,05:00,PT Prachuap FC,Bangkok United,,
-6,25/10/2026,05:00,Rasisalai United,Ayutthaya United,,
-6,25/10/2026,05:30,Lamphun Warriors,Pattani FC,,
-6,25/10/2026,06:00,Uthai Thani FC,Sukhothai FC,,
-7,30/10/2026,06:00,Bangkok United,Uthai Thani FC,,
-7,30/10/2026,06:00,Buriram United,PT Prachuap FC,,
-7,30/10/2026,06:00,Chiangrai United,Port FC,,
-7,30/10/2026,06:00,Chonburi FC,BG Pathum United,,
-7,30/10/2026,06:00,Pattani FC,Rasisalai United,,
-7,30/10/2026,06:00,Rayong FC,Lamphun Warriors,,
-7,30/10/2026,06:00,Sisaket United,Ratchaburi FC,,
-7,30/10/2026,06:00,Sukhothai FC,Ayutthaya United,,
-8,06/11/2026,06:00,Lamphun Warriors,Sukhothai FC,,
-8,07/11/2026,05:00,Ayutthaya United,Pattani FC,,
-8,07/11/2026,05:30,Uthai Thani FC,Chiangrai United,,
-8,07/11/2026,06:00,Port FC,Chonburi FC,,
-8,08/11/2026,05:00,BG Pathum United,Rayong FC,,
-8,08/11/2026,05:00,Rasisalai United,Bangkok United,,
-8,08/11/2026,05:30,PT Prachuap FC,Sisaket United,,
-8,08/11/2026,06:00,Ratchaburi FC,Buriram United,,
-9,21/11/2026,05:00,Pattani FC,Sukhothai FC,,
-9,21/11/2026,05:30,Chonburi FC,Uthai Thani FC,,
-9,21/11/2026,06:00,Buriram United,BG Pathum United,,
-9,21/11/2026,06:30,Ratchaburi FC,PT Prachuap FC,,
-9,22/11/2026,05:00,Bangkok United,Ayutthaya United,,
-9,22/11/2026,05:00,Sisaket United,Port FC,,
-9,22/11/2026,05:30,Chiangrai United,Lamphun Warriors,,
-9,22/11/2026,06:00,Rayong FC,Rasisalai United,,
-10,27/11/2026,06:00,Ayutthaya United,Rayong FC,,
-10,27/11/2026,06:00,Lamphun Warriors,Chonburi FC,,
-10,27/11/2026,06:00,BG Pathum United,Ratchaburi FC,,
-10,27/11/2026,06:00,Pattani FC,Chiangrai United,,
-10,27/11/2026,06:00,Port FC,PT Prachuap FC,,
-10,27/11/2026,06:00,Rasisalai United,Buriram United,,
-10,27/11/2026,06:00,Sukhothai FC,Bangkok United,,
-10,27/11/2026,06:00,Uthai Thani FC,Sisaket United,,
-11,04/12/2026,06:00,Rayong FC,Sukhothai FC,,
-11,05/12/2026,05:00,Chonburi FC,Rasisalai United,,
-11,05/12/2026,05:30,Sisaket United,Lamphun Warriors,,
-11,05/12/2026,06:00,Bangkok United,Pattani FC,,
-11,06/12/2026,05:00,Chiangrai United,Ayutthaya United,,
-11,06/12/2026,05:00,PT Prachuap FC,BG Pathum United,,
-11,06/12/2026,05:30,Ratchaburi FC,Uthai Thani FC,,
-11,06/12/2026,06:00,Buriram United,Port FC,,
-12,12/12/2026,05:00,Lamphun Warriors,PT Prachuap FC,,
-12,12/12/2026,05:30,Sukhothai FC,Chiangrai United,,
-12,12/12/2026,06:00,Port FC,Ratchaburi FC,,
-12,12/12/2026,06:30,Ayutthaya United,Buriram United,,
-12,13/12/2026,05:00,Bangkok United,Chonburi FC,,
-12,13/12/2026,05:00,Pattani FC,Rayong FC,,
-12,13/12/2026,05:30,Uthai Thani FC,BG Pathum United,,
-12,13/12/2026,06:00,Rasisalai United,Sisaket United,,
-13,19/12/2026,05:00,Rayong FC,Bangkok United,,
-13,19/12/2026,05:30,Chiangrai United,Rasisalai United,,
-13,19/12/2026,06:00,Sisaket United,Sukhothai FC,,
-13,19/12/2026,06:30,PT Prachuap FC,Uthai Thani FC,,
-13,20/12/2026,05:00,Buriram United,Lamphun Warriors,,
-13,20/12/2026,05:00,Chonburi FC,Ayutthaya United,,
-13,20/12/2026,05:30,Ratchaburi FC,Pattani FC,,
-13,20/12/2026,06:00,BG Pathum United,Port FC,,
-14,22/12/2026,05:00,Rayong FC,Sisaket United,,
-14,22/12/2026,06:00,Bangkok United,Chiangrai United,,
-14,23/12/2026,05:00,Ayutthaya United,Port FC,,
-14,23/12/2026,05:00,Rasisalai United,PT Prachuap FC,,
-14,23/12/2026,05:30,Sukhothai FC,BG Pathum United,,
-14,23/12/2026,06:00,Uthai Thani FC,Buriram United,,
-14,24/12/2026,05:00,Pattani FC,Chonburi FC,,
-14,24/12/2026,06:00,Lamphun Warriors,Ratchaburi FC,,
-15,26/12/2026,05:00,Port FC,Uthai Thani FC,,
-15,26/12/2026,05:30,PT Prachuap FC,Ayutthaya United,,
-15,26/12/2026,06:00,Buriram United,Bangkok United,,
-15,26/12/2026,06:30,Chiangrai United,Rayong FC,,
-15,27/12/2026,05:00,Chonburi FC,Sukhothai FC,,
-15,27/12/2026,05:00,Ratchaburi FC,Rasisalai United,,
-15,27/12/2026,05:30,Sisaket United,Pattani FC,,
-15,27/12/2026,06:00,BG Pathum United,Lamphun Warriors,,
-16,31/01/2027,03:00,Bangkok United,Ratchaburi FC,,
-16,31/01/2027,03:00,Lamphun Warriors,Port FC,,
-16,31/01/2027,03:00,Chiangrai United,Buriram United,,
-16,06/02/2027,03:00,Ayutthaya United,Sisaket United,,
-16,06/02/2027,03:00,Rasisalai United,BG Pathum United,,
-16,06/02/2027,03:00,Sukhothai FC,PT Prachuap FC,,
-16,07/02/2027,03:00,Pattani FC,Uthai Thani FC,,
-16,07/02/2027,03:00,Rayong FC,Chonburi FC,,
+1,04/09/2026,03:00,Pattani FC,BG Pathum United,0-0,Final
+1,05/09/2026,03:00,Chiangrai United,Chonburi FC,1-0,Final
+1,05/09/2026,03:00,Bangkok United,Sisaket United,3-1,Final
+1,05/09/2026,03:00,Rasisalai United,Port FC,1-2,Final
+1,05/09/2026,03:00,Rayong FC,PT Prachuap FC,1-0,Final
+1,06/09/2026,03:00,Lamphun Warriors,Uthai Thani FC,1-4,Final
+1,06/09/2026,03:00,Ayutthaya United,Ratchaburi FC,2-1,Final
+1,06/09/2026,03:00,Sukhothai FC,Buriram United,1-3,Final
+2,11/09/2026,03:00,Buriram United,Chiangrai United,1-1,Final
+2,11/09/2026,03:00,Port FC,Lamphun Warriors,2-1,Final
+2,11/09/2026,03:00,Ratchaburi FC,Bangkok United,1-0,Final
+2,12/09/2026,03:00,Sisaket United,Ayutthaya United,0-1,Final
+2,12/09/2026,03:00,Uthai Thani FC,Pattani FC,1-2,Final
+2,12/09/2026,03:00,BG Pathum United,Rasisalai United,3-2,Final
+2,13/09/2026,03:00,PT Prachuap FC,Sukhothai FC,1-0,Final
+2,13/09/2026,03:00,Chonburi FC,Rayong FC,2-3,Final
+3,18/09/2026,03:00,Ayutthaya United,Uthai Thani FC,1-2,Final
+3,19/09/2026,03:00,Rasisalai United,Lamphun Warriors,1-1,Final
+3,19/09/2026,03:00,Pattani FC,PT Prachuap FC,0-3,Final
+3,19/09/2026,03:00,Chiangrai United,Sisaket United,0-1,Final
+3,20/09/2026,03:00,Chonburi FC,Buriram United,0-1,Final
+3,20/09/2026,03:00,Rayong FC,Ratchaburi FC,1-1,Final
+3,20/09/2026,03:00,Sukhothai FC,Port FC,2-1,Final
+3,20/09/2026,03:00,Bangkok United,BG Pathum United,3-2,Final
+4,09/10/2026,03:00,Ratchaburi FC,Sukhothai FC,6-0,Final
+4,10/10/2026,03:00,BG Pathum United,Ayutthaya United,1-1,Final
+4,10/10/2026,03:00,Buriram United,Rayong FC,3-2,Final
+4,10/10/2026,03:00,Uthai Thani FC,Rasisalai United,4-2,Final
+4,11/10/2026,03:00,Lamphun Warriors,Bangkok United,0-2,Final
+4,11/10/2026,03:00,PT Prachuap FC,Chiangrai United,2-1,Final
+4,11/10/2026,03:00,Sisaket United,Chonburi FC,2-1,Final
+4,11/10/2026,03:00,Port FC,Pattani FC,3-2,Final
+5,16/10/2026,03:00,Ayutthaya United,Lamphun Warriors,0-2,Final
+5,17/10/2026,03:00,Sukhothai FC,Rasisalai United,5-1,Final
+5,17/10/2026,03:00,Chonburi FC,PT Prachuap FC,1-2,Final
+5,17/10/2026,03:00,Rayong FC,Uthai Thani FC,1-1,Final
+5,18/10/2026,03:00,Bangkok United,Port FC,0-2,Final
+5,18/10/2026,03:00,Sisaket United,BG Pathum United,1-1,Final
+5,18/10/2026,03:00,Chiangrai United,Ratchaburi FC,1-2,Final
+5,18/10/2026,03:00,Pattani FC,Buriram United,0-1,Final
+6,24/10/2026,03:00,Port FC,Rayong FC,4-1,Final
+6,24/10/2026,03:00,Buriram United,Sisaket United,2-3,Final
+6,24/10/2026,03:00,BG Pathum United,Chiangrai United,2-0,Final
+6,24/10/2026,03:00,Ratchaburi FC,Chonburi FC,1-2,Final
+6,25/10/2026,03:00,PT Prachuap FC,Bangkok United,0-0,Final
+6,25/10/2026,03:00,Rasisalai United,Ayutthaya United,1-4,Final
+6,25/10/2026,03:00,Lamphun Warriors,Pattani FC,3-1,Final
+6,25/10/2026,03:00,Uthai Thani FC,Sukhothai FC,1-2,Final
+7,30/10/2026,03:00,Sisaket United,Ratchaburi FC,2-5,Final
+7,31/10/2026,03:00,Pattani FC,Rasisalai United,2-1,Final
+7,31/10/2026,03:00,Bangkok United,Uthai Thani FC,2-0,Final
+7,01/11/2026,03:00,Sukhothai FC,Ayutthaya United,0-3,Final
+7,01/11/2026,03:00,Rayong FC,Lamphun Warriors,0-4,Final
+7,02/11/2026,03:00,Chonburi FC,BG Pathum United,1-0,Final
+7,30/12/2026,03:00,Chiangrai United,Port FC,1-0,Final
+7,06/01/2027,05:00,Buriram United,PT Prachuap FC,,
+8,06/11/2026,03:00,Lamphun Warriors,Sukhothai FC,0-0,Final
+8,07/11/2026,03:00,Ayutthaya United,Pattani FC,2-1,Final
+8,07/11/2026,03:00,Port FC,Chonburi FC,1-1,Final
+8,07/11/2026,03:00,Uthai Thani FC,Chiangrai United,2-2,Final
+8,08/11/2026,03:00,BG Pathum United,Rayong FC,3-0,Final
+8,08/11/2026,03:00,Rasisalai United,Bangkok United,0-3,Final
+8,08/11/2026,03:00,PT Prachuap FC,Sisaket United,2-1,Final
+8,08/11/2026,03:00,Ratchaburi FC,Buriram United,1-2,Final
+9,21/11/2026,03:00,Pattani FC,Sukhothai FC,1-5,Final
+9,21/11/2026,03:00,Chonburi FC,Uthai Thani FC,1-2,Final
+9,21/11/2026,03:00,Ratchaburi FC,PT Prachuap FC,0-1,Final
+9,22/11/2026,03:00,Bangkok United,Ayutthaya United,2-1,Final
+9,22/11/2026,03:00,Chiangrai United,Lamphun Warriors,5-0,Final
+9,22/11/2026,03:00,Rayong FC,Rasisalai United,1-0,Final
+9,30/12/2026,03:00,Buriram United,BG Pathum United,0-2,Final
+9,10/01/2027,05:00,Sisaket United,Port FC,,
+10,27/11/2026,03:00,Uthai Thani FC,Sisaket United,2-2,Final
+10,28/11/2026,03:00,Pattani FC,Chiangrai United,1-5,Final
+10,28/11/2026,03:00,Rasisalai United,Buriram United,1-5,Final
+10,28/11/2026,03:00,Lamphun Warriors,Chonburi FC,3-0,Final
+10,29/11/2026,03:00,Sukhothai FC,Bangkok United,0-0,Final
+10,29/11/2026,03:00,Ayutthaya United,Rayong FC,2-2,Final
+10,29/11/2026,03:00,Port FC,PT Prachuap FC,1-1,Final
+10,03/01/2027,06:00,BG Pathum United,Ratchaburi FC,,
+11,04/12/2026,03:00,Rayong FC,Sukhothai FC,5-1,Final
+11,05/12/2026,03:00,Chonburi FC,Rasisalai United,4-2,Final
+11,05/12/2026,03:00,Sisaket United,Lamphun Warriors,3-1,Final
+11,05/12/2026,03:00,Bangkok United,Pattani FC,4-0,Final
+11,06/12/2026,03:00,Chiangrai United,Ayutthaya United,1-1,Final
+11,06/12/2026,03:00,Ratchaburi FC,Uthai Thani FC,2-2,Final
+11,06/12/2026,03:00,Buriram United,Port FC,1-1,Final
+11,07/12/2026,03:00,PT Prachuap FC,BG Pathum United,1-1,Final
+12,12/12/2026,03:00,Lamphun Warriors,PT Prachuap FC,2-3,Final
+12,12/12/2026,03:00,Sukhothai FC,Chiangrai United,2-2,Final
+12,12/12/2026,03:00,Port FC,Ratchaburi FC,2-0,Final
+12,12/12/2026,03:00,Ayutthaya United,Buriram United,1-1,Final
+12,13/12/2026,03:00,Bangkok United,Chonburi FC,0-2,Final
+12,13/12/2026,03:00,Pattani FC,Rayong FC,2-2,Final
+12,13/12/2026,03:00,Uthai Thani FC,BG Pathum United,0-1,Final
+12,13/12/2026,03:00,Rasisalai United,Sisaket United,0-1,Final
+13,19/12/2026,03:00,Rayong FC,Bangkok United,2-1,Final
+13,19/12/2026,03:00,Chiangrai United,Rasisalai United,0-1,Final
+13,19/12/2026,03:00,Sisaket United,Sukhothai FC,0-0,Final
+13,19/12/2026,03:00,PT Prachuap FC,Uthai Thani FC,4-0,Final
+13,20/12/2026,03:00,Buriram United,Lamphun Warriors,5-1,Final
+13,20/12/2026,03:00,Chonburi FC,Ayutthaya United,1-1,Final
+13,20/12/2026,03:00,Ratchaburi FC,Pattani FC,2-0,Final
+13,17/01/2027,05:00,BG Pathum United,Port FC,,
+14,22/12/2026,03:00,Rayong FC,Sisaket United,4-1,Final
+14,22/12/2026,03:00,Bangkok United,Chiangrai United,0-1,Final
+14,23/12/2026,03:00,Rasisalai United,PT Prachuap FC,2-0,Final
+14,23/12/2026,03:00,Sukhothai FC,BG Pathum United,0-1,Final
+14,23/12/2026,03:00,Uthai Thani FC,Buriram United,1-1,Final
+14,24/12/2026,03:00,Pattani FC,Chonburi FC,1-1,Final
+14,24/12/2026,03:00,Lamphun Warriors,Ratchaburi FC,2-3,Final
+14,23/01/2027,05:00,Ayutthaya United,Port FC,,
+15,26/12/2026,03:00,Buriram United,Bangkok United,3-0,Final
+15,26/12/2026,03:00,PT Prachuap FC,Ayutthaya United,3-1,Final
+15,26/12/2026,03:00,Port FC,Uthai Thani FC,0-1,Final
+15,26/12/2026,03:00,Chiangrai United,Rayong FC,1-0,Final
+15,27/12/2026,03:00,Chonburi FC,Sukhothai FC,2-0,Final
+15,27/12/2026,03:00,Ratchaburi FC,Rasisalai United,4-1,Final
+15,27/12/2026,03:00,Sisaket United,Pattani FC,0-0,Final
+15,27/12/2026,03:00,BG Pathum United,Lamphun Warriors,0-2,Final
+16,31/01/2027,05:00,Bangkok United,Ratchaburi FC,,
+16,31/01/2027,05:30,Lamphun Warriors,Port FC,,
+16,31/01/2027,06:00,Chiangrai United,Buriram United,,
+16,06/02/2027,05:00,Ayutthaya United,Sisaket United,,
+16,06/02/2027,05:30,Rasisalai United,BG Pathum United,,
+16,06/02/2027,06:00,Sukhothai FC,PT Prachuap FC,,
+16,07/02/2027,05:00,Pattani FC,Uthai Thani FC,,
+16,07/02/2027,06:00,Rayong FC,Chonburi FC,,
 17,12/02/2027,03:00,Buriram United,Chonburi FC,,
 17,12/02/2027,03:00,Lamphun Warriors,Rasisalai United,,
 17,12/02/2027,03:00,BG Pathum United,Bangkok United,,

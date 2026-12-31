@@ -1,11 +1,183 @@
 ﻿matchday,date,time,home_team,away_team,result,status
-,11/05/2026,03:00,Racing United,Portmore United,3-3,Final
-,11/05/2026,03:00,Cavalier FC,Waterhouse FC,2-2,Final
-,14/05/2026,03:00,Waterhouse FC,Cavalier FC,0-2,Final
-,14/05/2026,03:00,Portmore United,Racing United,2-0,Final
-,18/05/2026,03:00,Cavalier FC,Montego Bay United FC,0-1,Final
-,18/05/2026,03:00,Portmore United,Mount Pleasant Academy,0-1,Final
-,21/05/2026,03:00,Mount Pleasant Academy,Portmore United,2-4,Final
-,21/05/2026,03:00,Montego Bay United FC,Cavalier FC,0-2,Final
-,25/05/2026,03:00,Montego Bay United FC,Mount Pleasant Academy,2-3,Final
-,25/05/2026,03:00,Cavalier FC,Portmore United,3-5,Final
+1,13/09/2026,03:00,Dunbeholden FC,Cavalier FC,1-2,Final
+1,13/09/2026,03:00,Montego Bay United FC,Chapelton Maroons,2-0,Final
+1,13/09/2026,03:00,Tivoli Gardens,Humble Lions,3-0,Final
+1,13/09/2026,03:00,Tru-Juice FC,Mount Pleasant Academy,4-0,Final
+1,15/09/2026,03:00,Molynes United,Treasure Beach FC,3-2,Final
+1,15/09/2026,03:00,Racing United,Arnett Gardens,3-2,Final
+1,08/10/2026,03:00,Portmore United,Waterhouse FC,1-1,Final
+2,20/09/2026,03:00,Chapelton Maroons,Molynes United,2-1,Final
+2,20/09/2026,03:00,Montego Bay United FC,Tru-Juice FC,0-0,Final
+2,20/09/2026,03:00,Mount Pleasant Academy,Racing United,0-1,Final
+2,20/09/2026,03:00,Treasure Beach FC,Tivoli Gardens,1-1,Final
+2,22/09/2026,03:00,Humble Lions,Waterhouse FC,0-5,Final
+2,22/09/2026,03:00,Arnett Gardens,Dunbeholden FC,3-0,Final
+2,07/01/2027,14:00,Cavalier FC,Portmore United,,
+3,27/09/2026,03:00,Cavalier FC,Arnett Gardens,3-2,Final
+3,27/09/2026,03:00,Portmore United,Humble Lions,4-1,Final
+3,27/09/2026,03:00,Molynes United,Tru-Juice FC,0-1,Final
+3,27/09/2026,03:00,Tivoli Gardens,Chapelton Maroons,1-1,Final
+3,27/09/2026,03:00,Dunbeholden FC,Mount Pleasant Academy,0-2,Final
+3,28/09/2026,03:00,Racing United,Montego Bay United FC,0-1,Final
+3,28/09/2026,03:00,Waterhouse FC,Treasure Beach FC,2-0,Final
+4,04/10/2026,03:00,Montego Bay United FC,Dunbeholden FC,1-0,Final
+4,04/10/2026,03:00,Treasure Beach FC,Humble Lions,1-1,Final
+4,04/10/2026,03:00,Tru-Juice FC,Tivoli Gardens,0-2,Final
+4,05/10/2026,03:00,Molynes United,Racing United,0-6,Final
+4,05/10/2026,03:00,Mount Pleasant Academy,Cavalier FC,1-1,Final
+4,06/10/2026,03:00,Chapelton Maroons,Waterhouse FC,0-6,Final
+4,06/10/2026,03:00,Arnett Gardens,Portmore United,1-1,Final
+5,11/10/2026,03:00,Humble Lions,Chapelton Maroons,0-0,Final
+5,11/10/2026,03:00,Dunbeholden FC,Molynes United,1-0,Final
+5,11/10/2026,03:00,Cavalier FC,Montego Bay United FC,1-3,Final
+5,13/10/2026,03:00,Tivoli Gardens,Racing United,3-4,Final
+5,13/10/2026,03:00,Waterhouse FC,Tru-Juice FC,1-1,Final
+5,05/11/2026,03:00,Portmore United,Treasure Beach FC,2-0,Final
+5,06/11/2026,03:00,Arnett Gardens,Mount Pleasant Academy,1-1,Final
+6,18/10/2026,03:00,Tivoli Gardens,Dunbeholden FC,3-0,Final
+6,18/10/2026,03:00,Chapelton Maroons,Treasure Beach FC,1-0,Final
+6,18/10/2026,03:00,Montego Bay United FC,Arnett Gardens,2-2,Final
+6,18/10/2026,03:00,Tru-Juice FC,Humble Lions,4-0,Final
+6,20/10/2026,03:00,Molynes United,Cavalier FC,1-0,Final
+6,20/10/2026,03:00,Racing United,Waterhouse FC,0-0,Final
+6,09/12/2026,03:00,Mount Pleasant Academy,Portmore United,1-2,Final
+7,25/10/2026,03:00,Cavalier FC,Tivoli Gardens,2-1,Final
+7,25/10/2026,03:00,Humble Lions,Racing United,1-2,Final
+7,25/10/2026,03:00,Portmore United,Chapelton Maroons,0-0,Final
+7,25/10/2026,03:00,Treasure Beach FC,Tru-Juice FC,0-5,Final
+7,26/10/2026,03:00,Waterhouse FC,Dunbeholden FC,2-0,Final
+7,26/10/2026,03:00,Arnett Gardens,Molynes United,4-1,Final
+7,27/10/2026,03:00,Mount Pleasant Academy,Montego Bay United FC,2-1,Final
+8,01/11/2026,03:00,Dunbeholden FC,Humble Lions,3-0,Final
+8,01/11/2026,03:00,Montego Bay United FC,Portmore United,2-2,Final
+8,01/11/2026,03:00,Racing United,Treasure Beach FC,3-4,Final
+8,01/11/2026,03:00,Tivoli Gardens,Arnett Gardens,1-1,Final
+8,01/11/2026,03:00,Tru-Juice FC,Chapelton Maroons,1-0,Final
+8,02/11/2026,03:00,Molynes United,Mount Pleasant Academy,1-2,Final
+8,03/11/2026,03:00,Waterhouse FC,Cavalier FC,2-1,Final
+9,08/11/2026,03:00,Humble Lions,Cavalier FC,0-3,Final
+9,08/11/2026,03:00,Montego Bay United FC,Molynes United,2-2,Final
+9,08/11/2026,03:00,Mount Pleasant Academy,Tivoli Gardens,2-1,Final
+9,08/11/2026,03:00,Portmore United,Tru-Juice FC,1-2,Final
+9,08/11/2026,03:00,Treasure Beach FC,Dunbeholden FC,1-1,Final
+9,09/11/2026,03:00,Chapelton Maroons,Racing United,0-0,Final
+9,10/11/2026,03:00,Arnett Gardens,Waterhouse FC,1-0,Final
+10,15/11/2026,03:00,Cavalier FC,Treasure Beach FC,3-1,Final
+10,15/11/2026,03:00,Dunbeholden FC,Chapelton Maroons,2-1,Final
+10,15/11/2026,03:00,Humble Lions,Arnett Gardens,0-3,Final
+10,15/11/2026,03:00,Racing United,Tru-Juice FC,0-2,Final
+10,15/11/2026,03:00,Tivoli Gardens,Montego Bay United FC,0-4,Final
+10,15/11/2026,03:00,Molynes United,Portmore United,2-5,Final
+10,16/11/2026,19:00,Waterhouse FC,Mount Pleasant Academy,,
+11,20/01/2027,14:00,Montego Bay United FC,Waterhouse FC,,
+11,20/01/2027,14:00,Treasure Beach FC,Arnett Gardens,,
+11,20/01/2027,14:00,Tru-Juice FC,Dunbeholden FC,,
+11,21/01/2027,14:00,Chapelton Maroons,Cavalier FC,,
+11,21/01/2027,14:00,Molynes United,Tivoli Gardens,,
+11,21/01/2027,14:00,Mount Pleasant Academy,Humble Lions,,
+11,21/01/2027,14:00,Portmore United,Racing United,,
+12,29/11/2026,03:00,Cavalier FC,Tru-Juice FC,0-2,Final
+12,29/11/2026,03:00,Dunbeholden FC,Racing United,2-2,Final
+12,29/11/2026,03:00,Humble Lions,Montego Bay United FC,1-5,Final
+12,30/11/2026,03:00,Waterhouse FC,Molynes United,0-0,Final
+12,01/12/2026,03:00,Arnett Gardens,Chapelton Maroons,3-0,Final
+12,13/12/2026,03:00,Treasure Beach FC,Mount Pleasant Academy,1-7,Final
+12,13/12/2026,03:00,Tivoli Gardens,Portmore United,1-2,Final
+13,06/12/2026,03:00,Montego Bay United FC,Treasure Beach FC,9-0,Final
+13,06/12/2026,03:00,Tivoli Gardens,Waterhouse FC,1-1,Final
+13,06/12/2026,03:00,Tru-Juice FC,Arnett Gardens,2-0,Final
+13,07/12/2026,03:00,Molynes United,Humble Lions,6-1,Final
+13,08/12/2026,03:00,Racing United,Cavalier FC,0-0,Final
+13,16/12/2026,03:00,Chapelton Maroons,Mount Pleasant Academy,0-4,Final
+13,16/12/2026,03:00,Portmore United,Dunbeholden FC,0-0,Final
+14,20/12/2026,03:00,Treasure Beach FC,Molynes United,,
+14,20/12/2026,03:00,Cavalier FC,Dunbeholden FC,2-3,Final
+14,20/12/2026,03:00,Humble Lions,Tivoli Gardens,0-1,Final
+14,20/12/2026,03:00,Mount Pleasant Academy,Tru-Juice FC,1-0,Final
+14,21/12/2026,03:00,Waterhouse FC,Portmore United,2-0,Final
+14,21/12/2026,03:00,Chapelton Maroons,Montego Bay United FC,2-1,Final
+14,22/12/2026,03:00,Arnett Gardens,Racing United,2-0,Final
+15,23/12/2026,03:00,Portmore United,Cavalier FC,2-0,Final
+15,23/12/2026,03:00,Tivoli Gardens,Treasure Beach FC,4-2,Final
+15,24/12/2026,03:00,Waterhouse FC,Humble Lions,6-0,Final
+15,24/12/2026,03:00,Dunbeholden FC,Arnett Gardens,1-0,Final
+15,24/12/2026,03:00,Molynes United,Chapelton Maroons,2-3,Final
+15,24/12/2026,03:00,Racing United,Mount Pleasant Academy,0-3,Final
+15,24/12/2026,03:00,Tru-Juice FC,Montego Bay United FC,1-2,Final
+16,27/12/2026,03:00,Chapelton Maroons,Tivoli Gardens,1-1,Final
+16,27/12/2026,03:00,Humble Lions,Portmore United,1-3,Final
+16,27/12/2026,03:00,Mount Pleasant Academy,Dunbeholden FC,1-0,Final
+16,27/12/2026,03:00,Treasure Beach FC,Waterhouse FC,1-6,Final
+16,28/12/2026,03:00,Montego Bay United FC,Racing United,6-1,Final
+16,28/12/2026,03:00,Tru-Juice FC,Molynes United,3-0,Final
+16,29/12/2026,03:00,Arnett Gardens,Cavalier FC,1-1,Final
+17,30/12/2026,03:00,Dunbeholden FC,Montego Bay United FC,2-2,Final
+17,30/12/2026,03:00,Humble Lions,Treasure Beach FC,1-1,Final
+17,30/12/2026,17:00,Waterhouse FC,Chapelton Maroons,,
+17,31/12/2026,14:00,Tivoli Gardens,Tru-Juice FC,,
+17,31/12/2026,14:00,Racing United,Molynes United,,
+17,31/12/2026,14:00,Cavalier FC,Mount Pleasant Academy,,
+17,31/12/2026,14:00,Portmore United,Arnett Gardens,,
+18,03/01/2027,14:00,Chapelton Maroons,Humble Lions,,
+18,03/01/2027,14:00,Molynes United,Dunbeholden FC,,
+18,03/01/2027,14:00,Racing United,Tivoli Gardens,,
+18,03/01/2027,14:00,Tru-Juice FC,Waterhouse FC,,
+18,03/01/2027,14:00,Mount Pleasant Academy,Arnett Gardens,,
+18,04/01/2027,16:05,Treasure Beach FC,Portmore United,,
+18,04/01/2027,19:00,Montego Bay United FC,Cavalier FC,,
+19,10/01/2027,14:00,Treasure Beach FC,Chapelton Maroons,,
+19,10/01/2027,14:00,Humble Lions,Tru-Juice FC,,
+19,10/01/2027,14:00,Cavalier FC,Molynes United,,
+19,10/01/2027,17:00,Waterhouse FC,Racing United,,
+19,10/01/2027,18:00,Arnett Gardens,Montego Bay United FC,,
+19,11/01/2027,16:05,Dunbeholden FC,Tivoli Gardens,,
+19,11/01/2027,19:00,Portmore United,Mount Pleasant Academy,,
+20,17/01/2027,14:00,Chapelton Maroons,Portmore United,,
+20,17/01/2027,14:00,Tru-Juice FC,Treasure Beach FC,,
+20,17/01/2027,14:00,Dunbeholden FC,Waterhouse FC,,
+20,17/01/2027,14:00,Molynes United,Arnett Gardens,,
+20,17/01/2027,17:00,Montego Bay United FC,Mount Pleasant Academy,,
+20,18/01/2027,16:05,Tivoli Gardens,Cavalier FC,,
+20,18/01/2027,19:00,Racing United,Humble Lions,,
+21,24/01/2027,14:00,Portmore United,Montego Bay United FC,,
+21,24/01/2027,14:00,Treasure Beach FC,Racing United,,
+21,24/01/2027,14:00,Chapelton Maroons,Tru-Juice FC,,
+21,24/01/2027,14:00,Mount Pleasant Academy,Molynes United,,
+21,24/01/2027,14:05,Humble Lions,Dunbeholden FC,,
+21,25/01/2027,16:05,Cavalier FC,Waterhouse FC,,
+21,25/01/2027,19:00,Arnett Gardens,Tivoli Gardens,,
+22,27/01/2027,14:00,Molynes United,Montego Bay United FC,,
+22,27/01/2027,14:00,Tru-Juice FC,Portmore United,,
+22,28/01/2027,14:00,Cavalier FC,Humble Lions,,
+22,28/01/2027,14:00,Tivoli Gardens,Mount Pleasant Academy,,
+22,28/01/2027,14:00,Racing United,Chapelton Maroons,,
+22,28/01/2027,16:00,Dunbeholden FC,Treasure Beach FC,,
+22,28/01/2027,18:00,Waterhouse FC,Arnett Gardens,,
+23,31/01/2027,14:00,Treasure Beach FC,Cavalier FC,,
+23,31/01/2027,14:00,Tru-Juice FC,Racing United,,
+23,31/01/2027,14:00,Montego Bay United FC,Tivoli Gardens,,
+23,31/01/2027,14:00,Mount Pleasant Academy,Waterhouse FC,,
+23,31/01/2027,18:00,Arnett Gardens,Humble Lions,,
+23,01/02/2027,16:05,Chapelton Maroons,Dunbeholden FC,,
+23,01/02/2027,19:00,Portmore United,Molynes United,,
+24,03/02/2027,14:00,Humble Lions,Mount Pleasant Academy,,
+24,03/02/2027,17:00,Waterhouse FC,Montego Bay United FC,,
+24,03/02/2027,18:00,Arnett Gardens,Treasure Beach FC,,
+24,04/02/2027,14:00,Cavalier FC,Chapelton Maroons,,
+24,04/02/2027,14:00,Tivoli Gardens,Molynes United,,
+24,04/02/2027,14:00,Dunbeholden FC,Tru-Juice FC,,
+24,04/02/2027,14:00,Racing United,Portmore United,,
+25,07/02/2027,14:00,Tru-Juice FC,Cavalier FC,,
+25,07/02/2027,14:00,Racing United,Dunbeholden FC,,
+25,07/02/2027,14:00,Molynes United,Waterhouse FC,,
+25,07/02/2027,14:00,Portmore United,Tivoli Gardens,,
+25,07/02/2027,14:00,Chapelton Maroons,Arnett Gardens,,
+25,08/02/2027,16:05,Mount Pleasant Academy,Treasure Beach FC,,
+25,08/02/2027,19:00,Montego Bay United FC,Humble Lions,,
+26,10/02/2027,14:00,Cavalier FC,Racing United,,
+26,10/02/2027,14:00,Dunbeholden FC,Portmore United,,
+26,10/02/2027,17:00,Waterhouse FC,Tivoli Gardens,,
+26,10/02/2027,18:00,Arnett Gardens,Tru-Juice FC,,
+26,11/02/2027,14:00,Mount Pleasant Academy,Chapelton Maroons,,
+26,11/02/2027,14:00,Humble Lions,Molynes United,,
+26,11/02/2027,14:00,Treasure Beach FC,Montego Bay United FC,,

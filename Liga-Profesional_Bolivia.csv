@@ -135,43 +135,107 @@
 17,27/08/2026,03:00,Always Ready,Club Aurora,2-2,Final
 17,28/08/2026,03:00,Independiente Petrolero,CD Guabirá,3-1,Final
 17,28/08/2026,03:00,Bolívar,ABB,4-1,Final
-18,04/09/2026,14:00,CDT Real Oruro,San Antonio Bulo Bulo,,
-18,04/09/2026,16:15,ABB,Universitario de Vinto,,
-18,05/09/2026,14:00,CD Guabirá,Real Potosí,,
-18,05/09/2026,16:15,Club Aurora,GV San José,,
-18,05/09/2026,18:30,Oriente Petrolero,Always Ready,,
-18,06/09/2026,14:00,Independiente Petrolero,Bolívar,,
-18,06/09/2026,16:15,The Strongest,Real Tomayapo,,
-18,06/09/2026,19:00,Nacional Potosí,Blooming,,
-19,11/09/2026,17:00,San Antonio Bulo Bulo,Club Aurora,,
-19,11/09/2026,19:00,Real Potosí,Oriente Petrolero,,
-19,12/09/2026,14:00,GV San José,Nacional Potosí,,
-19,12/09/2026,16:15,The Strongest,CDT Real Oruro,,
-19,12/09/2026,18:30,Blooming,ABB,,
-19,13/09/2026,14:00,Always Ready,CD Guabirá,,
-19,13/09/2026,16:15,Universitario de Vinto,Independiente Petrolero,,
-19,13/09/2026,18:30,Real Tomayapo,Bolívar,,
-20,15/09/2026,14:00,CDT Real Oruro,Real Potosí,,
-20,15/09/2026,16:15,ABB,The Strongest,,
-20,16/09/2026,14:00,CD Guabirá,Club Aurora,,
-20,16/09/2026,17:30,Nacional Potosí,Always Ready,,
-20,16/09/2026,19:30,Blooming,Universitario de Vinto,,
-20,17/09/2026,17:30,Real Tomayapo,Oriente Petrolero,,
-20,17/09/2026,19:30,Bolívar,GV San José,,
-20,18/09/2026,18:00,Independiente Petrolero,San Antonio Bulo Bulo,,
-21,09/10/2026,14:00,San Antonio Bulo Bulo,Real Tomayapo,,
-21,10/10/2026,14:00,Universitario de Vinto,CDT Real Oruro,,
-21,10/10/2026,18:30,Oriente Petrolero,ABB,,
-21,11/10/2026,14:00,Real Potosí,The Strongest,,
-21,11/10/2026,16:15,Club Aurora,Nacional Potosí,,
-21,11/10/2026,18:30,Bolívar,Blooming,,
-21,12/10/2026,14:00,GV San José,CD Guabirá,,
-21,12/10/2026,16:15,Always Ready,Independiente Petrolero,,
-22,16/10/2026,14:00,ABB,Real Potosí,,
-22,16/10/2026,19:00,Real Tomayapo,GV San José,,
-22,17/10/2026,14:00,CDT Real Oruro,Club Aurora,,
-22,17/10/2026,16:15,Universitario de Vinto,San Antonio Bulo Bulo,,
-22,17/10/2026,18:30,Blooming,Independiente Petrolero,,
-22,18/10/2026,14:00,Nacional Potosí,Bolívar,,
-22,18/10/2026,16:15,The Strongest,Always Ready,,
-22,18/10/2026,18:30,CD Guabirá,Oriente Petrolero,,
+18,04/09/2026,03:00,CDT Real Oruro,San Antonio Bulo Bulo,2-0,Final
+18,04/09/2026,03:00,ABB,Universitario de Vinto,2-0,Final
+18,05/09/2026,03:00,CD Guabirá,Real Potosí,1-1,Final
+18,05/09/2026,03:00,Club Aurora,GV San José,3-0,Final
+18,06/09/2026,03:00,Oriente Petrolero,Always Ready,1-2,Final
+18,06/09/2026,03:00,Independiente Petrolero,Bolívar,0-4,Final
+18,07/09/2026,03:00,The Strongest,Real Tomayapo,3-1,Final
+18,07/09/2026,03:00,Nacional Potosí,Blooming,2-1,Final
+19,12/09/2026,03:00,San Antonio Bulo Bulo,Club Aurora,0-2,Final
+19,12/09/2026,03:00,Real Potosí,Oriente Petrolero,2-1,Final
+19,12/09/2026,03:00,GV San José,Nacional Potosí,0-3,Final
+19,12/09/2026,03:00,The Strongest,CDT Real Oruro,5-0,Final
+19,13/09/2026,03:00,Blooming,ABB,6-1,Final
+19,13/09/2026,03:00,Always Ready,CD Guabirá,6-0,Final
+19,13/09/2026,03:00,Universitario de Vinto,Independiente Petrolero,3-1,Final
+19,14/09/2026,03:00,Real Tomayapo,Bolívar,1-2,Final
+20,15/09/2026,03:00,CDT Real Oruro,Real Potosí,0-2,Final
+20,15/09/2026,03:00,ABB,The Strongest,1-2,Final
+20,16/09/2026,03:00,CD Guabirá,Club Aurora,3-1,Final
+20,17/09/2026,03:00,Nacional Potosí,Always Ready,0-4,Final
+20,17/09/2026,03:00,Blooming,Universitario de Vinto,1-1,Final
+20,18/09/2026,03:00,Real Tomayapo,Oriente Petrolero,0-2,Final
+20,18/09/2026,03:00,Bolívar,GV San José,4-2,Final
+20,19/09/2026,03:00,Independiente Petrolero,San Antonio Bulo Bulo,1-3,Final
+21,09/10/2026,03:00,San Antonio Bulo Bulo,Real Tomayapo,0-0,Final
+21,10/10/2026,03:00,Universitario de Vinto,CDT Real Oruro,1-3,Final
+21,11/10/2026,03:00,Oriente Petrolero,ABB,1-0,Final
+21,11/10/2026,03:00,Real Potosí,The Strongest,1-0,Final
+21,11/10/2026,03:00,Club Aurora,Nacional Potosí,2-2,Final
+21,12/10/2026,03:00,Bolívar,Blooming,1-0,Final
+21,12/10/2026,03:00,GV San José,CD Guabirá,4-1,Final
+21,12/10/2026,03:00,Always Ready,Independiente Petrolero,2-0,Final
+22,16/10/2026,03:00,ABB,Real Potosí,0-1,Final
+22,17/10/2026,03:00,Real Tomayapo,GV San José,1-0,Final
+22,17/10/2026,03:00,CDT Real Oruro,Club Aurora,1-0,Final
+22,17/10/2026,03:00,Universitario de Vinto,San Antonio Bulo Bulo,2-1,Final
+22,18/10/2026,03:00,Blooming,Independiente Petrolero,0-0,Final
+22,18/10/2026,03:00,Nacional Potosí,Bolívar,0-1,Final
+22,18/10/2026,03:00,The Strongest,Always Ready,2-1,Final
+22,19/10/2026,03:00,CD Guabirá,Oriente Petrolero,1-1,Final
+23,24/10/2026,03:00,GV San José,Blooming,2-1,Final
+23,24/10/2026,03:00,San Antonio Bulo Bulo,Real Potosí,2-1,Final
+23,25/10/2026,03:00,Independiente Petrolero,ABB,4-2,Final
+23,25/10/2026,03:00,Always Ready,CDT Real Oruro,5-1,Final
+23,25/10/2026,03:00,Club Aurora,Real Tomayapo,1-0,Final
+23,26/10/2026,03:00,Oriente Petrolero,The Strongest,2-1,Final
+23,26/10/2026,03:00,Nacional Potosí,CD Guabirá,3-0,Final
+23,27/10/2026,03:00,Bolívar,Universitario de Vinto,2-1,Final
+24,30/10/2026,03:00,Real Potosí,Independiente Petrolero,1-1,Final
+24,31/10/2026,03:00,Oriente Petrolero,Club Aurora,1-1,Final
+24,31/10/2026,03:00,CDT Real Oruro,Nacional Potosí,1-1,Final
+24,31/10/2026,03:00,ABB,San Antonio Bulo Bulo,2-3,Final
+24,01/11/2026,03:00,The Strongest,GV San José,4-2,Final
+24,01/11/2026,03:00,CD Guabirá,Bolívar,1-2,Final
+24,02/11/2026,03:00,Universitario de Vinto,Always Ready,1-3,Final
+24,02/11/2026,03:00,Real Tomayapo,Blooming,1-2,Final
+25,07/11/2026,03:00,Independiente Petrolero,Real Tomayapo,0-2,Final
+25,07/11/2026,03:00,GV San José,CDT Real Oruro,1-3,Final
+25,07/11/2026,03:00,Always Ready,ABB,3-2,Final
+25,08/11/2026,03:00,CD Guabirá,San Antonio Bulo Bulo,5-1,Final
+25,08/11/2026,03:00,Nacional Potosí,Real Potosí,1-1,Final
+25,08/11/2026,03:00,Bolívar,The Strongest,1-0,Final
+25,09/11/2026,03:00,Blooming,Oriente Petrolero,0-1,Final
+25,10/11/2026,03:00,Club Aurora,Universitario de Vinto,1-1,Final
+26,21/11/2026,03:00,Real Tomayapo,Nacional Potosí,1-5,Final
+26,21/11/2026,03:00,ABB,Club Aurora,1-2,Final
+26,22/11/2026,03:00,Oriente Petrolero,Independiente Petrolero,2-2,Final
+26,22/11/2026,03:00,Real Potosí,Bolívar,1-0,Final
+26,22/11/2026,03:00,The Strongest,Blooming,4-0,Final
+26,23/11/2026,03:00,San Antonio Bulo Bulo,Always Ready,0-3,Final
+26,23/11/2026,03:00,CDT Real Oruro,CD Guabirá,0-3,Final
+26,23/11/2026,03:00,Universitario de Vinto,GV San José,3-0,Final
+27,28/11/2026,03:00,Independiente Petrolero,CDT Real Oruro,4-1,Final
+27,28/11/2026,03:00,ABB,Real Tomayapo,1-0,Final
+27,28/11/2026,03:00,GV San José,Real Potosí,2-3,Final
+27,28/11/2026,03:00,CD Guabirá,Universitario de Vinto,0-2,Final
+27,29/11/2026,03:00,Nacional Potosí,Oriente Petrolero,5-0,Final
+27,29/11/2026,03:00,Club Aurora,The Strongest,2-1,Final
+27,29/11/2026,03:00,Bolívar,Always Ready,2-2,Final
+27,30/11/2026,03:00,Blooming,San Antonio Bulo Bulo,2-0,Final
+28,01/12/2026,03:00,CDT Real Oruro,ABB,1-5,Final
+28,01/12/2026,03:00,Real Tomayapo,CD Guabirá,0-0,Final
+28,02/12/2026,03:00,Real Potosí,Universitario de Vinto,0-1,Final
+28,02/12/2026,03:00,Always Ready,Blooming,6-0,Final
+28,02/12/2026,03:00,The Strongest,Nacional Potosí,2-2,Final
+28,03/12/2026,03:00,Oriente Petrolero,Bolívar,1-3,Final
+28,03/12/2026,03:00,San Antonio Bulo Bulo,GV San José,2-1,Final
+28,04/12/2026,03:00,Club Aurora,Independiente Petrolero,1-1,Final
+29,05/12/2026,03:00,CDT Real Oruro,Real Tomayapo,0-1,Final
+29,05/12/2026,03:00,Universitario de Vinto,Oriente Petrolero,0-0,Final
+29,06/12/2026,03:00,CD Guabirá,ABB,2-0,Final
+29,06/12/2026,03:00,Bolívar,Club Aurora,2-1,Final
+29,06/12/2026,03:00,Always Ready,GV San José,5-0,Final
+29,08/12/2026,03:00,Nacional Potosí,San Antonio Bulo Bulo,3-0,Final
+29,08/12/2026,03:00,Independiente Petrolero,The Strongest,3-5,Final
+29,08/12/2026,03:00,Blooming,Real Potosí,0-2,Final
+30,11/12/2026,03:00,The Strongest,CD Guabirá,1-2,Final
+30,11/12/2026,03:00,Club Aurora,Blooming,2-1,Final
+30,12/12/2026,03:00,Oriente Petrolero,CDT Real Oruro,2-1,Final
+30,12/12/2026,03:00,Real Tomayapo,Universitario de Vinto,2-1,Final
+30,12/12/2026,03:00,ABB,Nacional Potosí,1-0,Final
+30,12/12/2026,03:00,GV San José,Independiente Petrolero,3-6,Final
+30,13/12/2026,03:00,San Antonio Bulo Bulo,Bolívar,1-1,Final
+30,13/12/2026,03:00,Real Potosí,Always Ready,1-3,Final

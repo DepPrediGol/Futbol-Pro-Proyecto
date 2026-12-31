@@ -30,7 +30,7 @@
 4,09/08/2026,03:00,CS Universitatea Craiova,Argeș Pitești,0-1,Final
 4,10/08/2026,03:00,FC Botoşani,FC Corvinul Hunedoara,0-0,Final
 4,10/08/2026,03:00,Sepsi OSK,FCSB,0-0,Final
-4,08/10/2026,12:00,CFR Cluj,Universitatea Cluj,,
+4,08/10/2026,03:00,CFR Cluj,Universitatea Cluj,1-3,Final
 5,14/08/2026,03:00,FC Voluntari,Petrolul Ploieşti,1-2,Final
 5,14/08/2026,03:00,Argeș Pitești,Farul Constanța,1-1,Final
 5,15/08/2026,03:00,FK Csikszereda,Sepsi OSK,0-0,Final
@@ -54,127 +54,127 @@
 7,29/08/2026,03:00,FC Corvinul Hunedoara,FC Dinamo Bucureşti,1-1,Final
 7,30/08/2026,03:00,Farul Constanța,FC Botoşani,0-0,Final
 7,30/08/2026,03:00,FCSB,UTA Arad,1-3,Final
-7,31/08/2026,12:30,Rapid Bucureşti,CS Universitatea Craiova,,
-8,04/09/2026,12:30,CFR Cluj,Farul Constanța,,
-8,05/09/2026,07:00,FC Botoşani,Sepsi OSK,,
-8,05/09/2026,09:30,UTA Arad,FK Csikszereda,,
-8,05/09/2026,12:30,FC Dinamo Bucureşti,FCSB,,
-8,06/09/2026,07:00,Petrolul Ploieşti,FC Corvinul Hunedoara,,
-8,06/09/2026,12:30,Oţelul Galaţi,Rapid Bucureşti,,
-8,07/09/2026,09:30,FC Voluntari,Argeș Pitești,,
-8,07/09/2026,12:30,CS Universitatea Craiova,Universitatea Cluj,,
-9,12/09/2026,03:00,FC Corvinul Hunedoara,CS Universitatea Craiova,,
-9,12/09/2026,03:00,FK Csikszereda,FC Dinamo Bucureşti,,
-9,12/09/2026,03:00,Farul Constanța,UTA Arad,,
-9,12/09/2026,03:00,Argeș Pitești,FC Botoşani,,
-9,12/09/2026,03:00,FCSB,Petrolul Ploieşti,,
-9,12/09/2026,03:00,Rapid Bucureşti,FC Voluntari,,
-9,12/09/2026,03:00,Sepsi OSK,CFR Cluj,,
-9,12/09/2026,03:00,Universitatea Cluj,Oţelul Galaţi,,
-10,19/09/2026,03:00,CFR Cluj,FC Botoşani,,
-10,19/09/2026,03:00,CS Universitatea Craiova,FCSB,,
-10,19/09/2026,03:00,FC Dinamo Bucureşti,Farul Constanța,,
-10,19/09/2026,03:00,FC Voluntari,Universitatea Cluj,,
-10,19/09/2026,03:00,Oţelul Galaţi,FC Corvinul Hunedoara,,
-10,19/09/2026,03:00,Petrolul Ploieşti,FK Csikszereda,,
-10,19/09/2026,03:00,Rapid Bucureşti,Argeș Pitești,,
-10,19/09/2026,03:00,UTA Arad,Sepsi OSK,,
-11,10/10/2026,03:00,FC Botoşani,UTA Arad,,
-11,10/10/2026,03:00,FC Corvinul Hunedoara,FC Voluntari,,
-11,10/10/2026,03:00,FK Csikszereda,CS Universitatea Craiova,,
-11,10/10/2026,03:00,Farul Constanța,Petrolul Ploieşti,,
-11,10/10/2026,03:00,Argeș Pitești,CFR Cluj,,
-11,10/10/2026,03:00,FCSB,Oţelul Galaţi,,
-11,10/10/2026,03:00,Sepsi OSK,FC Dinamo Bucureşti,,
-11,10/10/2026,03:00,Universitatea Cluj,Rapid Bucureşti,,
-12,17/10/2026,03:00,CS Universitatea Craiova,Farul Constanța,,
-12,17/10/2026,03:00,FC Dinamo Bucureşti,FC Botoşani,,
-12,17/10/2026,03:00,FC Voluntari,FCSB,,
-12,17/10/2026,03:00,Oţelul Galaţi,FK Csikszereda,,
-12,17/10/2026,03:00,Petrolul Ploieşti,Sepsi OSK,,
-12,17/10/2026,03:00,Rapid Bucureşti,FC Corvinul Hunedoara,,
-12,17/10/2026,03:00,Universitatea Cluj,Argeș Pitești,,
-12,17/10/2026,03:00,UTA Arad,CFR Cluj,,
-13,24/10/2026,03:00,FC Botoşani,Petrolul Ploieşti,,
-13,24/10/2026,03:00,CFR Cluj,FC Dinamo Bucureşti,,
-13,24/10/2026,03:00,FC Corvinul Hunedoara,Universitatea Cluj,,
-13,24/10/2026,03:00,FK Csikszereda,FC Voluntari,,
-13,24/10/2026,03:00,Farul Constanța,Oţelul Galaţi,,
-13,24/10/2026,03:00,Argeș Pitești,UTA Arad,,
-13,24/10/2026,03:00,FCSB,Rapid Bucureşti,,
-13,24/10/2026,03:00,Sepsi OSK,CS Universitatea Craiova,,
-14,31/10/2026,03:00,FC Corvinul Hunedoara,Argeș Pitești,,
-14,31/10/2026,03:00,CS Universitatea Craiova,FC Botoşani,,
-14,31/10/2026,03:00,FC Dinamo Bucureşti,UTA Arad,,
-14,31/10/2026,03:00,FC Voluntari,Farul Constanța,,
-14,31/10/2026,03:00,Oţelul Galaţi,Sepsi OSK,,
-14,31/10/2026,03:00,Petrolul Ploieşti,CFR Cluj,,
-14,31/10/2026,03:00,Rapid Bucureşti,FK Csikszereda,,
-14,31/10/2026,03:00,Universitatea Cluj,FCSB,,
-15,07/11/2026,03:00,FC Botoşani,Oţelul Galaţi,,
-15,07/11/2026,03:00,CFR Cluj,CS Universitatea Craiova,,
-15,07/11/2026,03:00,FK Csikszereda,Universitatea Cluj,,
-15,07/11/2026,03:00,Farul Constanța,Rapid Bucureşti,,
-15,07/11/2026,03:00,Argeș Pitești,FC Dinamo Bucureşti,,
-15,07/11/2026,03:00,FCSB,FC Corvinul Hunedoara,,
-15,07/11/2026,03:00,Sepsi OSK,FC Voluntari,,
-15,07/11/2026,03:00,UTA Arad,Petrolul Ploieşti,,
-16,21/11/2026,03:00,FC Botoşani,FC Voluntari,,
-16,21/11/2026,03:00,CFR Cluj,Oţelul Galaţi,,
-16,21/11/2026,03:00,FK Csikszereda,FC Corvinul Hunedoara,,
-16,21/11/2026,03:00,FC Dinamo Bucureşti,Petrolul Ploieşti,,
-16,21/11/2026,03:00,Farul Constanța,Universitatea Cluj,,
-16,21/11/2026,03:00,Argeș Pitești,FCSB,,
-16,21/11/2026,03:00,Sepsi OSK,Rapid Bucureşti,,
-16,21/11/2026,03:00,UTA Arad,CS Universitatea Craiova,,
-17,28/11/2026,03:00,FC Corvinul Hunedoara,Farul Constanța,,
-17,28/11/2026,03:00,CS Universitatea Craiova,FC Dinamo Bucureşti,,
-17,28/11/2026,03:00,FC Voluntari,CFR Cluj,,
-17,28/11/2026,03:00,FCSB,FK Csikszereda,,
-17,28/11/2026,03:00,Oţelul Galaţi,UTA Arad,,
-17,28/11/2026,03:00,Petrolul Ploieşti,Argeș Pitești,,
-17,28/11/2026,03:00,Rapid Bucureşti,FC Botoşani,,
-17,28/11/2026,03:00,Universitatea Cluj,Sepsi OSK,,
-18,05/12/2026,03:00,FC Botoşani,Universitatea Cluj,,
-18,05/12/2026,03:00,CFR Cluj,Rapid Bucureşti,,
-18,05/12/2026,03:00,FK Csikszereda,Argeș Pitești,,
-18,05/12/2026,03:00,FC Dinamo Bucureşti,Oţelul Galaţi,,
-18,05/12/2026,03:00,Farul Constanța,FCSB,,
-18,05/12/2026,03:00,Petrolul Ploieşti,CS Universitatea Craiova,,
-18,05/12/2026,03:00,Sepsi OSK,FC Corvinul Hunedoara,,
-18,05/12/2026,03:00,UTA Arad,FC Voluntari,,
-19,12/12/2026,03:00,FC Corvinul Hunedoara,FC Botoşani,,
-19,12/12/2026,03:00,FK Csikszereda,Farul Constanța,,
-19,12/12/2026,03:00,Argeș Pitești,CS Universitatea Craiova,,
-19,12/12/2026,03:00,FC Voluntari,FC Dinamo Bucureşti,,
-19,12/12/2026,03:00,FCSB,Sepsi OSK,,
-19,12/12/2026,03:00,Oţelul Galaţi,Petrolul Ploieşti,,
-19,12/12/2026,03:00,Rapid Bucureşti,UTA Arad,,
-19,12/12/2026,03:00,Universitatea Cluj,CFR Cluj,,
-20,19/12/2026,03:00,FC Botoşani,FCSB,,
-20,19/12/2026,03:00,CFR Cluj,FC Corvinul Hunedoara,,
-20,19/12/2026,03:00,CS Universitatea Craiova,Oţelul Galaţi,,
-20,19/12/2026,03:00,FC Dinamo Bucureşti,Rapid Bucureşti,,
-20,19/12/2026,03:00,Farul Constanța,Argeș Pitești,,
-20,19/12/2026,03:00,Petrolul Ploieşti,FC Voluntari,,
-20,19/12/2026,03:00,Sepsi OSK,FK Csikszereda,,
-20,19/12/2026,03:00,UTA Arad,Universitatea Cluj,,
-21,16/01/2027,03:00,FC Corvinul Hunedoara,UTA Arad,,
+7,31/08/2026,03:00,Rapid Bucureşti,CS Universitatea Craiova,1-1,Final
+8,04/09/2026,03:00,CFR Cluj,Farul Constanța,0-0,Final
+8,05/09/2026,03:00,FC Botoşani,Sepsi OSK,5-0,Final
+8,05/09/2026,03:00,UTA Arad,FK Csikszereda,5-1,Final
+8,05/09/2026,03:00,FC Dinamo Bucureşti,FCSB,2-1,Final
+8,06/09/2026,03:00,Petrolul Ploieşti,FC Corvinul Hunedoara,2-0,Final
+8,06/09/2026,03:00,Oţelul Galaţi,Rapid Bucureşti,0-1,Final
+8,07/09/2026,03:00,FC Voluntari,Argeș Pitești,1-0,Final
+8,07/09/2026,03:00,CS Universitatea Craiova,Universitatea Cluj,4-0,Final
+9,11/09/2026,03:00,Farul Constanța,UTA Arad,4-2,Final
+9,11/09/2026,03:00,FK Csikszereda,FC Dinamo Bucureşti,1-3,Final
+9,12/09/2026,03:00,Sepsi OSK,CFR Cluj,3-1,Final
+9,12/09/2026,03:00,Rapid Bucureşti,FC Voluntari,2-1,Final
+9,13/09/2026,03:00,Argeș Pitești,FC Botoşani,1-1,Final
+9,13/09/2026,03:00,FC Corvinul Hunedoara,CS Universitatea Craiova,0-1,Final
+9,14/09/2026,03:00,Universitatea Cluj,Oţelul Galaţi,3-0,Final
+9,14/09/2026,03:00,FCSB,Petrolul Ploieşti,2-2,Final
+10,18/09/2026,03:00,UTA Arad,Sepsi OSK,1-0,Final
+10,18/09/2026,03:00,Rapid Bucureşti,Argeș Pitești,3-1,Final
+10,19/09/2026,03:00,CFR Cluj,FC Botoşani,3-1,Final
+10,19/09/2026,03:00,CS Universitatea Craiova,FCSB,5-0,Final
+10,20/09/2026,03:00,FC Voluntari,Universitatea Cluj,0-2,Final
+10,20/09/2026,03:00,FC Dinamo Bucureşti,Farul Constanța,4-0,Final
+10,21/09/2026,03:00,Oţelul Galaţi,FC Corvinul Hunedoara,2-3,Final
+10,21/09/2026,03:00,Petrolul Ploieşti,FK Csikszereda,2-0,Final
+11,09/10/2026,03:00,FC Corvinul Hunedoara,FC Voluntari,3-2,Final
+11,09/10/2026,03:00,Sepsi OSK,FC Dinamo Bucureşti,0-2,Final
+11,10/10/2026,03:00,FC Botoşani,UTA Arad,2-0,Final
+11,10/10/2026,03:00,FCSB,Oţelul Galaţi,1-0,Final
+11,11/10/2026,03:00,FK Csikszereda,CS Universitatea Craiova,0-1,Final
+11,11/10/2026,03:00,Farul Constanța,Petrolul Ploieşti,3-1,Final
+11,12/10/2026,03:00,Argeș Pitești,CFR Cluj,0-1,Final
+11,12/10/2026,03:00,Universitatea Cluj,Rapid Bucureşti,3-4,Final
+12,16/10/2026,03:00,Oţelul Galaţi,FK Csikszereda,1-1,Final
+12,16/10/2026,03:00,FC Dinamo Bucureşti,FC Botoşani,2-0,Final
+12,17/10/2026,03:00,Petrolul Ploieşti,Sepsi OSK,1-1,Final
+12,17/10/2026,03:00,Rapid Bucureşti,FC Corvinul Hunedoara,2-0,Final
+12,18/10/2026,03:00,UTA Arad,CFR Cluj,1-0,Final
+12,18/10/2026,03:00,CS Universitatea Craiova,Farul Constanța,2-0,Final
+12,19/10/2026,03:00,Universitatea Cluj,Argeș Pitești,2-2,Final
+12,19/10/2026,03:00,FC Voluntari,FCSB,1-2,Final
+13,23/10/2026,03:00,FC Botoşani,Petrolul Ploieşti,1-3,Final
+13,23/10/2026,03:00,FC Corvinul Hunedoara,Universitatea Cluj,0-3,Final
+13,24/10/2026,03:00,FK Csikszereda,FC Voluntari,2-1,Final
+13,24/10/2026,03:00,Argeș Pitești,UTA Arad,0-1,Final
+13,24/10/2026,03:00,FCSB,Rapid Bucureşti,4-1,Final
+13,25/10/2026,03:00,Farul Constanța,Oţelul Galaţi,4-3,Final
+13,25/10/2026,03:00,CFR Cluj,FC Dinamo Bucureşti,2-2,Final
+13,26/10/2026,03:00,Sepsi OSK,CS Universitatea Craiova,0-5,Final
+14,30/10/2026,03:00,Rapid Bucureşti,FK Csikszereda,2-0,Final
+14,31/10/2026,03:00,FC Corvinul Hunedoara,Argeș Pitești,2-0,Final
+14,31/10/2026,03:00,Petrolul Ploieşti,CFR Cluj,1-1,Final
+14,01/11/2026,03:00,Oţelul Galaţi,Sepsi OSK,1-1,Final
+14,01/11/2026,03:00,CS Universitatea Craiova,FC Botoşani,2-1,Final
+14,01/11/2026,03:00,FC Dinamo Bucureşti,UTA Arad,2-0,Final
+14,02/11/2026,03:00,FC Voluntari,Farul Constanța,1-2,Final
+14,02/11/2026,03:00,Universitatea Cluj,FCSB,1-0,Final
+15,06/11/2026,03:00,UTA Arad,Petrolul Ploieşti,0-1,Final
+15,06/11/2026,03:00,Argeș Pitești,FC Dinamo Bucureşti,2-1,Final
+15,07/11/2026,03:00,FK Csikszereda,Universitatea Cluj,0-0,Final
+15,07/11/2026,03:00,Farul Constanța,Rapid Bucureşti,1-1,Final
+15,07/11/2026,03:00,FCSB,FC Corvinul Hunedoara,0-1,Final
+15,08/11/2026,03:00,Sepsi OSK,FC Voluntari,2-1,Final
+15,08/11/2026,03:00,CFR Cluj,CS Universitatea Craiova,0-0,Final
+15,09/11/2026,03:00,FC Botoşani,Oţelul Galaţi,1-1,Final
+16,20/11/2026,03:00,FC Botoşani,FC Voluntari,3-3,Final
+16,20/11/2026,03:00,Farul Constanța,Universitatea Cluj,2-3,Final
+16,21/11/2026,03:00,FK Csikszereda,FC Corvinul Hunedoara,0-4,Final
+16,21/11/2026,03:00,CFR Cluj,Oţelul Galaţi,3-2,Final
+16,21/11/2026,03:00,FC Dinamo Bucureşti,Petrolul Ploieşti,0-1,Final
+16,22/11/2026,03:00,UTA Arad,CS Universitatea Craiova,2-6,Final
+16,22/11/2026,03:00,Argeș Pitești,FCSB,0-0,Final
+16,23/11/2026,03:00,Sepsi OSK,Rapid Bucureşti,1-3,Final
+17,27/11/2026,03:00,Universitatea Cluj,Sepsi OSK,0-1,Final
+17,27/11/2026,03:00,Petrolul Ploieşti,Argeș Pitești,0-1,Final
+17,28/11/2026,03:00,FC Voluntari,CFR Cluj,0-0,Final
+17,28/11/2026,03:00,FC Corvinul Hunedoara,Farul Constanța,2-1,Final
+17,28/11/2026,03:00,FCSB,FK Csikszereda,2-0,Final
+17,29/11/2026,03:00,Oţelul Galaţi,UTA Arad,1-0,Final
+17,29/11/2026,03:00,Rapid Bucureşti,FC Botoşani,5-0,Final
+17,30/11/2026,03:00,CS Universitatea Craiova,FC Dinamo Bucureşti,3-1,Final
+18,04/12/2026,03:00,Farul Constanța,FCSB,0-2,Final
+18,05/12/2026,03:00,FK Csikszereda,Argeș Pitești,0-0,Final
+18,05/12/2026,03:00,CFR Cluj,Rapid Bucureşti,0-1,Final
+18,06/12/2026,03:00,UTA Arad,FC Voluntari,1-0,Final
+18,06/12/2026,03:00,FC Botoşani,Universitatea Cluj,1-4,Final
+18,06/12/2026,03:00,Petrolul Ploieşti,CS Universitatea Craiova,0-1,Final
+18,07/12/2026,03:00,Sepsi OSK,FC Corvinul Hunedoara,0-2,Final
+18,07/12/2026,03:00,FC Dinamo Bucureşti,Oţelul Galaţi,3-0,Final
+19,11/12/2026,03:00,Universitatea Cluj,CFR Cluj,2-0,Final
+19,12/12/2026,03:00,FK Csikszereda,Farul Constanța,2-1,Final
+19,12/12/2026,03:00,FC Corvinul Hunedoara,FC Botoşani,2-1,Final
+19,12/12/2026,03:00,FCSB,Sepsi OSK,3-0,Final
+19,13/12/2026,03:00,FC Voluntari,FC Dinamo Bucureşti,0-2,Final
+19,13/12/2026,03:00,Rapid Bucureşti,UTA Arad,2-2,Final
+19,14/12/2026,03:00,Oţelul Galaţi,Petrolul Ploieşti,1-0,Final
+19,28/01/2027,03:00,Argeș Pitești,CS Universitatea Craiova,,
+20,18/12/2026,03:00,Farul Constanța,Argeș Pitești,3-1,Final
+20,18/12/2026,03:00,CFR Cluj,FC Corvinul Hunedoara,1-1,Final
+20,19/12/2026,03:00,Sepsi OSK,FK Csikszereda,4-1,Final
+20,19/12/2026,03:00,Petrolul Ploieşti,FC Voluntari,4-1,Final
+20,19/12/2026,03:00,FC Botoşani,FCSB,0-0,Final
+20,20/12/2026,03:00,UTA Arad,Universitatea Cluj,2-3,Final
+20,20/12/2026,03:00,FC Dinamo Bucureşti,Rapid Bucureşti,1-2,Final
+20,21/12/2026,03:00,CS Universitatea Craiova,Oţelul Galaţi,6-0,Final
+21,15/01/2027,03:00,Argeș Pitești,Oţelul Galaţi,,
 21,16/01/2027,03:00,FK Csikszereda,FC Botoşani,,
 21,16/01/2027,03:00,Farul Constanța,Sepsi OSK,,
-21,16/01/2027,03:00,Argeș Pitești,Oţelul Galaţi,,
-21,16/01/2027,03:00,FC Voluntari,CS Universitatea Craiova,,
-21,16/01/2027,03:00,FCSB,CFR Cluj,,
-21,16/01/2027,03:00,Rapid Bucureşti,Petrolul Ploieşti,,
 21,16/01/2027,03:00,Universitatea Cluj,FC Dinamo Bucureşti,,
-22,23/01/2027,03:00,FC Botoşani,Farul Constanța,,
-22,23/01/2027,03:00,CFR Cluj,FK Csikszereda,,
-22,23/01/2027,03:00,CS Universitatea Craiova,Rapid Bucureşti,,
-22,23/01/2027,03:00,FC Dinamo Bucureşti,FC Corvinul Hunedoara,,
+21,17/01/2027,03:00,FC Corvinul Hunedoara,UTA Arad,,
+21,17/01/2027,03:00,FC Voluntari,CS Universitatea Craiova,,
+21,17/01/2027,03:00,FCSB,CFR Cluj,,
+21,18/01/2027,03:00,Rapid Bucureşti,Petrolul Ploieşti,,
+22,22/01/2027,03:00,FC Dinamo Bucureşti,FC Corvinul Hunedoara,,
+22,22/01/2027,03:00,Sepsi OSK,Argeș Pitești,,
 22,23/01/2027,03:00,Oţelul Galaţi,FC Voluntari,,
 22,23/01/2027,03:00,Petrolul Ploieşti,Universitatea Cluj,,
-22,23/01/2027,03:00,Sepsi OSK,Argeș Pitești,,
-22,23/01/2027,03:00,UTA Arad,FCSB,,
+22,24/01/2027,03:00,CFR Cluj,FK Csikszereda,,
+22,24/01/2027,03:00,CS Universitatea Craiova,Rapid Bucureşti,,
+22,25/01/2027,03:00,FC Botoşani,Farul Constanța,,
+22,25/01/2027,03:00,UTA Arad,FCSB,,
 23,30/01/2027,03:00,FC Corvinul Hunedoara,Petrolul Ploieşti,,
 23,30/01/2027,03:00,FK Csikszereda,UTA Arad,,
 23,30/01/2027,03:00,Farul Constanța,CFR Cluj,,

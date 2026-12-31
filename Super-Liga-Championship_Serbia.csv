@@ -9,31 +9,31 @@
 2,25/07/2026,03:00,Radnički Niš,FK Čukarički,0-2,Final
 2,25/07/2026,03:00,IMT Beograd,FK Zemun,4-0,Final
 2,25/07/2026,03:00,OFK Beograd,Radnik Surdulica,0-0,Final
-2,26/07/2026,03:00,FK Radnički 1923,Železničar Pančevo,,
 2,26/07/2026,03:00,Estrella Roja de Belgrado,Vojvodina,3-1,Final
 2,26/07/2026,03:00,Mladost Lučani,FK Novi Pazar,0-0,Final
 2,26/07/2026,03:00,Mačva Šabac,Partizan,1-3,Final
-3,01/08/2026,03:00,Radnik Surdulica,Estrella Roja de Belgrado,,
+2,28/10/2026,03:00,FK Radnički 1923,Železničar Pančevo,1-2,Final
 3,01/08/2026,03:00,FK Novi Pazar,OFK Beograd,1-4,Final
 3,01/08/2026,03:00,FK Čukarički,FK Radnički 1923,3-0,Final
 3,02/08/2026,03:00,Partizan,IMT Beograd,1-2,Final
 3,02/08/2026,03:00,FK Zemun,Radnički Niš,0-1,Final
 3,03/08/2026,03:00,Vojvodina,Mačva Šabac,2-0,Final
 3,03/08/2026,03:00,Železničar Pančevo,Mladost Lučani,0-0,Final
-4,08/08/2026,03:00,Radnički Niš,Partizan,,
+3,10/09/2026,03:00,Radnik Surdulica,Estrella Roja de Belgrado,0-0,Final
 4,08/08/2026,03:00,FK Radnički 1923,FK Zemun,3-0,Final
 4,08/08/2026,03:00,Estrella Roja de Belgrado,FK Novi Pazar,2-0,Final
 4,09/08/2026,03:00,Mačva Šabac,IMT Beograd,1-0,Final
 4,09/08/2026,03:00,Vojvodina,Radnik Surdulica,2-1,Final
 4,09/08/2026,03:00,Mladost Lučani,FK Čukarički,2-2,Final
 4,09/08/2026,03:00,OFK Beograd,Železničar Pančevo,2-2,Final
-5,15/08/2026,03:00,Železničar Pančevo,Estrella Roja de Belgrado,,
+4,28/10/2026,03:00,Radnički Niš,Partizan,2-3,Final
 5,15/08/2026,03:00,Radnik Surdulica,Mačva Šabac,2-1,Final
 5,15/08/2026,03:00,FK Čukarički,OFK Beograd,2-0,Final
 5,16/08/2026,03:00,IMT Beograd,Radnički Niš,0-0,Final
 5,16/08/2026,03:00,Partizan,FK Radnički 1923,0-1,Final
 5,16/08/2026,03:00,FK Zemun,Mladost Lučani,0-1,Final
 5,17/08/2026,03:00,FK Novi Pazar,Vojvodina,2-0,Final
+5,17/09/2026,03:00,Železničar Pančevo,Estrella Roja de Belgrado,1-2,Final
 6,22/08/2026,03:00,Mačva Šabac,Radnički Niš,1-0,Final
 6,22/08/2026,03:00,FK Radnički 1923,IMT Beograd,2-1,Final
 6,22/08/2026,03:00,OFK Beograd,FK Zemun,1-0,Final
@@ -47,84 +47,84 @@
 7,29/08/2026,03:00,Radnički Niš,FK Radnički 1923,1-1,Final
 7,30/08/2026,03:00,FK Zemun,Estrella Roja de Belgrado,0-2,Final
 7,30/08/2026,03:00,IMT Beograd,Mladost Lučani,2-0,Final
-7,31/08/2026,12:00,Partizan,OFK Beograd,,
-8,04/09/2026,13:30,FK Novi Pazar,Železničar Pančevo,,
-8,05/09/2026,11:00,Radnik Surdulica,FK Čukarički,,
-8,05/09/2026,13:00,Mačva Šabac,FK Radnički 1923,,
-8,05/09/2026,13:00,Mladost Lučani,Radnički Niš,,
-8,06/09/2026,12:00,Estrella Roja de Belgrado,Partizan,,
-8,06/09/2026,14:00,Vojvodina,FK Zemun,,
-8,07/09/2026,03:00,OFK Beograd,IMT Beograd,,
-9,12/09/2026,03:00,FK Čukarički,FK Novi Pazar,,
-9,12/09/2026,03:00,IMT Beograd,Estrella Roja de Belgrado,,
-9,12/09/2026,03:00,Partizan,Vojvodina,,
-9,12/09/2026,03:00,FK Radnički 1923,Mladost Lučani,,
-9,12/09/2026,03:00,Radnički Niš,OFK Beograd,,
-9,12/09/2026,03:00,Železničar Pančevo,Mačva Šabac,,
-9,12/09/2026,03:00,FK Zemun,Radnik Surdulica,,
-10,19/09/2026,03:00,Mačva Šabac,Mladost Lučani,,
-10,19/09/2026,03:00,FK Novi Pazar,FK Zemun,,
-10,19/09/2026,03:00,Vojvodina,IMT Beograd,,
-10,19/09/2026,03:00,OFK Beograd,FK Radnički 1923,,
-10,19/09/2026,03:00,Radnik Surdulica,Partizan,,
-10,19/09/2026,03:00,Estrella Roja de Belgrado,Radnički Niš,,
-10,19/09/2026,03:00,Železničar Pančevo,FK Čukarički,,
-11,10/10/2026,03:00,FK Čukarički,Mačva Šabac,,
-11,10/10/2026,03:00,Mladost Lučani,OFK Beograd,,
-11,10/10/2026,03:00,IMT Beograd,Radnik Surdulica,,
-11,10/10/2026,03:00,Partizan,FK Novi Pazar,,
-11,10/10/2026,03:00,FK Radnički 1923,Estrella Roja de Belgrado,,
-11,10/10/2026,03:00,Radnički Niš,Vojvodina,,
-11,10/10/2026,03:00,FK Zemun,Železničar Pančevo,,
-12,17/10/2026,03:00,FK Čukarički,FK Zemun,,
-12,17/10/2026,03:00,Mačva Šabac,OFK Beograd,,
-12,17/10/2026,03:00,FK Novi Pazar,IMT Beograd,,
-12,17/10/2026,03:00,Vojvodina,FK Radnički 1923,,
-12,17/10/2026,03:00,Radnik Surdulica,Radnički Niš,,
-12,17/10/2026,03:00,Estrella Roja de Belgrado,Mladost Lučani,,
-12,17/10/2026,03:00,Železničar Pančevo,Partizan,,
-13,24/10/2026,03:00,Mladost Lučani,Vojvodina,,
-13,24/10/2026,03:00,IMT Beograd,Železničar Pančevo,,
-13,24/10/2026,03:00,OFK Beograd,Estrella Roja de Belgrado,,
-13,24/10/2026,03:00,Partizan,FK Čukarički,,
-13,24/10/2026,03:00,FK Radnički 1923,Radnik Surdulica,,
-13,24/10/2026,03:00,Radnički Niš,FK Novi Pazar,,
-13,24/10/2026,03:00,FK Zemun,Mačva Šabac,,
-14,01/11/2026,03:00,Mačva Šabac,Estrella Roja de Belgrado,,
-14,01/11/2026,03:00,Mladost Lučani,Radnik Surdulica,,
-14,01/11/2026,03:00,IMT Beograd,FK Čukarički,,
-14,01/11/2026,03:00,OFK Beograd,Vojvodina,,
-14,01/11/2026,03:00,Partizan,FK Zemun,,
-14,01/11/2026,03:00,FK Radnički 1923,FK Novi Pazar,,
-14,01/11/2026,03:00,Radnički Niš,Železničar Pančevo,,
-15,07/11/2026,03:00,FK Čukarički,Radnički Niš,,
-15,07/11/2026,03:00,FK Novi Pazar,Mladost Lučani,,
-15,07/11/2026,03:00,Vojvodina,Estrella Roja de Belgrado,,
-15,07/11/2026,03:00,Partizan,Mačva Šabac,,
-15,07/11/2026,03:00,Radnik Surdulica,OFK Beograd,,
-15,07/11/2026,03:00,Železničar Pančevo,FK Radnički 1923,,
-15,07/11/2026,03:00,FK Zemun,IMT Beograd,,
-16,21/11/2026,03:00,Mačva Šabac,Vojvodina,,
-16,21/11/2026,03:00,Mladost Lučani,Železničar Pančevo,,
-16,21/11/2026,03:00,IMT Beograd,Partizan,,
-16,21/11/2026,03:00,OFK Beograd,FK Novi Pazar,,
-16,21/11/2026,03:00,FK Radnički 1923,FK Čukarički,,
-16,21/11/2026,03:00,Radnički Niš,FK Zemun,,
-16,21/11/2026,03:00,Estrella Roja de Belgrado,Radnik Surdulica,,
-17,28/11/2026,03:00,FK Čukarički,Mladost Lučani,,
-17,28/11/2026,03:00,FK Novi Pazar,Estrella Roja de Belgrado,,
-17,28/11/2026,03:00,IMT Beograd,Mačva Šabac,,
-17,28/11/2026,03:00,Partizan,Radnički Niš,,
-17,28/11/2026,03:00,Radnik Surdulica,Vojvodina,,
-17,28/11/2026,03:00,Železničar Pančevo,OFK Beograd,,
-17,28/11/2026,03:00,FK Zemun,FK Radnički 1923,,
-18,06/12/2026,03:00,Mačva Šabac,Radnik Surdulica,,
-18,06/12/2026,03:00,Mladost Lučani,FK Zemun,,
-18,06/12/2026,03:00,Vojvodina,FK Novi Pazar,,
-18,06/12/2026,03:00,OFK Beograd,FK Čukarički,,
-18,06/12/2026,03:00,FK Radnički 1923,Partizan,,
-18,06/12/2026,03:00,Radnički Niš,IMT Beograd,,
-18,06/12/2026,03:00,Estrella Roja de Belgrado,Železničar Pančevo,,
+7,31/08/2026,03:00,Partizan,OFK Beograd,3-1,Final
+8,04/09/2026,03:00,FK Novi Pazar,Železničar Pančevo,2-0,Final
+8,05/09/2026,03:00,Radnik Surdulica,FK Čukarički,3-1,Final
+8,05/09/2026,03:00,Mačva Šabac,FK Radnički 1923,0-0,Final
+8,05/09/2026,03:00,Mladost Lučani,Radnički Niš,1-0,Final
+8,06/09/2026,03:00,Estrella Roja de Belgrado,Partizan,2-1,Final
+8,06/09/2026,03:00,Vojvodina,FK Zemun,2-1,Final
+8,07/09/2026,03:00,OFK Beograd,IMT Beograd,1-1,Final
+9,11/09/2026,03:00,Železničar Pančevo,Mačva Šabac,2-0,Final
+9,12/09/2026,03:00,FK Čukarički,FK Novi Pazar,1-1,Final
+9,12/09/2026,03:00,FK Radnički 1923,Mladost Lučani,5-0,Final
+9,13/09/2026,03:00,Radnički Niš,OFK Beograd,3-1,Final
+9,13/09/2026,03:00,Partizan,Vojvodina,2-3,Final
+9,13/09/2026,03:00,IMT Beograd,Estrella Roja de Belgrado,0-1,Final
+9,14/09/2026,03:00,FK Zemun,Radnik Surdulica,1-1,Final
+10,19/09/2026,03:00,FK Novi Pazar,FK Zemun,2-2,Final
+10,19/09/2026,03:00,Vojvodina,IMT Beograd,1-1,Final
+10,19/09/2026,03:00,OFK Beograd,FK Radnički 1923,3-5,Final
+10,19/09/2026,03:00,Radnik Surdulica,Partizan,4-4,Final
+10,20/09/2026,03:00,Mačva Šabac,Mladost Lučani,1-2,Final
+10,20/09/2026,03:00,Estrella Roja de Belgrado,Radnički Niš,3-0,Final
+10,20/09/2026,03:00,Železničar Pančevo,FK Čukarički,2-1,Final
+11,10/10/2026,03:00,IMT Beograd,Radnik Surdulica,1-0,Final
+11,10/10/2026,03:00,FK Čukarički,Mačva Šabac,2-2,Final
+11,10/10/2026,03:00,FK Radnički 1923,Estrella Roja de Belgrado,0-3,Final
+11,11/10/2026,03:00,Radnički Niš,Vojvodina,1-4,Final
+11,11/10/2026,03:00,Partizan,FK Novi Pazar,1-0,Final
+11,11/10/2026,03:00,FK Zemun,Železničar Pančevo,0-3,Final
+11,12/10/2026,03:00,Mladost Lučani,OFK Beograd,0-0,Final
+12,16/10/2026,03:00,Radnik Surdulica,Radnički Niš,3-0,Final
+12,17/10/2026,03:00,FK Čukarički,FK Zemun,3-0,Final
+12,17/10/2026,03:00,Vojvodina,FK Radnički 1923,2-0,Final
+12,17/10/2026,03:00,Mačva Šabac,OFK Beograd,1-1,Final
+12,18/10/2026,03:00,FK Novi Pazar,IMT Beograd,1-2,Final
+12,18/10/2026,03:00,Estrella Roja de Belgrado,Mladost Lučani,5-1,Final
+12,18/10/2026,03:00,Železničar Pančevo,Partizan,1-0,Final
+13,23/10/2026,03:00,IMT Beograd,Železničar Pančevo,0-1,Final
+13,23/10/2026,03:00,FK Radnički 1923,Radnik Surdulica,1-0,Final
+13,23/10/2026,03:00,Radnički Niš,FK Novi Pazar,0-2,Final
+13,23/10/2026,03:00,FK Zemun,Mačva Šabac,1-0,Final
+13,24/10/2026,03:00,Partizan,FK Čukarički,0-2,Final
+13,24/10/2026,03:00,Mladost Lučani,Vojvodina,1-1,Final
+13,25/10/2026,03:00,OFK Beograd,Estrella Roja de Belgrado,0-1,Final
+14,31/10/2026,03:00,Mačva Šabac,Estrella Roja de Belgrado,2-4,Final
+14,01/11/2026,03:00,IMT Beograd,FK Čukarički,0-0,Final
+14,01/11/2026,03:00,OFK Beograd,Vojvodina,0-2,Final
+14,01/11/2026,03:00,FK Radnički 1923,FK Novi Pazar,2-0,Final
+14,01/11/2026,03:00,Partizan,FK Zemun,3-0,Final
+14,02/11/2026,03:00,Mladost Lučani,Radnik Surdulica,0-1,Final
+14,25/11/2026,03:00,Radnički Niš,Železničar Pančevo,0-2,Final
+15,07/11/2026,03:00,FK Zemun,IMT Beograd,1-1,Final
+15,07/11/2026,03:00,FK Čukarički,Radnički Niš,2-1,Final
+15,07/11/2026,03:00,Železničar Pančevo,FK Radnički 1923,3-1,Final
+15,08/11/2026,03:00,FK Novi Pazar,Mladost Lučani,2-0,Final
+15,08/11/2026,03:00,Radnik Surdulica,OFK Beograd,2-1,Final
+15,08/11/2026,03:00,Partizan,Mačva Šabac,1-2,Final
+15,08/11/2026,03:00,Vojvodina,Estrella Roja de Belgrado,0-1,Final
+16,21/11/2026,03:00,Radnički Niš,FK Zemun,1-0,Final
+16,21/11/2026,03:00,Estrella Roja de Belgrado,Radnik Surdulica,2-0,Final
+16,21/11/2026,03:00,Mladost Lučani,Železničar Pančevo,0-4,Final
+16,21/11/2026,03:00,OFK Beograd,FK Novi Pazar,0-2,Final
+16,22/11/2026,03:00,FK Radnički 1923,FK Čukarički,1-3,Final
+16,22/11/2026,03:00,IMT Beograd,Partizan,2-1,Final
+16,22/11/2026,03:00,Mačva Šabac,Vojvodina,1-5,Final
+17,27/11/2026,03:00,IMT Beograd,Mačva Šabac,2-1,Final
+17,28/11/2026,03:00,Radnik Surdulica,Vojvodina,1-2,Final
+17,28/11/2026,03:00,FK Čukarički,Mladost Lučani,3-1,Final
+17,28/11/2026,03:00,Partizan,Radnički Niš,1-0,Final
+17,29/11/2026,03:00,FK Novi Pazar,Estrella Roja de Belgrado,0-3,Final
+17,29/11/2026,03:00,Železničar Pančevo,OFK Beograd,2-0,Final
+17,30/11/2026,03:00,FK Zemun,FK Radnički 1923,1-4,Final
+18,05/12/2026,03:00,Estrella Roja de Belgrado,Železničar Pančevo,3-0,Final
+18,06/12/2026,03:00,Mačva Šabac,Radnik Surdulica,0-1,Final
+18,06/12/2026,03:00,Mladost Lučani,FK Zemun,0-2,Final
+18,06/12/2026,03:00,Vojvodina,FK Novi Pazar,2-3,Final
+18,07/12/2026,03:00,Radnički Niš,IMT Beograd,3-2,Final
+18,07/12/2026,03:00,OFK Beograd,FK Čukarički,3-0,Final
+18,10/12/2026,03:00,FK Radnički 1923,Partizan,1-3,Final
 19,06/02/2027,03:00,FK Čukarički,Estrella Roja de Belgrado,,
 19,06/02/2027,03:00,FK Novi Pazar,Radnik Surdulica,,
 19,06/02/2027,03:00,IMT Beograd,FK Radnički 1923,,

@@ -1,241 +1,31 @@
 ﻿matchday,date,time,home_team,away_team,result,status
-1,21/02/2026,03:00,Orense SC,LDU Quito,1-2,Final
-1,21/02/2026,03:00,Aucas,Mushuc Runa,1-1,Final
-1,21/02/2026,03:00,Barcelona,Técnico Universitario,1-0,Final
-1,22/02/2026,03:00,Macará,Leones del Norte,0-0,Final
-1,22/02/2026,03:00,Delfín SC,Deportivo Cuenca,1-0,Final
-1,23/02/2026,03:00,Independiente del Valle,Guayaquil City,2-0,Final
-1,24/02/2026,03:00,Libertad de Loja,Manta,1-0,Final
-1,09/04/2026,03:00,Universidad Católica,Emelec,1-1,Final
-2,28/02/2026,03:00,Técnico Universitario,Orense SC,1-1,Final
-2,28/02/2026,03:00,Leones del Norte,Libertad de Loja,1-1,Final
-2,28/02/2026,03:00,Guayaquil City,Aucas,1-1,Final
-2,01/03/2026,03:00,Emelec,Delfín SC,1-1,Final
-2,01/03/2026,03:00,LDU Quito,Macará,0-2,Final
-2,01/03/2026,03:00,Mushuc Runa,Universidad Católica,0-0,Final
-2,01/03/2026,03:00,Deportivo Cuenca,Barcelona,2-1,Final
-2,03/03/2026,03:00,Manta,Independiente del Valle,0-2,Final
-3,07/03/2026,03:00,Delfín SC,Guayaquil City,1-0,Final
-3,07/03/2026,03:00,Barcelona,Emelec,1-0,Final
-3,07/03/2026,03:00,Independiente del Valle,Mushuc Runa,3-1,Final
-3,08/03/2026,03:00,Libertad de Loja,LDU Quito,2-1,Final
-3,08/03/2026,03:00,Aucas,Deportivo Cuenca,0-1,Final
-3,08/03/2026,03:00,Macará,Técnico Universitario,1-1,Final
-3,08/03/2026,03:00,Universidad Católica,Leones del Norte,3-0,Final
-3,10/03/2026,03:00,Orense SC,Manta,1-1,Final
-4,13/03/2026,03:00,Técnico Universitario,Libertad de Loja,2-1,Final
-4,14/03/2026,03:00,Deportivo Cuenca,Leones del Norte,1-1,Final
-4,14/03/2026,03:00,Independiente del Valle,Aucas,2-2,Final
-4,14/03/2026,03:00,Delfín SC,Manta,0-1,Final
-4,15/03/2026,03:00,LDU Quito,Universidad Católica,1-1,Final
-4,15/03/2026,03:00,Mushuc Runa,Macará,0-0,Final
-4,15/03/2026,03:00,Emelec,Orense SC,2-1,Final
-4,16/03/2026,03:00,Guayaquil City,Barcelona,0-0,Final
-5,17/03/2026,03:00,Universidad Católica,Deportivo Cuenca,1-0,Final
-5,18/03/2026,03:00,Leones del Norte,LDU Quito,0-2,Final
-5,18/03/2026,03:00,Macará,Delfín SC,1-0,Final
-5,18/03/2026,03:00,Manta,Guayaquil City,0-1,Final
-5,19/03/2026,03:00,Libertad de Loja,Barcelona,0-0,Final
-5,19/03/2026,03:00,Aucas,Técnico Universitario,0-1,Final
-5,19/03/2026,03:00,Orense SC,Mushuc Runa,3-2,Final
-5,20/03/2026,03:00,Emelec,Independiente del Valle,2-0,Final
-6,21/03/2026,03:00,Delfín SC,Libertad de Loja,0-0,Final
-6,21/03/2026,03:00,Deportivo Cuenca,Macará,1-1,Final
-6,22/03/2026,03:00,LDU Quito,Manta,1-0,Final
-6,22/03/2026,03:00,Técnico Universitario,Independiente del Valle,1-2,Final
-6,22/03/2026,03:00,Barcelona,Universidad Católica,1-1,Final
-6,23/03/2026,03:00,Mushuc Runa,Emelec,2-0,Final
-6,23/03/2026,03:00,Guayaquil City,Leones del Norte,0-0,Final
-6,24/03/2026,03:00,Aucas,Orense SC,3-2,Final
-7,04/04/2026,03:00,LDU Quito,Barcelona,0-2,Final
-7,04/04/2026,03:00,Independiente del Valle,Orense SC,2-0,Final
-7,04/04/2026,03:00,Universidad Católica,Guayaquil City,4-1,Final
-7,05/04/2026,03:00,Emelec,Deportivo Cuenca,0-2,Final
-7,05/04/2026,03:00,Leones del Norte,Delfín SC,1-0,Final
-7,05/04/2026,03:00,Manta,Técnico Universitario,0-2,Final
-7,06/04/2026,03:00,Macará,Aucas,0-1,Final
-7,07/04/2026,03:00,Libertad de Loja,Mushuc Runa,2-2,Final
-8,11/04/2026,03:00,Barcelona,Leones del Norte,2-1,Final
-8,11/04/2026,03:00,Delfín SC,LDU Quito,1-0,Final
-8,11/04/2026,03:00,Mushuc Runa,Manta,1-0,Final
-8,12/04/2026,03:00,Orense SC,Libertad de Loja,2-1,Final
-8,12/04/2026,03:00,Técnico Universitario,Universidad Católica,0-2,Final
-8,12/04/2026,03:00,Deportivo Cuenca,Independiente del Valle,2-3,Final
-8,12/04/2026,03:00,Guayaquil City,Macará,2-1,Final
-8,13/04/2026,03:00,Aucas,Emelec,2-0,Final
-9,18/04/2026,03:00,Leones del Norte,Aucas,0-1,Final
-9,18/04/2026,03:00,Emelec,Guayaquil City,1-3,Final
-9,18/04/2026,03:00,Mushuc Runa,Técnico Universitario,1-0,Final
-9,18/04/2026,03:00,Universidad Católica,Libertad de Loja,2-0,Final
-9,19/04/2026,03:00,Orense SC,Delfín SC,0-0,Final
-9,19/04/2026,03:00,Manta,Deportivo Cuenca,0-1,Final
-9,19/04/2026,03:00,Independiente del Valle,LDU Quito,0-2,Final
-9,20/04/2026,03:00,Macará,Barcelona,3-1,Final
-10,22/04/2026,03:00,Libertad de Loja,Guayaquil City,0-1,Final
-10,22/04/2026,03:00,Técnico Universitario,Emelec,0-1,Final
-10,22/04/2026,03:00,Leones del Norte,Manta,3-0,Final
-10,22/04/2026,03:00,Delfín SC,Independiente del Valle,0-1,Final
-10,22/04/2026,03:00,Deportivo Cuenca,Orense SC,1-3,Final
-10,23/04/2026,03:00,Barcelona,Mushuc Runa,2-1,Final
-10,23/04/2026,03:00,LDU Quito,Aucas,0-0,Final
-10,24/04/2026,03:00,Universidad Católica,Macará,4-0,Final
-11,25/04/2026,03:00,Mushuc Runa,Deportivo Cuenca,4-1,Final
-11,25/04/2026,03:00,Independiente del Valle,Leones del Norte,2-1,Final
-11,26/04/2026,03:00,Emelec,LDU Quito,1-0,Final
-11,26/04/2026,03:00,Macará,Libertad de Loja,3-0,Final
-11,26/04/2026,03:00,Guayaquil City,Técnico Universitario,1-0,Final
-11,27/04/2026,03:00,Orense SC,Barcelona,1-1,Final
-11,27/04/2026,03:00,Manta,Universidad Católica,1-0,Final
-11,28/04/2026,03:00,Aucas,Delfín SC,1-0,Final
-12,01/05/2026,03:00,Universidad Católica,Independiente del Valle,2-3,Final
-12,02/05/2026,03:00,Libertad de Loja,Aucas,3-2,Final
-12,02/05/2026,03:00,Deportivo Cuenca,Técnico Universitario,2-1,Final
-12,02/05/2026,03:00,LDU Quito,Guayaquil City,1-0,Final
-12,03/05/2026,03:00,Barcelona,Manta,1-1,Final
-12,03/05/2026,03:00,Macará,Orense SC,1-2,Final
-12,03/05/2026,03:00,Delfín SC,Mushuc Runa,1-0,Final
-12,04/05/2026,03:00,Leones del Norte,Emelec,2-0,Final
-13,09/05/2026,03:00,Orense SC,Leones del Norte,2-0,Final
-13,09/05/2026,03:00,Técnico Universitario,Delfín SC,4-0,Final
-13,09/05/2026,03:00,Guayaquil City,Deportivo Cuenca,0-1,Final
-13,09/05/2026,03:00,Aucas,Universidad Católica,2-1,Final
-13,10/05/2026,03:00,Independiente del Valle,Barcelona,1-0,Final
-13,10/05/2026,03:00,Emelec,Libertad de Loja,1-1,Final
-13,11/05/2026,03:00,Manta,Macará,0-1,Final
-13,12/05/2026,03:00,Mushuc Runa,LDU Quito,1-3,Final
-14,15/05/2026,03:00,LDU Quito,Técnico Universitario,2-1,Final
-14,16/05/2026,03:00,Libertad de Loja,Deportivo Cuenca,0-1,Final
-14,16/05/2026,03:00,Macará,Independiente del Valle,0-3,Final
-14,16/05/2026,03:00,Universidad Católica,Delfín SC,2-2,Final
-14,17/05/2026,03:00,Barcelona,Aucas,3-0,Final
-14,17/05/2026,03:00,Leones del Norte,Mushuc Runa,3-1,Final
-14,18/05/2026,03:00,Manta,Emelec,0-0,Final
-14,19/05/2026,03:00,Guayaquil City,Orense SC,0-1,Final
-15,23/05/2026,03:00,Independiente del Valle,Libertad de Loja,2-3,Final
-15,23/05/2026,03:00,Mushuc Runa,Guayaquil City,2-2,Final
-15,23/05/2026,03:00,Orense SC,Universidad Católica,1-2,Final
-15,24/05/2026,03:00,Deportivo Cuenca,LDU Quito,1-1,Final
-15,24/05/2026,03:00,Técnico Universitario,Leones del Norte,2-1,Final
-15,24/05/2026,03:00,Emelec,Macará,2-0,Final
-15,25/05/2026,03:00,Delfín SC,Barcelona,1-2,Final
-15,26/05/2026,03:00,Aucas,Manta,3-1,Final
-16,30/05/2026,03:00,Manta,Libertad de Loja,2-1,Final
-16,31/05/2026,03:00,Deportivo Cuenca,Delfín SC,1-0,Final
-16,31/05/2026,03:00,Mushuc Runa,Aucas,0-0,Final
-16,31/05/2026,03:00,Guayaquil City,Independiente del Valle,2-4,Final
-16,01/06/2026,03:00,Emelec,Universidad Católica,1-0,Final
-16,02/06/2026,03:00,Leones del Norte,Macará,1-1,Final
-16,02/06/2026,03:00,Técnico Universitario,Barcelona,1-0,Final
-16,02/07/2026,03:00,LDU Quito,Orense SC,3-0,Final
-17,04/07/2026,03:00,Independiente del Valle,Manta,4-0,Final
-17,04/07/2026,03:00,Libertad de Loja,Leones del Norte,1-3,Final
-17,05/07/2026,03:00,Barcelona,Deportivo Cuenca,2-0,Final
-17,05/07/2026,03:00,Macará,LDU Quito,1-0,Final
-17,06/07/2026,03:00,Delfín SC,Emelec,1-1,Final
-17,06/07/2026,03:00,Universidad Católica,Mushuc Runa,2-3,Final
-17,07/07/2026,03:00,Orense SC,Técnico Universitario,1-2,Final
-17,08/07/2026,03:00,Aucas,Guayaquil City,1-0,Final
-18,11/07/2026,03:00,Leones del Norte,Universidad Católica,1-0,Final
-18,11/07/2026,03:00,Técnico Universitario,Macará,0-2,Final
-18,11/07/2026,03:00,Manta,Orense SC,0-0,Final
-18,11/07/2026,03:00,Mushuc Runa,Independiente del Valle,1-4,Final
-18,12/07/2026,03:00,Guayaquil City,Delfín SC,2-1,Final
-18,12/07/2026,03:00,LDU Quito,Libertad de Loja,0-0,Final
-18,12/07/2026,03:00,Deportivo Cuenca,Aucas,0-1,Final
-18,13/07/2026,03:00,Emelec,Barcelona,0-0,Final
-19,14/07/2026,03:00,Macará,Mushuc Runa,2-1,Final
-19,15/07/2026,03:00,Manta,Delfín SC,0-1,Final
-19,15/07/2026,03:00,Libertad de Loja,Técnico Universitario,1-0,Final
-19,16/07/2026,03:00,Leones del Norte,Deportivo Cuenca,1-1,Final
-19,16/07/2026,03:00,Universidad Católica,LDU Quito,1-0,Final
-19,16/07/2026,03:00,Barcelona,Guayaquil City,1-1,Final
-19,16/07/2026,03:00,Aucas,Independiente del Valle,0-3,Final
-19,17/07/2026,03:00,Orense SC,Emelec,0-2,Final
-20,18/07/2026,03:00,Delfín SC,Macará,2-1,Final
-20,18/07/2026,03:00,Deportivo Cuenca,Universidad Católica,0-2,Final
-20,18/07/2026,03:00,LDU Quito,Leones del Norte,0-1,Final
-20,19/07/2026,03:00,Barcelona,Libertad de Loja,1-0,Final
-20,19/07/2026,03:00,Técnico Universitario,Aucas,0-1,Final
-20,19/07/2026,03:00,Guayaquil City,Manta,1-0,Final
-20,20/07/2026,03:00,Independiente del Valle,Emelec,6-1,Final
-20,20/07/2026,03:00,Mushuc Runa,Orense SC,2-1,Final
-21,21/07/2026,03:00,Libertad de Loja,Delfín SC,1-0,Final
-21,22/07/2026,03:00,Universidad Católica,Barcelona,2-1,Final
-21,22/07/2026,03:00,Macará,Deportivo Cuenca,3-0,Final
-21,22/07/2026,03:00,Independiente del Valle,Técnico Universitario,3-0,Final
-21,23/07/2026,03:00,Manta,LDU Quito,1-1,Final
-21,23/07/2026,03:00,Leones del Norte,Guayaquil City,1-1,Final
-21,23/07/2026,03:00,Orense SC,Aucas,2-1,Final
-21,24/07/2026,03:00,Emelec,Mushuc Runa,1-1,Final
-22,26/07/2026,03:00,Técnico Universitario,Manta,1-0,Final
-22,26/07/2026,03:00,Aucas,Macará,1-4,Final
-22,26/07/2026,03:00,Delfín SC,Leones del Norte,0-1,Final
-22,26/07/2026,03:00,Orense SC,Independiente del Valle,2-3,Final
-22,27/07/2026,03:00,Barcelona,LDU Quito,0-1,Final
-22,27/07/2026,03:00,Mushuc Runa,Libertad de Loja,0-2,Final
-22,27/07/2026,03:00,Guayaquil City,Universidad Católica,0-0,Final
-22,28/07/2026,03:00,Deportivo Cuenca,Emelec,2-1,Final
-23,01/08/2026,03:00,Libertad de Loja,Orense SC,3-0,Final
-23,01/08/2026,03:00,Manta,Mushuc Runa,1-2,Final
-23,01/08/2026,03:00,Universidad Católica,Técnico Universitario,5-0,Final
-23,02/08/2026,03:00,Emelec,Aucas,0-2,Final
-23,02/08/2026,03:00,Independiente del Valle,Deportivo Cuenca,1-0,Final
-23,02/08/2026,03:00,Macará,Guayaquil City,2-1,Final
-23,03/08/2026,03:00,Leones del Norte,Barcelona,1-1,Final
-23,04/08/2026,03:00,LDU Quito,Delfín SC,2-1,Final
-24,08/08/2026,03:00,LDU Quito,Independiente del Valle,0-2,Final
-24,08/08/2026,03:00,Aucas,Leones del Norte,3-0,Final
-24,09/08/2026,03:00,Barcelona,Macará,1-2,Final
-24,09/08/2026,03:00,Delfín SC,Orense SC,1-1,Final
-24,10/08/2026,03:00,Guayaquil City,Emelec,0-0,Final
-24,10/08/2026,03:00,Técnico Universitario,Mushuc Runa,0-3,Final
-24,10/08/2026,03:00,Libertad de Loja,Universidad Católica,2-1,Final
-24,11/08/2026,03:00,Deportivo Cuenca,Manta,1-2,Final
-25,15/08/2026,03:00,Independiente del Valle,Delfín SC,3-2,Final
-25,15/08/2026,03:00,Manta,Leones del Norte,0-2,Final
-25,15/08/2026,03:00,Guayaquil City,Libertad de Loja,2-2,Final
-25,16/08/2026,03:00,Mushuc Runa,Barcelona,0-0,Final
-25,16/08/2026,03:00,Orense SC,Deportivo Cuenca,2-0,Final
-25,16/08/2026,03:00,Emelec,Técnico Universitario,2-1,Final
-25,17/08/2026,03:00,Aucas,LDU Quito,0-1,Final
-25,18/08/2026,03:00,Macará,Universidad Católica,1-1,Final
-26,22/08/2026,03:00,Deportivo Cuenca,Mushuc Runa,0-0,Final
-26,22/08/2026,03:00,Leones del Norte,Independiente del Valle,2-3,Final
-26,22/08/2026,03:00,Universidad Católica,Manta,5-1,Final
-26,22/08/2026,03:00,Técnico Universitario,Guayaquil City,2-3,Final
-26,23/08/2026,03:00,Barcelona,Orense SC,3-0,Final
-26,23/08/2026,03:00,Delfín SC,Aucas,0-1,Final
-26,24/08/2026,03:00,LDU Quito,Emelec,2-0,Final
-26,25/08/2026,03:00,Libertad de Loja,Macará,1-0,Final
-27,28/08/2026,03:00,Mushuc Runa,Delfín SC,1-0,Final
-27,29/08/2026,03:00,Técnico Universitario,Deportivo Cuenca,3-1,Final
-27,29/08/2026,03:00,Independiente del Valle,Universidad Católica,2-2,Final
-27,29/08/2026,03:00,Guayaquil City,LDU Quito,2-1,Final
-27,30/08/2026,03:00,Manta,Barcelona,2-0,Final
-27,30/08/2026,03:00,Aucas,Libertad de Loja,1-0,Final
-27,30/08/2026,03:00,Orense SC,Macará,1-2,Final
-27,31/08/2026,03:00,Emelec,Leones del Norte,2-1,Final
-28,01/09/2026,16:30,Delfín SC,Técnico Universitario,,
-28,01/09/2026,19:00,LDU Quito,Mushuc Runa,,
-28,02/09/2026,14:00,Macará,Manta,,
-28,02/09/2026,16:30,Deportivo Cuenca,Guayaquil City,,
-28,02/09/2026,19:00,Barcelona,Independiente del Valle,,
-28,03/09/2026,14:00,Universidad Católica,Aucas,,
-28,03/09/2026,16:30,Leones del Norte,Orense SC,,
-28,03/09/2026,19:00,Libertad de Loja,Emelec,,
-29,06/09/2026,15:00,Aucas,Barcelona,,
-29,06/09/2026,15:00,Delfín SC,Universidad Católica,,
-29,06/09/2026,15:00,Deportivo Cuenca,Libertad de Loja,,
-29,06/09/2026,15:00,Emelec,Manta,,
-29,06/09/2026,15:00,Independiente del Valle,Macará,,
-29,06/09/2026,15:00,Mushuc Runa,Leones del Norte,,
-29,06/09/2026,15:00,Orense SC,Guayaquil City,,
-29,06/09/2026,15:00,Técnico Universitario,LDU Quito,,
-30,13/09/2026,15:00,Barcelona,Delfín SC,,
-30,13/09/2026,15:00,Guayaquil City,Mushuc Runa,,
-30,13/09/2026,15:00,LDU Quito,Deportivo Cuenca,,
-30,13/09/2026,15:00,Leones del Norte,Técnico Universitario,,
-30,13/09/2026,15:00,Libertad de Loja,Independiente del Valle,,
-30,13/09/2026,15:00,Macará,Emelec,,
-30,13/09/2026,15:00,Manta,Aucas,,
-30,13/09/2026,15:00,Universidad Católica,Orense SC,,
+31,19/09/2026,03:00,Aucas,Macará,1-2,Final
+31,21/09/2026,03:00,LDU Quito,Universidad Católica,2-1,Final
+31,26/11/2026,03:00,Barcelona,Independiente del Valle,1-1,Final
+32,10/10/2026,03:00,Independiente del Valle,Aucas,2-1,Final
+32,11/10/2026,03:00,Universidad Católica,Macará,0-1,Final
+32,11/10/2026,03:00,LDU Quito,Barcelona,2-1,Final
+33,17/10/2026,03:00,Macará,Independiente del Valle,1-0,Final
+33,17/10/2026,03:00,Aucas,LDU Quito,1-1,Final
+33,18/10/2026,03:00,Barcelona,Universidad Católica,1-1,Final
+34,23/10/2026,03:00,Independiente del Valle,Universidad Católica,0-0,Final
+34,24/10/2026,03:00,LDU Quito,Macará,1-2,Final
+34,25/10/2026,03:00,Aucas,Barcelona,0-4,Final
+35,31/10/2026,03:00,Macará,Barcelona,3-0,Final
+35,01/11/2026,03:00,Universidad Católica,Aucas,1-2,Final
+35,01/11/2026,03:00,Independiente del Valle,LDU Quito,2-0,Final
+36,08/11/2026,03:00,Macará,Universidad Católica,2-2,Final
+36,08/11/2026,03:00,Aucas,Independiente del Valle,2-4,Final
+36,08/11/2026,03:00,Barcelona,LDU Quito,1-1,Final
+37,20/11/2026,03:00,Independiente del Valle,Macará,0-1,Final
+37,21/11/2026,03:00,Universidad Católica,Barcelona,0-1,Final
+37,22/11/2026,03:00,LDU Quito,Aucas,0-1,Final
+38,28/11/2026,03:00,Universidad Católica,Independiente del Valle,1-1,Final
+38,28/11/2026,03:00,Macará,LDU Quito,0-2,Final
+38,28/11/2026,03:00,Barcelona,Aucas,1-3,Final
+39,05/12/2026,03:00,Aucas,Universidad Católica,0-0,Final
+39,05/12/2026,03:00,LDU Quito,Independiente del Valle,2-1,Final
+39,06/12/2026,03:00,Barcelona,Macará,2-1,Final
+40,13/12/2026,03:00,Independiente del Valle,Barcelona,1-1,Final
+40,13/12/2026,03:00,Macará,Aucas,0-3,Final
+40,13/12/2026,03:00,Universidad Católica,LDU Quito,1-2,Final

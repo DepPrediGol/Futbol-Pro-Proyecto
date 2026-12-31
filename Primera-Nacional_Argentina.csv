@@ -1,649 +1,649 @@
 ﻿matchday,date,time,home_team,away_team,result,status
-1,13/02/2026,03:00,Atlético San Miguel,Central Norte,1-0,Final
-1,14/02/2026,03:00,Atlético Rafaela,Almagro,0-0,Final
-1,14/02/2026,03:00,Godoy Cruz,Club Ciudad de Bolivar,1-1,Final
-1,14/02/2026,03:00,Gimnasia y Tiro de Salta,Colegiales de Munro,2-1,Final
-1,14/02/2026,03:00,Acassuso,Chaco For Ever,2-0,Final
-1,14/02/2026,03:00,All Boys,Mitre de SdE,2-1,Final
-1,14/02/2026,03:00,Deportivo Morón,Defensores de Belgrano,1-1,Final
-1,14/02/2026,03:00,San Telmo,Ferro Carril Oeste,0-2,Final
-1,14/02/2026,03:00,Agropecuario Argentino,Deportivo Maipú,2-1,Final
-1,14/02/2026,03:00,Tristan Suárez,Temperley,0-0,Final
-1,15/02/2026,03:00,Colón de Santa Fe,Deportivo Madryn,2-1,Final
-1,15/02/2026,03:00,Chacarita Juniors,San Martín de San Juan,1-1,Final
-1,15/02/2026,03:00,Güemes de SdE,Nueva Chicago,0-1,Final
-1,15/02/2026,03:00,CA Los Andes,Almirante Brown,0-0,Final
-1,15/02/2026,03:00,Racing de Córdoba,Estudiantes de Caseros,1-0,Final
-1,15/02/2026,03:00,San Martín de Tucumán,Patronato de Paraná,0-0,Final
-1,16/02/2026,03:00,Atlanta,Quilmes,1-0,Final
-1,16/02/2026,03:00,Gimnasia de Jujuy,Ferrocarril Midland,2-1,Final
-2,21/02/2026,03:00,Acassuso,Racing de Córdoba,3-0,Final
-2,21/02/2026,03:00,Almagro,San Martín de Tucumán,0-1,Final
-2,21/02/2026,03:00,Nueva Chicago,Tristan Suárez,0-0,Final
-2,21/02/2026,03:00,Deportivo Madryn,Deportivo Morón,1-1,Final
-2,21/02/2026,03:00,Ferro Carril Oeste,Atlético San Miguel,1-1,Final
-2,22/02/2026,03:00,Patronato de Paraná,Gimnasia y Tiro de Salta,1-2,Final
-2,22/02/2026,03:00,San Martín de San Juan,Güemes de SdE,2-1,Final
-2,22/02/2026,03:00,Deportivo Maipú,Atlético Rafaela,2-1,Final
-2,22/02/2026,03:00,Quilmes,Ferrocarril Midland,0-0,Final
-2,22/02/2026,03:00,Chaco For Ever,San Telmo,2-2,Final
-2,22/02/2026,03:00,Almirante Brown,All Boys,2-1,Final
-2,22/02/2026,03:00,Chacarita Juniors,Gimnasia de Jujuy,3-1,Final
-2,22/02/2026,03:00,Club Ciudad de Bolivar,CA Los Andes,1-1,Final
-2,22/02/2026,03:00,Defensores de Belgrano,Godoy Cruz,1-1,Final
-2,22/02/2026,03:00,Central Norte,Colón de Santa Fe,0-0,Final
-2,23/02/2026,03:00,Temperley,Agropecuario Argentino,1-0,Final
-2,23/02/2026,03:00,Colegiales de Munro,Atlanta,1-0,Final
-2,23/02/2026,03:00,Mitre de SdE,Estudiantes de Caseros,1-0,Final
-3,28/02/2026,03:00,Gimnasia y Tiro de Salta,Almagro,2-0,Final
-3,28/02/2026,03:00,CA Los Andes,Defensores de Belgrano,0-1,Final
-3,28/02/2026,03:00,Atlético San Miguel,Chaco For Ever,2-0,Final
-3,01/03/2026,03:00,Agropecuario Argentino,Nueva Chicago,0-2,Final
-3,01/03/2026,03:00,Colón de Santa Fe,Ferro Carril Oeste,1-1,Final
-3,01/03/2026,03:00,All Boys,Club Ciudad de Bolivar,0-0,Final
-3,01/03/2026,03:00,Godoy Cruz,Deportivo Madryn,0-0,Final
-3,01/03/2026,03:00,Güemes de SdE,Chacarita Juniors,2-1,Final
-3,01/03/2026,03:00,Deportivo Morón,Central Norte,2-0,Final
-3,01/03/2026,03:00,Gimnasia de Jujuy,Quilmes,1-0,Final
-3,01/03/2026,03:00,Ferrocarril Midland,Colegiales de Munro,2-0,Final
-3,01/03/2026,03:00,San Telmo,Acassuso,2-3,Final
-3,01/03/2026,03:00,San Martín de Tucumán,Deportivo Maipú,2-2,Final
-3,01/03/2026,03:00,Racing de Córdoba,Mitre de SdE,0-0,Final
-3,02/03/2026,03:00,Atlético Rafaela,Temperley,1-0,Final
-3,02/03/2026,03:00,Tristan Suárez,San Martín de San Juan,2-1,Final
-3,02/03/2026,03:00,Estudiantes de Caseros,Almirante Brown,0-1,Final
-3,03/03/2026,03:00,Atlanta,Patronato de Paraná,0-0,Final
-4,20/06/2026,03:00,Almagro,Atlanta,2-0,Final
-4,20/06/2026,03:00,Club Ciudad de Bolivar,Estudiantes de Caseros,1-2,Final
-4,20/06/2026,03:00,Colegiales de Munro,Quilmes,3-1,Final
-4,20/06/2026,03:00,San Telmo,Racing de Córdoba,2-0,Final
-4,20/06/2026,03:00,Acassuso,Atlético San Miguel,0-2,Final
-4,20/06/2026,03:00,San Martín de San Juan,Agropecuario Argentino,2-0,Final
-4,20/06/2026,03:00,Temperley,San Martín de Tucumán,1-1,Final
-4,20/06/2026,03:00,Chaco For Ever,Colón de Santa Fe,1-0,Final
-4,21/06/2026,03:00,Deportivo Madryn,CA Los Andes,2-1,Final
-4,21/06/2026,03:00,Almirante Brown,Mitre de SdE,3-1,Final
-4,21/06/2026,03:00,Patronato de Paraná,Ferrocarril Midland,1-1,Final
-4,21/06/2026,03:00,Chacarita Juniors,Tristan Suárez,0-0,Final
-4,21/06/2026,03:00,Defensores de Belgrano,All Boys,0-1,Final
-4,21/06/2026,03:00,Ferro Carril Oeste,Deportivo Morón,1-0,Final
-4,21/06/2026,03:00,Central Norte,Godoy Cruz,1-0,Final
-4,21/06/2026,03:00,Deportivo Maipú,Gimnasia y Tiro de Salta,0-0,Final
-4,21/06/2026,03:00,Güemes de SdE,Gimnasia de Jujuy,1-3,Final
-4,23/06/2026,03:00,Nueva Chicago,Atlético Rafaela,0-0,Final
-5,14/03/2026,03:00,Atlético Rafaela,San Martín de San Juan,1-0,Final
-5,14/03/2026,03:00,Racing de Córdoba,Almirante Brown,2-1,Final
-5,14/03/2026,03:00,CA Los Andes,Central Norte,0-0,Final
-5,14/03/2026,03:00,All Boys,Deportivo Madryn,1-0,Final
-5,14/03/2026,03:00,Estudiantes de Caseros,Defensores de Belgrano,0-2,Final
-5,14/03/2026,03:00,Deportivo Morón,Chaco For Ever,3-2,Final
-5,14/03/2026,03:00,Atlético San Miguel,San Telmo,1-1,Final
-5,14/03/2026,03:00,Godoy Cruz,Ferro Carril Oeste,2-1,Final
-5,14/03/2026,03:00,Tristan Suárez,Güemes de SdE,1-1,Final
-5,15/03/2026,03:00,Colón de Santa Fe,Acassuso,1-0,Final
-5,15/03/2026,03:00,Quilmes,Patronato de Paraná,3-0,Final
-5,15/03/2026,03:00,Agropecuario Argentino,Chacarita Juniors,2-0,Final
-5,15/03/2026,03:00,Gimnasia y Tiro de Salta,Temperley,0-0,Final
-5,15/03/2026,03:00,Ferrocarril Midland,Almagro,1-1,Final
-5,15/03/2026,03:00,Mitre de SdE,Club Ciudad de Bolivar,1-1,Final
-5,15/03/2026,03:00,Gimnasia de Jujuy,Colegiales de Munro,2-1,Final
-5,15/03/2026,03:00,San Martín de Tucumán,Nueva Chicago,2-0,Final
-5,17/03/2026,03:00,Atlanta,Deportivo Maipú,3-1,Final
-6,21/03/2026,03:00,San Martín de San Juan,San Martín de Tucumán,1-1,Final
-6,21/03/2026,03:00,Almagro,Quilmes,1-0,Final
-6,21/03/2026,03:00,Acassuso,Deportivo Morón,0-3,Final
-6,21/03/2026,03:00,Defensores de Belgrano,Mitre de SdE,0-0,Final
-6,21/03/2026,03:00,Atlético San Miguel,Racing de Córdoba,1-2,Final
-6,21/03/2026,03:00,Club Ciudad de Bolivar,Almirante Brown,0-0,Final
-6,21/03/2026,03:00,Tristan Suárez,Gimnasia de Jujuy,3-0,Final
-6,21/03/2026,03:00,Deportivo Madryn,Estudiantes de Caseros,3-0,Final
-6,21/03/2026,03:00,Ferro Carril Oeste,CA Los Andes,0-2,Final
-6,22/03/2026,03:00,Chaco For Ever,Godoy Cruz,1-1,Final
-6,22/03/2026,03:00,Patronato de Paraná,Colegiales de Munro,2-0,Final
-6,22/03/2026,03:00,Temperley,Atlanta,2-1,Final
-6,22/03/2026,03:00,Chacarita Juniors,Atlético Rafaela,0-1,Final
-6,22/03/2026,03:00,San Telmo,Colón de Santa Fe,3-1,Final
-6,22/03/2026,03:00,Central Norte,All Boys,1-0,Final
-6,22/03/2026,03:00,Güemes de SdE,Agropecuario Argentino,1-1,Final
-6,22/03/2026,03:00,Deportivo Maipú,Ferrocarril Midland,0-1,Final
-6,23/03/2026,03:00,Nueva Chicago,Gimnasia y Tiro de Salta,3-1,Final
-7,27/03/2026,03:00,Club Ciudad de Bolivar,Agropecuario Argentino,0-0,Final
-7,28/03/2026,03:00,San Martín de San Juan,Racing de Córdoba,0-0,Final
-7,28/03/2026,03:00,Chaco For Ever,Gimnasia de Jujuy,1-2,Final
-7,28/03/2026,03:00,Atlanta,Ferro Carril Oeste,0-1,Final
-7,28/03/2026,03:00,Almagro,Deportivo Morón,2-0,Final
-7,28/03/2026,03:00,Almirante Brown,Tristan Suárez,0-1,Final
-7,29/03/2026,03:00,Colegiales de Munro,Atlético San Miguel,0-0,Final
-7,29/03/2026,03:00,CA Los Andes,Temperley,0-1,Final
-7,29/03/2026,03:00,Nueva Chicago,All Boys,0-0,Final
-7,29/03/2026,03:00,Patronato de Paraná,Colón de Santa Fe,0-2,Final
-7,29/03/2026,03:00,Chacarita Juniors,Estudiantes de Caseros,0-3,Final
-7,29/03/2026,03:00,Deportivo Madryn,San Martín de Tucumán,1-1,Final
-7,29/03/2026,03:00,San Telmo,Quilmes,0-3,Final
-7,29/03/2026,03:00,Güemes de SdE,Mitre de SdE,2-2,Final
-7,29/03/2026,03:00,Deportivo Maipú,Godoy Cruz,0-1,Final
-7,29/03/2026,03:00,Gimnasia y Tiro de Salta,Central Norte,0-1,Final
-7,30/03/2026,03:00,Defensores de Belgrano,Atlético Rafaela,1-1,Final
-7,09/04/2026,03:00,Ferrocarril Midland,Acassuso,1-0,Final
-8,04/04/2026,03:00,Gimnasia y Tiro de Salta,San Martín de San Juan,1-1,Final
-8,04/04/2026,03:00,All Boys,Ferro Carril Oeste,0-0,Final
-8,04/04/2026,03:00,Agropecuario Argentino,Tristan Suárez,0-2,Final
-8,04/04/2026,03:00,Estudiantes de Caseros,Central Norte,1-0,Final
-8,04/04/2026,03:00,Colegiales de Munro,Almagro,1-0,Final
-8,04/04/2026,03:00,Ferrocarril Midland,Temperley,0-0,Final
-8,04/04/2026,03:00,Godoy Cruz,Acassuso,2-0,Final
-8,04/04/2026,03:00,San Martín de Tucumán,Chacarita Juniors,1-1,Final
-8,05/04/2026,03:00,Colón de Santa Fe,Atlético San Miguel,3-0,Final
-8,05/04/2026,03:00,CA Los Andes,Chaco For Ever,2-0,Final
-8,05/04/2026,03:00,Almirante Brown,Defensores de Belgrano,0-2,Final
-8,05/04/2026,03:00,Deportivo Morón,San Telmo,1-0,Final
-8,05/04/2026,03:00,Gimnasia de Jujuy,Patronato de Paraná,2-0,Final
-8,05/04/2026,03:00,Quilmes,Deportivo Maipú,2-1,Final
-8,05/04/2026,03:00,Racing de Córdoba,Club Ciudad de Bolivar,0-2,Final
-8,06/04/2026,03:00,Mitre de SdE,Deportivo Madryn,1-3,Final
-8,06/04/2026,03:00,Atlético Rafaela,Güemes de SdE,1-2,Final
-8,08/04/2026,03:00,Atlanta,Nueva Chicago,1-2,Final
-9,11/04/2026,03:00,Almagro,Patronato de Paraná,0-1,Final
-9,11/04/2026,03:00,Atlético San Miguel,Deportivo Morón,2-1,Final
-9,11/04/2026,03:00,San Telmo,Godoy Cruz,2-0,Final
-9,12/04/2026,03:00,Acassuso,CA Los Andes,0-1,Final
-9,12/04/2026,03:00,Temperley,Quilmes,3-3,Final
-9,12/04/2026,03:00,Chacarita Juniors,Gimnasia y Tiro de Salta,2-0,Final
-9,12/04/2026,03:00,Defensores de Belgrano,Club Ciudad de Bolivar,0-0,Final
-9,12/04/2026,03:00,Ferro Carril Oeste,Estudiantes de Caseros,0-1,Final
-9,12/04/2026,03:00,Agropecuario Argentino,Gimnasia de Jujuy,1-2,Final
-9,12/04/2026,03:00,Deportivo Madryn,Almirante Brown,2-1,Final
-9,12/04/2026,03:00,Central Norte,Mitre de SdE,1-1,Final
-9,12/04/2026,03:00,Chaco For Ever,All Boys,2-0,Final
-9,12/04/2026,03:00,Güemes de SdE,San Martín de Tucumán,0-2,Final
-9,12/04/2026,03:00,Deportivo Maipú,Colegiales de Munro,3-1,Final
-9,13/04/2026,03:00,Colón de Santa Fe,Racing de Córdoba,1-0,Final
-9,14/04/2026,03:00,Nueva Chicago,Ferrocarril Midland,2-2,Final
-9,14/04/2026,03:00,Tristan Suárez,Atlético Rafaela,0-0,Final
-9,14/04/2026,03:00,San Martín de San Juan,Atlanta,1-2,Final
-10,18/04/2026,03:00,CA Los Andes,San Telmo,0-0,Final
-10,18/04/2026,03:00,Ferrocarril Midland,San Martín de San Juan,0-1,Final
-10,18/04/2026,03:00,All Boys,Acassuso,0-0,Final
-10,18/04/2026,03:00,Deportivo Morón,Colón de Santa Fe,2-0,Final
-10,18/04/2026,03:00,Godoy Cruz,Atlético San Miguel,0-0,Final
-10,18/04/2026,03:00,Quilmes,Nueva Chicago,0-0,Final
-10,19/04/2026,03:00,Patronato de Paraná,Deportivo Maipú,0-0,Final
-10,19/04/2026,03:00,Club Ciudad de Bolivar,Deportivo Madryn,1-0,Final
-10,19/04/2026,03:00,Colegiales de Munro,Temperley,1-1,Final
-10,19/04/2026,03:00,Almirante Brown,Central Norte,1-0,Final
-10,19/04/2026,03:00,Estudiantes de Caseros,Chaco For Ever,0-0,Final
-10,19/04/2026,03:00,Mitre de SdE,Ferro Carril Oeste,0-1,Final
-10,19/04/2026,03:00,Gimnasia de Jujuy,Almagro,6-1,Final
-10,20/04/2026,03:00,San Martín de Tucumán,Tristan Suárez,0-0,Final
-10,20/04/2026,03:00,Gimnasia y Tiro de Salta,Güemes de SdE,1-1,Final
-10,20/04/2026,03:00,Racing de Córdoba,Defensores de Belgrano,3-0,Final
-10,21/04/2026,03:00,Atlético Rafaela,Agropecuario Argentino,4-1,Final
-10,21/04/2026,03:00,Atlanta,Chacarita Juniors,1-0,Final
-11,25/04/2026,03:00,Temperley,Patronato de Paraná,0-0,Final
-11,25/04/2026,03:00,Atlético San Miguel,CA Los Andes,0-2,Final
-11,25/04/2026,03:00,San Telmo,All Boys,1-0,Final
-11,25/04/2026,03:00,San Martín de San Juan,Quilmes,1-0,Final
-11,25/04/2026,03:00,Atlético Rafaela,Gimnasia de Jujuy,0-0,Final
-11,26/04/2026,03:00,Tristan Suárez,Gimnasia y Tiro de Salta,2-1,Final
-11,26/04/2026,03:00,Deportivo Morón,Racing de Córdoba,2-1,Final
-11,26/04/2026,03:00,Nueva Chicago,Colegiales de Munro,0-0,Final
-11,26/04/2026,03:00,Acassuso,Estudiantes de Caseros,0-1,Final
-11,26/04/2026,03:00,Chacarita Juniors,Ferrocarril Midland,1-0,Final
-11,26/04/2026,03:00,Agropecuario Argentino,San Martín de Tucumán,2-0,Final
-11,26/04/2026,03:00,Deportivo Madryn,Defensores de Belgrano,2-1,Final
-11,26/04/2026,03:00,Central Norte,Club Ciudad de Bolivar,0-1,Final
-11,26/04/2026,03:00,Chaco For Ever,Mitre de SdE,1-1,Final
-11,26/04/2026,03:00,Güemes de SdE,Atlanta,0-2,Final
-11,26/04/2026,03:00,Deportivo Maipú,Almagro,1-0,Final
-11,27/04/2026,03:00,Colón de Santa Fe,Godoy Cruz,0-0,Final
-11,29/04/2026,03:00,Ferro Carril Oeste,Almirante Brown,0-1,Final
-12,01/05/2026,03:00,All Boys,Atlético San Miguel,1-1,Final
-12,02/05/2026,03:00,Estudiantes de Caseros,San Telmo,1-1,Final
-12,02/05/2026,03:00,Defensores de Belgrano,Central Norte,1-1,Final
-12,02/05/2026,03:00,CA Los Andes,Colón de Santa Fe,1-1,Final
-12,03/05/2026,03:00,San Martín de Tucumán,Atlético Rafaela,2-1,Final
-12,03/05/2026,03:00,Atlanta,Tristan Suárez,3-1,Final
-12,03/05/2026,03:00,Almagro,Temperley,1-1,Final
-12,03/05/2026,03:00,Mitre de SdE,Acassuso,2-0,Final
-12,03/05/2026,03:00,Colegiales de Munro,San Martín de San Juan,2-0,Final
-12,03/05/2026,03:00,Almirante Brown,Chaco For Ever,1-0,Final
-12,03/05/2026,03:00,Gimnasia de Jujuy,Deportivo Maipú,1-1,Final
-12,03/05/2026,03:00,Patronato de Paraná,Nueva Chicago,2-1,Final
-12,03/05/2026,03:00,Club Ciudad de Bolivar,Ferro Carril Oeste,2-4,Final
-12,03/05/2026,03:00,Godoy Cruz,Deportivo Morón,2-2,Final
-12,03/05/2026,03:00,Ferrocarril Midland,Güemes de SdE,2-1,Final
-12,03/05/2026,03:00,Racing de Córdoba,Deportivo Madryn,2-2,Final
-12,05/05/2026,03:00,Quilmes,Chacarita Juniors,0-0,Final
-12,05/05/2026,03:00,Gimnasia y Tiro de Salta,Agropecuario Argentino,2-3,Final
-13,09/05/2026,03:00,Tristan Suárez,Ferrocarril Midland,1-3,Final
-13,09/05/2026,03:00,Deportivo Morón,CA Los Andes,0-0,Final
-13,09/05/2026,03:00,San Telmo,Mitre de SdE,0-0,Final
-13,09/05/2026,03:00,Temperley,Deportivo Maipú,0-5,Final
-13,09/05/2026,03:00,Atlético San Miguel,Estudiantes de Caseros,1-1,Final
-13,09/05/2026,03:00,San Martín de San Juan,Patronato de Paraná,1-1,Final
-13,09/05/2026,03:00,Atlético Rafaela,Gimnasia y Tiro de Salta,1-0,Final
-13,10/05/2026,03:00,Acassuso,Almirante Brown,0-0,Final
-13,10/05/2026,03:00,Chacarita Juniors,Colegiales de Munro,2-0,Final
-13,10/05/2026,03:00,Agropecuario Argentino,Atlanta,0-0,Final
-13,10/05/2026,03:00,Güemes de SdE,Quilmes,2-1,Final
-13,10/05/2026,03:00,Godoy Cruz,Racing de Córdoba,2-1,Final
-13,10/05/2026,03:00,Chaco For Ever,Club Ciudad de Bolivar,0-1,Final
-13,10/05/2026,03:00,Central Norte,Deportivo Madryn,2-3,Final
-13,10/05/2026,03:00,Colón de Santa Fe,All Boys,3-2,Final
-13,12/05/2026,03:00,Ferro Carril Oeste,Defensores de Belgrano,2-1,Final
-13,12/05/2026,03:00,Nueva Chicago,Almagro,1-2,Final
-13,13/05/2026,03:00,San Martín de Tucumán,Gimnasia de Jujuy,2-0,Final
-14,16/05/2026,03:00,Racing de Córdoba,Central Norte,1-2,Final
-14,16/05/2026,03:00,Atlanta,Atlético Rafaela,2-0,Final
-14,16/05/2026,03:00,CA Los Andes,Godoy Cruz,1-0,Final
-14,16/05/2026,03:00,Almirante Brown,San Telmo,0-0,Final
-14,16/05/2026,03:00,Estudiantes de Caseros,Colón de Santa Fe,1-1,Final
-14,16/05/2026,03:00,Club Ciudad de Bolivar,Acassuso,1-0,Final
-14,16/05/2026,03:00,Colegiales de Munro,Güemes de SdE,4-1,Final
-14,17/05/2026,03:00,Deportivo Madryn,Ferro Carril Oeste,0-1,Final
-14,17/05/2026,03:00,Almagro,San Martín de San Juan,1-2,Final
-14,17/05/2026,03:00,Gimnasia de Jujuy,Temperley,1-0,Final
-14,17/05/2026,03:00,Mitre de SdE,Atlético San Miguel,4-0,Final
-14,17/05/2026,03:00,Patronato de Paraná,Chacarita Juniors,2-0,Final
-14,17/05/2026,03:00,Ferrocarril Midland,Agropecuario Argentino,2-0,Final
-14,17/05/2026,03:00,Deportivo Maipú,Nueva Chicago,1-0,Final
-14,17/05/2026,03:00,Gimnasia y Tiro de Salta,San Martín de Tucumán,1-0,Final
-14,17/05/2026,03:00,Quilmes,Tristan Suárez,0-1,Final
-14,18/05/2026,03:00,Defensores de Belgrano,Chaco For Ever,0-0,Final
-14,19/05/2026,03:00,All Boys,Deportivo Morón,1-0,Final
-15,23/05/2026,03:00,Tristan Suárez,Colegiales de Munro,0-0,Final
-15,23/05/2026,03:00,CA Los Andes,Racing de Córdoba,2-0,Final
-15,23/05/2026,03:00,San Telmo,Club Ciudad de Bolivar,0-1,Final
-15,23/05/2026,03:00,Atlético San Miguel,Almirante Brown,1-0,Final
-15,23/05/2026,03:00,Nueva Chicago,Temperley,1-1,Final
-15,23/05/2026,03:00,Atlético Rafaela,Ferrocarril Midland,1-0,Final
-15,23/05/2026,03:00,San Martín de San Juan,Deportivo Maipú,2-1,Final
-15,24/05/2026,03:00,Acassuso,Defensores de Belgrano,1-0,Final
-15,24/05/2026,03:00,Deportivo Morón,Estudiantes de Caseros,2-0,Final
-15,24/05/2026,03:00,Chacarita Juniors,Almagro,1-0,Final
-15,24/05/2026,03:00,Agropecuario Argentino,Quilmes,0-0,Final
-15,24/05/2026,03:00,Chaco For Ever,Deportivo Madryn,1-2,Final
-15,24/05/2026,03:00,Ferro Carril Oeste,Central Norte,1-0,Final
-15,24/05/2026,03:00,Godoy Cruz,All Boys,4-0,Final
-15,24/05/2026,03:00,Colón de Santa Fe,Mitre de SdE,1-1,Final
-15,24/05/2026,03:00,Güemes de SdE,Patronato de Paraná,1-0,Final
-15,24/05/2026,03:00,Gimnasia y Tiro de Salta,Gimnasia de Jujuy,1-1,Final
-15,25/05/2026,03:00,San Martín de Tucumán,Atlanta,0-1,Final
-16,30/05/2026,03:00,Racing de Córdoba,Ferro Carril Oeste,0-0,Final
-16,30/05/2026,03:00,Estudiantes de Caseros,Godoy Cruz,1-0,Final
-16,30/05/2026,03:00,Colegiales de Munro,Agropecuario Argentino,0-0,Final
-16,30/05/2026,03:00,All Boys,CA Los Andes,0-0,Final
-16,30/05/2026,03:00,Almirante Brown,Colón de Santa Fe,1-1,Final
-16,30/05/2026,03:00,Defensores de Belgrano,San Telmo,1-0,Final
-16,31/05/2026,03:00,Atlanta,Gimnasia y Tiro de Salta,1-1,Final
-16,31/05/2026,03:00,Deportivo Madryn,Acassuso,0-0,Final
-16,31/05/2026,03:00,Almagro,Güemes de SdE,2-0,Final
-16,31/05/2026,03:00,Mitre de SdE,Deportivo Morón,1-3,Final
-16,31/05/2026,03:00,Patronato de Paraná,Tristan Suárez,1-1,Final
-16,31/05/2026,03:00,Temperley,San Martín de San Juan,2-1,Final
-16,31/05/2026,03:00,Club Ciudad de Bolivar,Atlético San Miguel,1-1,Final
-16,31/05/2026,03:00,Ferrocarril Midland,San Martín de Tucumán,2-0,Final
-16,31/05/2026,03:00,Central Norte,Chaco For Ever,1-1,Final
-16,31/05/2026,03:00,Deportivo Maipú,Chacarita Juniors,3-2,Final
-16,31/05/2026,03:00,Quilmes,Atlético Rafaela,2-0,Final
-16,17/06/2026,03:00,Gimnasia de Jujuy,Nueva Chicago,4-0,Final
-17,06/06/2026,03:00,Gimnasia y Tiro de Salta,Ferrocarril Midland,1-0,Final
-17,06/06/2026,03:00,Atlanta,Gimnasia de Jujuy,3-0,Final
-17,06/06/2026,03:00,CA Los Andes,Estudiantes de Caseros,0-0,Final
-17,06/06/2026,03:00,Acassuso,Central Norte,2-1,Final
-17,06/06/2026,03:00,Atlético San Miguel,Defensores de Belgrano,0-0,Final
-17,06/06/2026,03:00,Atlético Rafaela,Colegiales de Munro,1-0,Final
-17,07/06/2026,03:00,Tristan Suárez,Almagro,0-0,Final
-17,07/06/2026,03:00,Deportivo Morón,Almirante Brown,1-0,Final
-17,07/06/2026,03:00,San Telmo,Deportivo Madryn,0-0,Final
-17,07/06/2026,03:00,All Boys,Racing de Córdoba,1-1,Final
-17,07/06/2026,03:00,Chacarita Juniors,Temperley,0-1,Final
-17,07/06/2026,03:00,Agropecuario Argentino,Patronato de Paraná,1-1,Final
-17,07/06/2026,03:00,Chaco For Ever,Ferro Carril Oeste,1-2,Final
-17,07/06/2026,03:00,Güemes de SdE,Deportivo Maipú,1-0,Final
-17,07/06/2026,03:00,Godoy Cruz,Mitre de SdE,2-1,Final
-17,07/06/2026,03:00,Colón de Santa Fe,Club Ciudad de Bolivar,0-0,Final
-17,07/06/2026,03:00,San Martín de Tucumán,Quilmes,0-0,Final
-17,26/08/2026,03:00,San Martín de San Juan,Nueva Chicago,1-0,Final
-18,13/06/2026,03:00,Ferrocarril Midland,Atlanta,1-2,Final
-18,13/06/2026,03:00,Colegiales de Munro,San Martín de Tucumán,2-0,Final
-18,13/06/2026,03:00,Almagro,Agropecuario Argentino,2-1,Final
-18,13/06/2026,03:00,Defensores de Belgrano,Colón de Santa Fe,0-3,Final
-18,13/06/2026,03:00,Nueva Chicago,Chacarita Juniors,2-0,Final
-18,13/06/2026,03:00,Club Ciudad de Bolivar,Deportivo Morón,1-2,Final
-18,13/06/2026,03:00,Quilmes,Gimnasia y Tiro de Salta,1-0,Final
-18,14/06/2026,03:00,Gimnasia de Jujuy,San Martín de San Juan,2-1,Final
-18,14/06/2026,03:00,Almirante Brown,Godoy Cruz,1-0,Final
-18,14/06/2026,03:00,Estudiantes de Caseros,All Boys,2-1,Final
-18,14/06/2026,03:00,Deportivo Madryn,Atlético San Miguel,2-2,Final
-18,14/06/2026,03:00,Patronato de Paraná,Atlético Rafaela,0-0,Final
-18,14/06/2026,03:00,Ferro Carril Oeste,Acassuso,2-1,Final
-18,14/06/2026,03:00,Mitre de SdE,CA Los Andes,0-3,Final
-18,14/06/2026,03:00,Temperley,Güemes de SdE,4-1,Final
-18,14/06/2026,03:00,Racing de Córdoba,Chaco For Ever,2-0,Final
-18,14/06/2026,03:00,Deportivo Maipú,Tristan Suárez,0-1,Final
-18,14/06/2026,03:00,Central Norte,San Telmo,0-0,Final
-19,04/07/2026,03:00,Colegiales de Munro,Gimnasia y Tiro de Salta,1-2,Final
-19,04/07/2026,03:00,Almagro,Atlético Rafaela,1-0,Final
-19,04/07/2026,03:00,Almirante Brown,CA Los Andes,1-0,Final
-19,04/07/2026,03:00,Temperley,Tristan Suárez,1-0,Final
-19,04/07/2026,03:00,Defensores de Belgrano,Deportivo Morón,2-1,Final
-19,04/07/2026,03:00,Nueva Chicago,Güemes de SdE,2-0,Final
-19,04/07/2026,03:00,Club Ciudad de Bolivar,Godoy Cruz,3-1,Final
-19,04/07/2026,03:00,Quilmes,Atlanta,2-1,Final
-19,05/07/2026,03:00,Estudiantes de Caseros,Racing de Córdoba,1-1,Final
-19,05/07/2026,03:00,Deportivo Madryn,Colón de Santa Fe,1-2,Final
-19,05/07/2026,03:00,Patronato de Paraná,San Martín de Tucumán,0-1,Final
-19,05/07/2026,03:00,Chaco For Ever,Acassuso,1-1,Final
-19,05/07/2026,03:00,Ferro Carril Oeste,San Telmo,2-1,Final
-19,05/07/2026,03:00,Mitre de SdE,All Boys,1-1,Final
-19,05/07/2026,03:00,San Martín de San Juan,Chacarita Juniors,0-1,Final
-19,05/07/2026,03:00,Ferrocarril Midland,Gimnasia de Jujuy,1-1,Final
-19,05/07/2026,03:00,Central Norte,Atlético San Miguel,1-1,Final
-19,05/07/2026,03:00,Deportivo Maipú,Agropecuario Argentino,2-0,Final
-20,11/07/2026,03:00,All Boys,Almirante Brown,1-1,Final
-20,11/07/2026,03:00,Atlético Rafaela,Deportivo Maipú,1-3,Final
-20,11/07/2026,03:00,Tristan Suárez,Nueva Chicago,1-0,Final
-20,11/07/2026,03:00,Estudiantes de Caseros,Mitre de SdE,3-0,Final
-20,11/07/2026,03:00,Deportivo Morón,Deportivo Madryn,2-2,Final
-20,11/07/2026,03:00,CA Los Andes,Club Ciudad de Bolivar,3-1,Final
-20,11/07/2026,03:00,Atlético San Miguel,Ferro Carril Oeste,0-1,Final
-20,11/07/2026,03:00,San Telmo,Chaco For Ever,1-3,Final
-20,12/07/2026,03:00,Gimnasia de Jujuy,Chacarita Juniors,1-1,Final
-20,12/07/2026,03:00,Colón de Santa Fe,Central Norte,4-0,Final
-20,12/07/2026,03:00,Agropecuario Argentino,Temperley,0-0,Final
-20,12/07/2026,03:00,Güemes de SdE,San Martín de San Juan,0-2,Final
-20,12/07/2026,03:00,Ferrocarril Midland,Quilmes,1-0,Final
-20,12/07/2026,03:00,Racing de Córdoba,Acassuso,3-2,Final
-20,12/07/2026,03:00,Godoy Cruz,Defensores de Belgrano,1-0,Final
-20,12/07/2026,03:00,Gimnasia y Tiro de Salta,Patronato de Paraná,1-1,Final
-20,12/07/2026,03:00,San Martín de Tucumán,Almagro,3-0,Final
-20,14/07/2026,03:00,Atlanta,Colegiales de Munro,1-0,Final
-21,17/07/2026,03:00,Almirante Brown,Estudiantes de Caseros,0-0,Final
-21,17/07/2026,03:00,Deportivo Maipú,San Martín de Tucumán,0-0,Final
-21,17/07/2026,03:00,Mitre de SdE,Racing de Córdoba,1-0,Final
-21,17/07/2026,03:00,Nueva Chicago,Agropecuario Argentino,1-1,Final
-21,18/07/2026,03:00,Ferro Carril Oeste,Colón de Santa Fe,2-0,Final
-21,18/07/2026,03:00,Club Ciudad de Bolivar,All Boys,0-0,Final
-21,18/07/2026,03:00,Temperley,Atlético Rafaela,2-0,Final
-21,05/08/2026,03:00,Almagro,Gimnasia y Tiro de Salta,0-2,Final
-21,06/08/2026,03:00,Quilmes,Gimnasia de Jujuy,2-0,Final
-21,19/08/2026,03:00,Chacarita Juniors,Güemes de SdE,0-0,Final
-21,26/08/2026,03:00,Deportivo Madryn,Godoy Cruz,2-0,Final
-21,26/08/2026,03:00,Acassuso,San Telmo,1-2,Final
-21,26/08/2026,03:00,Chaco For Ever,Atlético San Miguel,3-0,Final
-21,26/08/2026,03:00,Patronato de Paraná,Atlanta,2-0,Final
-21,27/08/2026,03:00,Central Norte,Deportivo Morón,0-0,Final
-21,02/09/2026,18:00,Colegiales de Munro,Ferrocarril Midland,,
-21,09/09/2026,13:30,Defensores de Belgrano,CA Los Andes,,
-21,16/09/2026,13:00,San Martín de San Juan,Tristan Suárez,,
-22,25/07/2026,03:00,Tristan Suárez,Chacarita Juniors,1-0,Final
-22,25/07/2026,03:00,Estudiantes de Caseros,Club Ciudad de Bolivar,1-2,Final
-22,25/07/2026,03:00,Atlético Rafaela,Nueva Chicago,1-0,Final
-22,26/07/2026,03:00,San Martín de Tucumán,Temperley,1-2,Final
-22,26/07/2026,03:00,Agropecuario Argentino,San Martín de San Juan,2-1,Final
-22,26/07/2026,03:00,All Boys,Defensores de Belgrano,0-0,Final
-22,26/07/2026,03:00,CA Los Andes,Deportivo Madryn,0-0,Final
-22,26/07/2026,03:00,Deportivo Morón,Ferro Carril Oeste,4-0,Final
-22,26/07/2026,03:00,Colón de Santa Fe,Chaco For Ever,0-1,Final
-22,26/07/2026,03:00,Atlético San Miguel,Acassuso,0-0,Final
-22,26/07/2026,03:00,Mitre de SdE,Almirante Brown,0-0,Final
-22,26/07/2026,03:00,Gimnasia de Jujuy,Güemes de SdE,2-1,Final
-22,26/07/2026,03:00,Ferrocarril Midland,Patronato de Paraná,1-0,Final
-22,26/07/2026,03:00,Racing de Córdoba,San Telmo,2-1,Final
-22,26/07/2026,03:00,Godoy Cruz,Central Norte,2-1,Final
-22,26/07/2026,03:00,Gimnasia y Tiro de Salta,Deportivo Maipú,1-0,Final
-22,27/07/2026,03:00,Quilmes,Colegiales de Munro,0-1,Final
-22,28/07/2026,03:00,Atlanta,Almagro,1-3,Final
-23,01/08/2026,03:00,Nueva Chicago,San Martín de Tucumán,2-1,Final
-23,01/08/2026,03:00,Acassuso,Colón de Santa Fe,1-1,Final
-23,01/08/2026,03:00,Almagro,Ferrocarril Midland,1-1,Final
-23,01/08/2026,03:00,Colegiales de Munro,Gimnasia de Jujuy,2-1,Final
-23,01/08/2026,03:00,Defensores de Belgrano,Estudiantes de Caseros,1-1,Final
-23,01/08/2026,03:00,Ferro Carril Oeste,Godoy Cruz,1-3,Final
-23,01/08/2026,03:00,Patronato de Paraná,Quilmes,3-3,Final
-23,01/08/2026,03:00,San Martín de San Juan,Atlético Rafaela,1-1,Final
-23,02/08/2026,03:00,Almirante Brown,Racing de Córdoba,2-0,Final
-23,02/08/2026,03:00,Chacarita Juniors,Agropecuario Argentino,2-1,Final
-23,02/08/2026,03:00,Club Ciudad de Bolivar,Mitre de SdE,0-2,Final
-23,02/08/2026,03:00,San Telmo,Atlético San Miguel,1-0,Final
-23,02/08/2026,03:00,Temperley,Gimnasia y Tiro de Salta,1-2,Final
-23,02/08/2026,03:00,Deportivo Maipú,Atlanta,4-2,Final
-23,02/08/2026,03:00,Chaco For Ever,Deportivo Morón,2-0,Final
-23,02/08/2026,03:00,Deportivo Madryn,All Boys,2-0,Final
-23,02/08/2026,03:00,Central Norte,CA Los Andes,1-0,Final
-23,03/08/2026,03:00,Güemes de SdE,Tristan Suárez,1-3,Final
-24,08/08/2026,03:00,Ferrocarril Midland,Deportivo Maipú,2-0,Final
-24,08/08/2026,03:00,Agropecuario Argentino,Güemes de SdE,3-0,Final
-24,08/08/2026,03:00,Almirante Brown,Club Ciudad de Bolivar,2-0,Final
-24,08/08/2026,03:00,Estudiantes de Caseros,Deportivo Madryn,0-1,Final
-24,08/08/2026,03:00,Atlético Rafaela,Chacarita Juniors,1-0,Final
-24,09/08/2026,03:00,Atlanta,Temperley,1-0,Final
-24,09/08/2026,03:00,CA Los Andes,Ferro Carril Oeste,1-2,Final
-24,09/08/2026,03:00,Colegiales de Munro,Patronato de Paraná,2-2,Final
-24,09/08/2026,03:00,Deportivo Morón,Acassuso,4-1,Final
-24,09/08/2026,03:00,Colón de Santa Fe,San Telmo,1-0,Final
-24,09/08/2026,03:00,Mitre de SdE,Defensores de Belgrano,2-1,Final
-24,09/08/2026,03:00,Racing de Córdoba,Atlético San Miguel,1-0,Final
-24,09/08/2026,03:00,Godoy Cruz,Chaco For Ever,2-1,Final
-24,09/08/2026,03:00,Quilmes,Almagro,1-1,Final
-24,09/08/2026,03:00,Gimnasia y Tiro de Salta,Nueva Chicago,2-0,Final
-24,09/08/2026,03:00,San Martín de Tucumán,San Martín de San Juan,1-1,Final
-24,10/08/2026,03:00,All Boys,Central Norte,1-1,Final
-24,10/08/2026,03:00,Gimnasia de Jujuy,Tristan Suárez,0-2,Final
-25,14/08/2026,03:00,Acassuso,Ferrocarril Midland,1-1,Final
-25,15/08/2026,03:00,Atlético Rafaela,Defensores de Belgrano,0-0,Final
-25,15/08/2026,03:00,Agropecuario Argentino,Club Ciudad de Bolivar,1-0,Final
-25,15/08/2026,03:00,Deportivo Morón,Almagro,2-0,Final
-25,15/08/2026,03:00,Ferro Carril Oeste,Atlanta,3-1,Final
-25,15/08/2026,03:00,Atlético San Miguel,Colegiales de Munro,2-0,Final
-25,15/08/2026,03:00,Mitre de SdE,Güemes de SdE,1-1,Final
-25,15/08/2026,03:00,Colón de Santa Fe,Patronato de Paraná,3-0,Final
-25,15/08/2026,03:00,Godoy Cruz,Deportivo Maipú,1-2,Final
-25,16/08/2026,03:00,Estudiantes de Caseros,Chacarita Juniors,2-0,Final
-25,16/08/2026,03:00,Quilmes,San Telmo,3-0,Final
-25,16/08/2026,03:00,Tristan Suárez,Almirante Brown,3-1,Final
-25,16/08/2026,03:00,Gimnasia de Jujuy,Chaco For Ever,1-0,Final
-25,16/08/2026,03:00,Central Norte,Gimnasia y Tiro de Salta,0-0,Final
-25,16/08/2026,03:00,Racing de Córdoba,San Martín de San Juan,0-0,Final
-25,16/08/2026,03:00,San Martín de Tucumán,Deportivo Madryn,2-2,Final
-25,16/08/2026,03:00,Temperley,CA Los Andes,3-0,Final
-25,17/08/2026,03:00,All Boys,Nueva Chicago,1-0,Final
-26,21/08/2026,03:00,Acassuso,Godoy Cruz,0-1,Final
-26,21/08/2026,03:00,San Telmo,Deportivo Morón,2-2,Final
-26,22/08/2026,03:00,Deportivo Madryn,Mitre de SdE,4-0,Final
-26,22/08/2026,03:00,Tristan Suárez,Agropecuario Argentino,2-0,Final
-26,22/08/2026,03:00,Almagro,Colegiales de Munro,0-0,Final
-26,22/08/2026,03:00,Patronato de Paraná,Gimnasia de Jujuy,3-3,Final
-26,22/08/2026,03:00,San Martín de San Juan,Gimnasia y Tiro de Salta,3-1,Final
-26,22/08/2026,03:00,Defensores de Belgrano,Almirante Brown,0-2,Final
-26,22/08/2026,03:00,Nueva Chicago,Atlanta,0-1,Final
-26,22/08/2026,03:00,Atlético San Miguel,Colón de Santa Fe,1-2,Final
-26,22/08/2026,03:00,Chaco For Ever,CA Los Andes,1-0,Final
-26,23/08/2026,03:00,Central Norte,Estudiantes de Caseros,2-1,Final
-26,23/08/2026,03:00,Chacarita Juniors,San Martín de Tucumán,1-2,Final
-26,23/08/2026,03:00,Club Ciudad de Bolivar,Racing de Córdoba,1-1,Final
-26,23/08/2026,03:00,Deportivo Maipú,Quilmes,1-0,Final
-26,23/08/2026,03:00,Temperley,Ferrocarril Midland,2-1,Final
-26,24/08/2026,03:00,Güemes de SdE,Atlético Rafaela,0-0,Final
-26,25/08/2026,03:00,Ferro Carril Oeste,All Boys,1-0,Final
-27,29/08/2026,03:00,Gimnasia y Tiro de Salta,Chacarita Juniors,1-0,Final
-27,29/08/2026,03:00,Colegiales de Munro,Deportivo Maipú,1-0,Final
-27,29/08/2026,03:00,Atlético Rafaela,Tristan Suárez,2-1,Final
-27,29/08/2026,03:00,Club Ciudad de Bolivar,Defensores de Belgrano,1-0,Final
-27,29/08/2026,03:00,Ferrocarril Midland,Nueva Chicago,2-0,Final
-27,30/08/2026,03:00,Almirante Brown,Deportivo Madryn,1-0,Final
-27,30/08/2026,03:00,Mitre de SdE,Central Norte,2-2,Final
-27,30/08/2026,03:00,All Boys,Chaco For Ever,0-0,Final
-27,30/08/2026,03:00,Atlanta,San Martín de San Juan,0-1,Final
-27,30/08/2026,03:00,Estudiantes de Caseros,Ferro Carril Oeste,2-2,Final
-27,30/08/2026,03:00,Patronato de Paraná,Almagro,0-1,Final
-27,30/08/2026,03:00,Deportivo Morón,Atlético San Miguel,2-1,Final
-27,30/08/2026,03:00,Racing de Córdoba,Colón de Santa Fe,1-0,Final
-27,30/08/2026,03:00,Godoy Cruz,San Telmo,3-0,Final
-27,30/08/2026,03:00,San Martín de Tucumán,Güemes de SdE,1-1,Final
-27,31/08/2026,03:00,Quilmes,Temperley,0-1,Final
-27,31/08/2026,17:00,CA Los Andes,Acassuso,,
-27,31/08/2026,19:00,Gimnasia de Jujuy,Agropecuario Argentino,,
-28,04/09/2026,13:30,Defensores de Belgrano,Racing de Córdoba,,
-28,05/09/2026,03:00,Temperley,Colegiales de Munro,,
-28,05/09/2026,03:00,Nueva Chicago,Quilmes,,
-28,04/09/2026,18:00,Ferro Carril Oeste,Mitre de SdE,,
-28,05/09/2026,13:00,Tristan Suárez,San Martín de Tucumán,,
-28,05/09/2026,13:00,San Telmo,CA Los Andes,,
-28,05/09/2026,13:30,Chacarita Juniors,Atlanta,,
-28,05/09/2026,15:00,Colón de Santa Fe,Deportivo Morón,,
-28,06/09/2026,13:00,Agropecuario Argentino,Atlético Rafaela,,
-28,06/09/2026,13:00,Atlético San Miguel,Godoy Cruz,,
-28,06/09/2026,13:30,Acassuso,All Boys,,
-28,06/09/2026,13:30,Almagro,Gimnasia de Jujuy,,
-28,06/09/2026,13:30,San Martín de San Juan,Ferrocarril Midland,,
-28,06/09/2026,14:00,Chaco For Ever,Estudiantes de Caseros,,
-28,06/09/2026,14:00,Deportivo Maipú,Patronato de Paraná,,
-28,06/09/2026,14:00,Deportivo Madryn,Club Ciudad de Bolivar,,
-28,06/09/2026,15:00,Central Norte,Almirante Brown,,
-28,06/09/2026,15:00,Güemes de SdE,Gimnasia y Tiro de Salta,,
-29,12/09/2026,03:00,All Boys,San Telmo,,
-29,12/09/2026,03:00,Almagro,Deportivo Maipú,,
-29,12/09/2026,03:00,Almirante Brown,Ferro Carril Oeste,,
-29,12/09/2026,03:00,Atlanta,Güemes de SdE,,
-29,12/09/2026,03:00,Estudiantes de Caseros,Acassuso,,
-29,12/09/2026,03:00,Mitre de SdE,Chaco For Ever,,
-29,12/09/2026,03:00,Patronato de Paraná,Temperley,,
-29,12/09/2026,03:00,Godoy Cruz,Colón de Santa Fe,,
-29,12/09/2026,03:00,Club Ciudad de Bolivar,Central Norte,,
-29,12/09/2026,03:00,Defensores de Belgrano,Deportivo Madryn,,
-29,12/09/2026,03:00,Gimnasia de Jujuy,Atlético Rafaela,,
-29,12/09/2026,03:00,Gimnasia y Tiro de Salta,Tristan Suárez,,
-29,12/09/2026,03:00,CA Los Andes,Atlético San Miguel,,
-29,12/09/2026,03:00,Ferrocarril Midland,Chacarita Juniors,,
-29,12/09/2026,03:00,Quilmes,San Martín de San Juan,,
-29,12/09/2026,15:00,Colegiales de Munro,Nueva Chicago,,
-29,12/09/2026,15:00,Racing de Córdoba,Deportivo Morón,,
-29,12/09/2026,15:00,San Martín de Tucumán,Agropecuario Argentino,,
-30,19/09/2026,03:00,Acassuso,Mitre de SdE,,
-30,19/09/2026,03:00,Agropecuario Argentino,Gimnasia y Tiro de Salta,,
-30,19/09/2026,03:00,Atlético Rafaela,San Martín de Tucumán,,
-30,19/09/2026,03:00,Tristan Suárez,Atlanta,,
-30,19/09/2026,03:00,San Martín de San Juan,Colegiales de Munro,,
-30,19/09/2026,03:00,Temperley,Almagro,,
-30,19/09/2026,03:00,Central Norte,Defensores de Belgrano,,
-30,19/09/2026,03:00,Chacarita Juniors,Quilmes,,
-30,19/09/2026,03:00,Chaco For Ever,Almirante Brown,,
-30,19/09/2026,03:00,Güemes de SdE,Ferrocarril Midland,,
-30,19/09/2026,03:00,Colón de Santa Fe,CA Los Andes,,
-30,19/09/2026,03:00,Deportivo Morón,Godoy Cruz,,
-30,19/09/2026,03:00,Deportivo Maipú,Gimnasia de Jujuy,,
-30,19/09/2026,03:00,Ferro Carril Oeste,Club Ciudad de Bolivar,,
-30,19/09/2026,03:00,Nueva Chicago,Patronato de Paraná,,
-30,19/09/2026,03:00,Atlético San Miguel,All Boys,,
-30,19/09/2026,03:00,San Telmo,Estudiantes de Caseros,,
-30,19/09/2026,15:00,Deportivo Madryn,Racing de Córdoba,,
-31,26/09/2026,03:00,All Boys,Colón de Santa Fe,,
-31,26/09/2026,03:00,Almagro,Nueva Chicago,,
-31,26/09/2026,03:00,Almirante Brown,Acassuso,,
-31,26/09/2026,03:00,Atlanta,Agropecuario Argentino,,
-31,26/09/2026,03:00,Estudiantes de Caseros,Atlético San Miguel,,
-31,26/09/2026,03:00,Mitre de SdE,San Telmo,,
-31,26/09/2026,03:00,Patronato de Paraná,San Martín de San Juan,,
-31,26/09/2026,03:00,Club Ciudad de Bolivar,Chaco For Ever,,
-31,26/09/2026,03:00,Colegiales de Munro,Chacarita Juniors,,
-31,26/09/2026,03:00,Defensores de Belgrano,Ferro Carril Oeste,,
-31,26/09/2026,03:00,Deportivo Maipú,Temperley,,
-31,26/09/2026,03:00,Deportivo Madryn,Central Norte,,
-31,26/09/2026,03:00,Gimnasia de Jujuy,San Martín de Tucumán,,
-31,26/09/2026,03:00,Gimnasia y Tiro de Salta,Atlético Rafaela,,
-31,26/09/2026,03:00,CA Los Andes,Deportivo Morón,,
-31,26/09/2026,03:00,Ferrocarril Midland,Tristan Suárez,,
-31,26/09/2026,03:00,Quilmes,Güemes de SdE,,
-31,26/09/2026,03:00,Racing de Córdoba,Godoy Cruz,,
-32,03/10/2026,03:00,Acassuso,Club Ciudad de Bolivar,,
-32,03/10/2026,03:00,Agropecuario Argentino,Ferrocarril Midland,,
-32,03/10/2026,03:00,Atlético Rafaela,Atlanta,,
-32,03/10/2026,03:00,Tristan Suárez,Quilmes,,
-32,03/10/2026,03:00,San Martín de San Juan,Almagro,,
-32,03/10/2026,03:00,Temperley,Gimnasia de Jujuy,,
-32,03/10/2026,03:00,Godoy Cruz,CA Los Andes,,
-32,03/10/2026,03:00,Central Norte,Racing de Córdoba,,
-32,03/10/2026,03:00,Chacarita Juniors,Patronato de Paraná,,
-32,03/10/2026,03:00,Chaco For Ever,Defensores de Belgrano,,
-32,03/10/2026,03:00,Güemes de SdE,Colegiales de Munro,,
-32,03/10/2026,03:00,Colón de Santa Fe,Estudiantes de Caseros,,
-32,03/10/2026,03:00,Deportivo Morón,All Boys,,
-32,03/10/2026,03:00,Ferro Carril Oeste,Deportivo Madryn,,
-32,03/10/2026,03:00,Nueva Chicago,Deportivo Maipú,,
-32,03/10/2026,03:00,San Martín de Tucumán,Gimnasia y Tiro de Salta,,
-32,03/10/2026,03:00,Atlético San Miguel,Mitre de SdE,,
-32,03/10/2026,03:00,San Telmo,Almirante Brown,,
-33,10/10/2026,03:00,All Boys,Godoy Cruz,,
-33,10/10/2026,03:00,Almagro,Chacarita Juniors,,
-33,10/10/2026,03:00,Almirante Brown,Atlético San Miguel,,
-33,10/10/2026,03:00,Atlanta,San Martín de Tucumán,,
-33,10/10/2026,03:00,Estudiantes de Caseros,Deportivo Morón,,
-33,10/10/2026,03:00,Mitre de SdE,Colón de Santa Fe,,
-33,10/10/2026,03:00,Patronato de Paraná,Güemes de SdE,,
-33,10/10/2026,03:00,Temperley,Nueva Chicago,,
-33,10/10/2026,03:00,Central Norte,Ferro Carril Oeste,,
-33,10/10/2026,03:00,Club Ciudad de Bolivar,San Telmo,,
-33,10/10/2026,03:00,Colegiales de Munro,Tristan Suárez,,
-33,10/10/2026,03:00,Defensores de Belgrano,Acassuso,,
-33,10/10/2026,03:00,Deportivo Maipú,San Martín de San Juan,,
-33,10/10/2026,03:00,Deportivo Madryn,Chaco For Ever,,
-33,10/10/2026,03:00,Gimnasia de Jujuy,Gimnasia y Tiro de Salta,,
-33,10/10/2026,03:00,Ferrocarril Midland,Atlético Rafaela,,
-33,10/10/2026,03:00,Quilmes,Agropecuario Argentino,,
-33,10/10/2026,03:00,Racing de Córdoba,CA Los Andes,,
-34,17/10/2026,03:00,Acassuso,Deportivo Madryn,,
-34,17/10/2026,03:00,Agropecuario Argentino,Colegiales de Munro,,
-34,17/10/2026,03:00,Atlético Rafaela,Quilmes,,
-34,17/10/2026,03:00,Tristan Suárez,Patronato de Paraná,,
-34,17/10/2026,03:00,San Martín de San Juan,Temperley,,
-34,17/10/2026,03:00,Godoy Cruz,Estudiantes de Caseros,,
-34,17/10/2026,03:00,Chacarita Juniors,Deportivo Maipú,,
-34,17/10/2026,03:00,Chaco For Ever,Central Norte,,
-34,17/10/2026,03:00,Güemes de SdE,Almagro,,
-34,17/10/2026,03:00,Colón de Santa Fe,Almirante Brown,,
-34,17/10/2026,03:00,Deportivo Morón,Mitre de SdE,,
-34,17/10/2026,03:00,Ferro Carril Oeste,Racing de Córdoba,,
-34,17/10/2026,03:00,Gimnasia y Tiro de Salta,Atlanta,,
-34,17/10/2026,03:00,CA Los Andes,All Boys,,
-34,17/10/2026,03:00,Nueva Chicago,Gimnasia de Jujuy,,
-34,17/10/2026,03:00,San Martín de Tucumán,Ferrocarril Midland,,
-34,17/10/2026,03:00,Atlético San Miguel,Club Ciudad de Bolivar,,
-34,17/10/2026,03:00,San Telmo,Defensores de Belgrano,,
-35,24/10/2026,03:00,Almagro,Tristan Suárez,,
-35,24/10/2026,03:00,Almirante Brown,Deportivo Morón,,
-35,24/10/2026,03:00,Estudiantes de Caseros,CA Los Andes,,
-35,24/10/2026,03:00,Mitre de SdE,Godoy Cruz,,
-35,24/10/2026,03:00,Patronato de Paraná,Agropecuario Argentino,,
-35,24/10/2026,03:00,Temperley,Chacarita Juniors,,
-35,24/10/2026,03:00,Central Norte,Acassuso,,
-35,24/10/2026,03:00,Club Ciudad de Bolivar,Colón de Santa Fe,,
-35,24/10/2026,03:00,Colegiales de Munro,Atlético Rafaela,,
-35,24/10/2026,03:00,Defensores de Belgrano,Atlético San Miguel,,
-35,24/10/2026,03:00,Deportivo Maipú,Güemes de SdE,,
-35,24/10/2026,03:00,Deportivo Madryn,San Telmo,,
-35,24/10/2026,03:00,Ferro Carril Oeste,Chaco For Ever,,
-35,24/10/2026,03:00,Gimnasia de Jujuy,Atlanta,,
-35,24/10/2026,03:00,Ferrocarril Midland,Gimnasia y Tiro de Salta,,
-35,24/10/2026,03:00,Nueva Chicago,San Martín de San Juan,,
-35,24/10/2026,03:00,Quilmes,San Martín de Tucumán,,
-35,24/10/2026,03:00,Racing de Córdoba,All Boys,,
-36,31/10/2026,03:00,Acassuso,Ferro Carril Oeste,,
-36,31/10/2026,03:00,Agropecuario Argentino,Almagro,,
-36,31/10/2026,03:00,All Boys,Estudiantes de Caseros,,
-36,31/10/2026,03:00,Atlanta,Ferrocarril Midland,,
-36,31/10/2026,03:00,Atlético Rafaela,Patronato de Paraná,,
-36,31/10/2026,03:00,Tristan Suárez,Deportivo Maipú,,
-36,31/10/2026,03:00,San Martín de San Juan,Gimnasia de Jujuy,,
-36,31/10/2026,03:00,Godoy Cruz,Almirante Brown,,
-36,31/10/2026,03:00,Chacarita Juniors,Nueva Chicago,,
-36,31/10/2026,03:00,Chaco For Ever,Racing de Córdoba,,
-36,31/10/2026,03:00,Güemes de SdE,Temperley,,
-36,31/10/2026,03:00,Colón de Santa Fe,Defensores de Belgrano,,
-36,31/10/2026,03:00,Deportivo Morón,Club Ciudad de Bolivar,,
-36,31/10/2026,03:00,Gimnasia y Tiro de Salta,Quilmes,,
-36,31/10/2026,03:00,CA Los Andes,Mitre de SdE,,
-36,31/10/2026,03:00,San Martín de Tucumán,Colegiales de Munro,,
-36,31/10/2026,03:00,Atlético San Miguel,Deportivo Madryn,,
-36,31/10/2026,03:00,San Telmo,Central Norte,,
+1,13/02/2027,03:00,Ferro Carril Oeste,Chaco For Ever,,
+1,13/02/2027,03:00,Arsenal de Sarandí,Quilmes,,
+1,13/02/2027,03:00,Patronato de Paraná,Central Norte,,
+1,13/02/2027,03:00,San Martín de San Juan,Almagro,,
+1,13/02/2027,03:00,Excursionistas,Deportivo Morón,,
+1,13/02/2027,03:00,All Boys,Racing de Córdoba,,
+1,13/02/2027,03:00,Aldosivi,Mitre de SdE,,
+1,13/02/2027,03:00,Gimnasia de Jujuy,Almirante Brown,,
+1,13/02/2027,03:00,Temperley,Agropecuario Argentino,,
+1,13/02/2027,03:00,Club Ciudad de Bolivar,CA Los Andes,,
+1,13/02/2027,03:00,Tristan Suárez,San Martín de Tucumán,,
+1,13/02/2027,03:00,Cipolletti,Atlético Rafaela,,
+1,13/02/2027,03:00,Estudiantes de Río Cuarto,Defensores de Belgrano,,
+1,13/02/2027,03:00,Estudiantes de Caseros,Colegiales de Munro,,
+1,13/02/2027,03:00,Chacarita Juniors,Deportivo Maipú,,
+1,13/02/2027,03:00,Gimnasia y Tiro de Salta,Colón de Santa Fe,,
+1,13/02/2027,03:00,San Telmo,Ferrocarril Midland,,
+1,13/02/2027,03:00,San Martín de Formosa,Atlanta,,
+2,20/02/2027,03:00,Temperley,Ferro Carril Oeste,,
+2,20/02/2027,03:00,Agropecuario Argentino,Gimnasia de Jujuy,,
+2,20/02/2027,03:00,Almirante Brown,Aldosivi,,
+2,20/02/2027,03:00,Mitre de SdE,All Boys,,
+2,20/02/2027,03:00,Racing de Córdoba,Excursionistas,,
+2,20/02/2027,03:00,Deportivo Morón,San Martín de San Juan,,
+2,20/02/2027,03:00,Almagro,Patronato de Paraná,,
+2,20/02/2027,03:00,Central Norte,Arsenal de Sarandí,,
+2,20/02/2027,03:00,Quilmes,Chaco For Ever,,
+2,20/02/2027,03:00,San Martín de Formosa,Club Ciudad de Bolivar,,
+2,20/02/2027,03:00,Atlanta,San Telmo,,
+2,20/02/2027,03:00,Ferrocarril Midland,Gimnasia y Tiro de Salta,,
+2,20/02/2027,03:00,Colón de Santa Fe,Chacarita Juniors,,
+2,20/02/2027,03:00,Deportivo Maipú,Estudiantes de Caseros,,
+2,20/02/2027,03:00,Colegiales de Munro,Estudiantes de Río Cuarto,,
+2,20/02/2027,03:00,Defensores de Belgrano,Cipolletti,,
+2,20/02/2027,03:00,Atlético Rafaela,Tristan Suárez,,
+2,20/02/2027,03:00,San Martín de Tucumán,CA Los Andes,,
+3,27/02/2027,03:00,Ferro Carril Oeste,Quilmes,,
+3,27/02/2027,03:00,Chaco For Ever,Central Norte,,
+3,27/02/2027,03:00,Arsenal de Sarandí,Almagro,,
+3,27/02/2027,03:00,Patronato de Paraná,Deportivo Morón,,
+3,27/02/2027,03:00,San Martín de San Juan,Racing de Córdoba,,
+3,27/02/2027,03:00,Excursionistas,Mitre de SdE,,
+3,27/02/2027,03:00,All Boys,Almirante Brown,,
+3,27/02/2027,03:00,Aldosivi,Agropecuario Argentino,,
+3,27/02/2027,03:00,Gimnasia de Jujuy,Temperley,,
+3,27/02/2027,03:00,Club Ciudad de Bolivar,San Martín de Tucumán,,
+3,27/02/2027,03:00,CA Los Andes,Atlético Rafaela,,
+3,27/02/2027,03:00,Tristan Suárez,Defensores de Belgrano,,
+3,27/02/2027,03:00,Cipolletti,Colegiales de Munro,,
+3,27/02/2027,03:00,Estudiantes de Río Cuarto,Deportivo Maipú,,
+3,27/02/2027,03:00,Estudiantes de Caseros,Colón de Santa Fe,,
+3,27/02/2027,03:00,Chacarita Juniors,Ferrocarril Midland,,
+3,27/02/2027,03:00,Gimnasia y Tiro de Salta,Atlanta,,
+3,27/02/2027,03:00,San Telmo,San Martín de Formosa,,
+4,06/03/2027,03:00,Gimnasia de Jujuy,Ferro Carril Oeste,,
+4,06/03/2027,03:00,Temperley,Aldosivi,,
+4,06/03/2027,03:00,Agropecuario Argentino,All Boys,,
+4,06/03/2027,03:00,Almirante Brown,Excursionistas,,
+4,06/03/2027,03:00,Mitre de SdE,San Martín de San Juan,,
+4,06/03/2027,03:00,Racing de Córdoba,Patronato de Paraná,,
+4,06/03/2027,03:00,Deportivo Morón,Arsenal de Sarandí,,
+4,06/03/2027,03:00,Almagro,Chaco For Ever,,
+4,06/03/2027,03:00,Central Norte,Quilmes,,
+4,06/03/2027,03:00,San Telmo,Club Ciudad de Bolivar,,
+4,06/03/2027,03:00,San Martín de Formosa,Gimnasia y Tiro de Salta,,
+4,06/03/2027,03:00,Atlanta,Chacarita Juniors,,
+4,06/03/2027,03:00,Ferrocarril Midland,Estudiantes de Caseros,,
+4,06/03/2027,03:00,Colón de Santa Fe,Estudiantes de Río Cuarto,,
+4,06/03/2027,03:00,Deportivo Maipú,Cipolletti,,
+4,06/03/2027,03:00,Colegiales de Munro,Tristan Suárez,,
+4,06/03/2027,03:00,Defensores de Belgrano,CA Los Andes,,
+4,06/03/2027,03:00,Atlético Rafaela,San Martín de Tucumán,,
+5,13/03/2027,03:00,Ferro Carril Oeste,Central Norte,,
+5,13/03/2027,03:00,Quilmes,Almagro,,
+5,13/03/2027,03:00,Chaco For Ever,Deportivo Morón,,
+5,13/03/2027,03:00,Arsenal de Sarandí,Racing de Córdoba,,
+5,13/03/2027,03:00,Patronato de Paraná,Mitre de SdE,,
+5,13/03/2027,03:00,San Martín de San Juan,Almirante Brown,,
+5,13/03/2027,03:00,Excursionistas,Agropecuario Argentino,,
+5,13/03/2027,03:00,All Boys,Temperley,,
+5,13/03/2027,03:00,Aldosivi,Gimnasia de Jujuy,,
+5,13/03/2027,03:00,Club Ciudad de Bolivar,Atlético Rafaela,,
+5,13/03/2027,03:00,San Martín de Tucumán,Defensores de Belgrano,,
+5,13/03/2027,03:00,CA Los Andes,Colegiales de Munro,,
+5,13/03/2027,03:00,Tristan Suárez,Deportivo Maipú,,
+5,13/03/2027,03:00,Cipolletti,Colón de Santa Fe,,
+5,13/03/2027,03:00,Estudiantes de Río Cuarto,Ferrocarril Midland,,
+5,13/03/2027,03:00,Estudiantes de Caseros,Atlanta,,
+5,13/03/2027,03:00,Chacarita Juniors,San Martín de Formosa,,
+5,13/03/2027,03:00,Gimnasia y Tiro de Salta,San Telmo,,
+6,20/03/2027,03:00,Aldosivi,Ferro Carril Oeste,,
+6,20/03/2027,03:00,Gimnasia de Jujuy,All Boys,,
+6,20/03/2027,03:00,Temperley,Excursionistas,,
+6,20/03/2027,03:00,Agropecuario Argentino,San Martín de San Juan,,
+6,20/03/2027,03:00,Almirante Brown,Patronato de Paraná,,
+6,20/03/2027,03:00,Mitre de SdE,Arsenal de Sarandí,,
+6,20/03/2027,03:00,Racing de Córdoba,Chaco For Ever,,
+6,20/03/2027,03:00,Deportivo Morón,Quilmes,,
+6,20/03/2027,03:00,Almagro,Central Norte,,
+6,20/03/2027,03:00,Gimnasia y Tiro de Salta,Club Ciudad de Bolivar,,
+6,20/03/2027,03:00,San Telmo,Chacarita Juniors,,
+6,20/03/2027,03:00,San Martín de Formosa,Estudiantes de Caseros,,
+6,20/03/2027,03:00,Atlanta,Estudiantes de Río Cuarto,,
+6,20/03/2027,03:00,Ferrocarril Midland,Cipolletti,,
+6,20/03/2027,03:00,Colón de Santa Fe,Tristan Suárez,,
+6,20/03/2027,03:00,Deportivo Maipú,CA Los Andes,,
+6,20/03/2027,03:00,Colegiales de Munro,San Martín de Tucumán,,
+6,20/03/2027,03:00,Defensores de Belgrano,Atlético Rafaela,,
+7,27/03/2027,03:00,Chacarita Juniors,Almagro,,
+7,27/03/2027,03:00,Estudiantes de Caseros,Deportivo Morón,,
+7,27/03/2027,03:00,All Boys,Defensores de Belgrano,,
+7,27/03/2027,03:00,Excursionistas,Colegiales de Munro,,
+7,27/03/2027,03:00,Ferro Carril Oeste,Atlanta,,
+7,27/03/2027,03:00,CA Los Andes,Temperley,,
+7,27/03/2027,03:00,Almirante Brown,Tristan Suárez,,
+7,27/03/2027,03:00,Club Ciudad de Bolivar,Agropecuario Argentino,,
+7,27/03/2027,03:00,Racing de Córdoba,Estudiantes de Río Cuarto,,
+7,27/03/2027,03:00,Quilmes,San Telmo,,
+7,27/03/2027,03:00,Central Norte,Gimnasia y Tiro de Salta,,
+7,27/03/2027,03:00,Chaco For Ever,San Martín de Formosa,,
+7,27/03/2027,03:00,Deportivo Maipú,San Martín de San Juan,,
+7,27/03/2027,03:00,Gimnasia de Jujuy,San Martín de Tucumán,,
+7,27/03/2027,03:00,Ferrocarril Midland,Arsenal de Sarandí,,
+7,27/03/2027,03:00,Colón de Santa Fe,Patronato de Paraná,,
+7,27/03/2027,03:00,Atlético Rafaela,Aldosivi,,
+7,27/03/2027,03:00,Mitre de SdE,Cipolletti,,
+8,03/04/2027,03:00,Ferro Carril Oeste,Almagro,,
+8,03/04/2027,03:00,Central Norte,Deportivo Morón,,
+8,03/04/2027,03:00,Quilmes,Racing de Córdoba,,
+8,03/04/2027,03:00,Chaco For Ever,Mitre de SdE,,
+8,03/04/2027,03:00,Arsenal de Sarandí,Almirante Brown,,
+8,03/04/2027,03:00,Patronato de Paraná,Agropecuario Argentino,,
+8,03/04/2027,03:00,San Martín de San Juan,Temperley,,
+8,03/04/2027,03:00,Excursionistas,Gimnasia de Jujuy,,
+8,03/04/2027,03:00,All Boys,Aldosivi,,
+8,03/04/2027,03:00,Club Ciudad de Bolivar,Defensores de Belgrano,,
+8,03/04/2027,03:00,Atlético Rafaela,Colegiales de Munro,,
+8,03/04/2027,03:00,San Martín de Tucumán,Deportivo Maipú,,
+8,03/04/2027,03:00,CA Los Andes,Colón de Santa Fe,,
+8,03/04/2027,03:00,Tristan Suárez,Ferrocarril Midland,,
+8,03/04/2027,03:00,Cipolletti,Atlanta,,
+8,03/04/2027,03:00,Estudiantes de Río Cuarto,San Martín de Formosa,,
+8,03/04/2027,03:00,Estudiantes de Caseros,San Telmo,,
+8,03/04/2027,03:00,Chacarita Juniors,Gimnasia y Tiro de Salta,,
+9,10/04/2027,03:00,All Boys,Ferro Carril Oeste,,
+9,10/04/2027,03:00,Aldosivi,Excursionistas,,
+9,10/04/2027,03:00,Gimnasia de Jujuy,San Martín de San Juan,,
+9,10/04/2027,03:00,Temperley,Patronato de Paraná,,
+9,10/04/2027,03:00,Agropecuario Argentino,Arsenal de Sarandí,,
+9,10/04/2027,03:00,Almirante Brown,Chaco For Ever,,
+9,10/04/2027,03:00,Mitre de SdE,Quilmes,,
+9,10/04/2027,03:00,Racing de Córdoba,Central Norte,,
+9,10/04/2027,03:00,Deportivo Morón,Almagro,,
+9,10/04/2027,03:00,Chacarita Juniors,Club Ciudad de Bolivar,,
+9,10/04/2027,03:00,Gimnasia y Tiro de Salta,Estudiantes de Caseros,,
+9,10/04/2027,03:00,San Telmo,Estudiantes de Río Cuarto,,
+9,10/04/2027,03:00,San Martín de Formosa,Cipolletti,,
+9,10/04/2027,03:00,Atlanta,Tristan Suárez,,
+9,10/04/2027,03:00,Ferrocarril Midland,CA Los Andes,,
+9,10/04/2027,03:00,Colón de Santa Fe,San Martín de Tucumán,,
+9,10/04/2027,03:00,Deportivo Maipú,Atlético Rafaela,,
+9,10/04/2027,03:00,Colegiales de Munro,Defensores de Belgrano,,
+10,17/04/2027,03:00,Ferro Carril Oeste,Deportivo Morón,,
+10,17/04/2027,03:00,Almagro,Racing de Córdoba,,
+10,17/04/2027,03:00,Central Norte,Mitre de SdE,,
+10,17/04/2027,03:00,Quilmes,Almirante Brown,,
+10,17/04/2027,03:00,Chaco For Ever,Agropecuario Argentino,,
+10,17/04/2027,03:00,Arsenal de Sarandí,Temperley,,
+10,17/04/2027,03:00,Patronato de Paraná,Gimnasia de Jujuy,,
+10,17/04/2027,03:00,San Martín de San Juan,Aldosivi,,
+10,17/04/2027,03:00,Excursionistas,All Boys,,
+10,17/04/2027,03:00,Club Ciudad de Bolivar,Colegiales de Munro,,
+10,17/04/2027,03:00,Defensores de Belgrano,Deportivo Maipú,,
+10,17/04/2027,03:00,Atlético Rafaela,Colón de Santa Fe,,
+10,17/04/2027,03:00,San Martín de Tucumán,Ferrocarril Midland,,
+10,17/04/2027,03:00,CA Los Andes,Atlanta,,
+10,17/04/2027,03:00,Tristan Suárez,San Martín de Formosa,,
+10,17/04/2027,03:00,Cipolletti,San Telmo,,
+10,17/04/2027,03:00,Estudiantes de Río Cuarto,Gimnasia y Tiro de Salta,,
+10,17/04/2027,03:00,Estudiantes de Caseros,Chacarita Juniors,,
+11,24/04/2027,03:00,Excursionistas,Ferro Carril Oeste,,
+11,24/04/2027,03:00,All Boys,San Martín de San Juan,,
+11,24/04/2027,03:00,Aldosivi,Patronato de Paraná,,
+11,24/04/2027,03:00,Gimnasia de Jujuy,Arsenal de Sarandí,,
+11,24/04/2027,03:00,Temperley,Chaco For Ever,,
+11,24/04/2027,03:00,Agropecuario Argentino,Quilmes,,
+11,24/04/2027,03:00,Almirante Brown,Central Norte,,
+11,24/04/2027,03:00,Mitre de SdE,Almagro,,
+11,24/04/2027,03:00,Racing de Córdoba,Deportivo Morón,,
+11,24/04/2027,03:00,Estudiantes de Caseros,Club Ciudad de Bolivar,,
+11,24/04/2027,03:00,Chacarita Juniors,Estudiantes de Río Cuarto,,
+11,24/04/2027,03:00,Gimnasia y Tiro de Salta,Cipolletti,,
+11,24/04/2027,03:00,San Telmo,Tristan Suárez,,
+11,24/04/2027,03:00,San Martín de Formosa,CA Los Andes,,
+11,24/04/2027,03:00,Atlanta,San Martín de Tucumán,,
+11,24/04/2027,03:00,Ferrocarril Midland,Atlético Rafaela,,
+11,24/04/2027,03:00,Colón de Santa Fe,Defensores de Belgrano,,
+11,24/04/2027,03:00,Deportivo Maipú,Colegiales de Munro,,
+12,02/05/2027,03:00,Ferro Carril Oeste,Racing de Córdoba,,
+12,02/05/2027,03:00,Deportivo Morón,Mitre de SdE,,
+12,02/05/2027,03:00,Almagro,Almirante Brown,,
+12,02/05/2027,03:00,Central Norte,Agropecuario Argentino,,
+12,02/05/2027,03:00,Quilmes,Temperley,,
+12,02/05/2027,03:00,Chaco For Ever,Gimnasia de Jujuy,,
+12,02/05/2027,03:00,Arsenal de Sarandí,Aldosivi,,
+12,02/05/2027,03:00,Patronato de Paraná,All Boys,,
+12,02/05/2027,03:00,San Martín de San Juan,Excursionistas,,
+12,02/05/2027,03:00,Club Ciudad de Bolivar,Deportivo Maipú,,
+12,02/05/2027,03:00,Colegiales de Munro,Colón de Santa Fe,,
+12,02/05/2027,03:00,Defensores de Belgrano,Ferrocarril Midland,,
+12,02/05/2027,03:00,Atlético Rafaela,Atlanta,,
+12,02/05/2027,03:00,San Martín de Tucumán,San Martín de Formosa,,
+12,02/05/2027,03:00,CA Los Andes,San Telmo,,
+12,02/05/2027,03:00,Tristan Suárez,Gimnasia y Tiro de Salta,,
+12,02/05/2027,03:00,Cipolletti,Chacarita Juniors,,
+12,02/05/2027,03:00,Estudiantes de Río Cuarto,Estudiantes de Caseros,,
+13,08/05/2027,03:00,San Martín de San Juan,Ferro Carril Oeste,,
+13,08/05/2027,03:00,Excursionistas,Patronato de Paraná,,
+13,08/05/2027,03:00,All Boys,Arsenal de Sarandí,,
+13,08/05/2027,03:00,Aldosivi,Chaco For Ever,,
+13,08/05/2027,03:00,Gimnasia de Jujuy,Quilmes,,
+13,08/05/2027,03:00,Temperley,Central Norte,,
+13,08/05/2027,03:00,Agropecuario Argentino,Almagro,,
+13,08/05/2027,03:00,Almirante Brown,Deportivo Morón,,
+13,08/05/2027,03:00,Mitre de SdE,Racing de Córdoba,,
+13,08/05/2027,03:00,Estudiantes de Río Cuarto,Club Ciudad de Bolivar,,
+13,08/05/2027,03:00,Estudiantes de Caseros,Cipolletti,,
+13,08/05/2027,03:00,Chacarita Juniors,Tristan Suárez,,
+13,08/05/2027,03:00,Gimnasia y Tiro de Salta,CA Los Andes,,
+13,08/05/2027,03:00,San Telmo,San Martín de Tucumán,,
+13,08/05/2027,03:00,San Martín de Formosa,Atlético Rafaela,,
+13,08/05/2027,03:00,Atlanta,Defensores de Belgrano,,
+13,08/05/2027,03:00,Ferrocarril Midland,Colegiales de Munro,,
+13,08/05/2027,03:00,Colón de Santa Fe,Deportivo Maipú,,
+14,15/05/2027,03:00,Ferro Carril Oeste,Mitre de SdE,,
+14,15/05/2027,03:00,Racing de Córdoba,Almirante Brown,,
+14,15/05/2027,03:00,Deportivo Morón,Agropecuario Argentino,,
+14,15/05/2027,03:00,Almagro,Temperley,,
+14,15/05/2027,03:00,Central Norte,Gimnasia de Jujuy,,
+14,15/05/2027,03:00,Quilmes,Aldosivi,,
+14,15/05/2027,03:00,Chaco For Ever,All Boys,,
+14,15/05/2027,03:00,Arsenal de Sarandí,Excursionistas,,
+14,15/05/2027,03:00,Patronato de Paraná,San Martín de San Juan,,
+14,15/05/2027,03:00,Club Ciudad de Bolivar,Colón de Santa Fe,,
+14,15/05/2027,03:00,Deportivo Maipú,Ferrocarril Midland,,
+14,15/05/2027,03:00,Colegiales de Munro,Atlanta,,
+14,15/05/2027,03:00,Defensores de Belgrano,San Martín de Formosa,,
+14,15/05/2027,03:00,Atlético Rafaela,San Telmo,,
+14,15/05/2027,03:00,San Martín de Tucumán,Gimnasia y Tiro de Salta,,
+14,15/05/2027,03:00,CA Los Andes,Chacarita Juniors,,
+14,15/05/2027,03:00,Tristan Suárez,Estudiantes de Caseros,,
+14,15/05/2027,03:00,Cipolletti,Estudiantes de Río Cuarto,,
+15,22/05/2027,03:00,Patronato de Paraná,Ferro Carril Oeste,,
+15,22/05/2027,03:00,San Martín de San Juan,Arsenal de Sarandí,,
+15,22/05/2027,03:00,Excursionistas,Chaco For Ever,,
+15,22/05/2027,03:00,All Boys,Quilmes,,
+15,22/05/2027,03:00,Aldosivi,Central Norte,,
+15,22/05/2027,03:00,Gimnasia de Jujuy,Almagro,,
+15,22/05/2027,03:00,Temperley,Deportivo Morón,,
+15,22/05/2027,03:00,Agropecuario Argentino,Racing de Córdoba,,
+15,22/05/2027,03:00,Almirante Brown,Mitre de SdE,,
+15,22/05/2027,03:00,Cipolletti,Club Ciudad de Bolivar,,
+15,22/05/2027,03:00,Estudiantes de Río Cuarto,Tristan Suárez,,
+15,22/05/2027,03:00,Estudiantes de Caseros,CA Los Andes,,
+15,22/05/2027,03:00,Chacarita Juniors,San Martín de Tucumán,,
+15,22/05/2027,03:00,Gimnasia y Tiro de Salta,Atlético Rafaela,,
+15,22/05/2027,03:00,San Telmo,Defensores de Belgrano,,
+15,22/05/2027,03:00,San Martín de Formosa,Colegiales de Munro,,
+15,22/05/2027,03:00,Atlanta,Deportivo Maipú,,
+15,22/05/2027,03:00,Ferrocarril Midland,Colón de Santa Fe,,
+16,29/05/2027,03:00,Ferro Carril Oeste,Almirante Brown,,
+16,29/05/2027,03:00,Mitre de SdE,Agropecuario Argentino,,
+16,29/05/2027,03:00,Racing de Córdoba,Temperley,,
+16,29/05/2027,03:00,Deportivo Morón,Gimnasia de Jujuy,,
+16,29/05/2027,03:00,Almagro,Aldosivi,,
+16,29/05/2027,03:00,Central Norte,All Boys,,
+16,29/05/2027,03:00,Quilmes,Excursionistas,,
+16,29/05/2027,03:00,Chaco For Ever,San Martín de San Juan,,
+16,29/05/2027,03:00,Arsenal de Sarandí,Patronato de Paraná,,
+16,29/05/2027,03:00,Club Ciudad de Bolivar,Ferrocarril Midland,,
+16,29/05/2027,03:00,Colón de Santa Fe,Atlanta,,
+16,29/05/2027,03:00,Deportivo Maipú,San Martín de Formosa,,
+16,29/05/2027,03:00,Colegiales de Munro,San Telmo,,
+16,29/05/2027,03:00,Defensores de Belgrano,Gimnasia y Tiro de Salta,,
+16,29/05/2027,03:00,Atlético Rafaela,Chacarita Juniors,,
+16,29/05/2027,03:00,San Martín de Tucumán,Estudiantes de Caseros,,
+16,29/05/2027,03:00,CA Los Andes,Estudiantes de Río Cuarto,,
+16,29/05/2027,03:00,Tristan Suárez,Cipolletti,,
+17,05/06/2027,03:00,Arsenal de Sarandí,Ferro Carril Oeste,,
+17,05/06/2027,03:00,Patronato de Paraná,Chaco For Ever,,
+17,05/06/2027,03:00,San Martín de San Juan,Quilmes,,
+17,05/06/2027,03:00,Excursionistas,Central Norte,,
+17,05/06/2027,03:00,All Boys,Almagro,,
+17,05/06/2027,03:00,Aldosivi,Deportivo Morón,,
+17,05/06/2027,03:00,Gimnasia de Jujuy,Racing de Córdoba,,
+17,05/06/2027,03:00,Temperley,Mitre de SdE,,
+17,05/06/2027,03:00,Agropecuario Argentino,Almirante Brown,,
+17,05/06/2027,03:00,Tristan Suárez,Club Ciudad de Bolivar,,
+17,05/06/2027,03:00,Cipolletti,CA Los Andes,,
+17,05/06/2027,03:00,Estudiantes de Río Cuarto,San Martín de Tucumán,,
+17,05/06/2027,03:00,Estudiantes de Caseros,Atlético Rafaela,,
+17,05/06/2027,03:00,Chacarita Juniors,Defensores de Belgrano,,
+17,05/06/2027,03:00,Gimnasia y Tiro de Salta,Colegiales de Munro,,
+17,05/06/2027,03:00,San Telmo,Deportivo Maipú,,
+17,05/06/2027,03:00,San Martín de Formosa,Colón de Santa Fe,,
+17,05/06/2027,03:00,Atlanta,Ferrocarril Midland,,
+18,12/06/2027,03:00,Ferro Carril Oeste,Agropecuario Argentino,,
+18,12/06/2027,03:00,Almirante Brown,Temperley,,
+18,12/06/2027,03:00,Mitre de SdE,Gimnasia de Jujuy,,
+18,12/06/2027,03:00,Racing de Córdoba,Aldosivi,,
+18,12/06/2027,03:00,Deportivo Morón,All Boys,,
+18,12/06/2027,03:00,Almagro,Excursionistas,,
+18,12/06/2027,03:00,Central Norte,San Martín de San Juan,,
+18,12/06/2027,03:00,Quilmes,Patronato de Paraná,,
+18,12/06/2027,03:00,Chaco For Ever,Arsenal de Sarandí,,
+18,12/06/2027,03:00,Club Ciudad de Bolivar,Atlanta,,
+18,12/06/2027,03:00,Ferrocarril Midland,San Martín de Formosa,,
+18,12/06/2027,03:00,Colón de Santa Fe,San Telmo,,
+18,12/06/2027,03:00,Deportivo Maipú,Gimnasia y Tiro de Salta,,
+18,12/06/2027,03:00,Colegiales de Munro,Chacarita Juniors,,
+18,12/06/2027,03:00,Defensores de Belgrano,Estudiantes de Caseros,,
+18,12/06/2027,03:00,Atlético Rafaela,Estudiantes de Río Cuarto,,
+18,12/06/2027,03:00,San Martín de Tucumán,Cipolletti,,
+18,12/06/2027,03:00,CA Los Andes,Tristan Suárez,,
+19,26/06/2027,03:00,Chaco For Ever,Ferro Carril Oeste,,
+19,26/06/2027,03:00,Quilmes,Arsenal de Sarandí,,
+19,26/06/2027,03:00,Central Norte,Patronato de Paraná,,
+19,26/06/2027,03:00,Almagro,San Martín de San Juan,,
+19,26/06/2027,03:00,Deportivo Morón,Excursionistas,,
+19,26/06/2027,03:00,Racing de Córdoba,All Boys,,
+19,26/06/2027,03:00,Mitre de SdE,Aldosivi,,
+19,26/06/2027,03:00,Almirante Brown,Gimnasia de Jujuy,,
+19,26/06/2027,03:00,Agropecuario Argentino,Temperley,,
+19,26/06/2027,03:00,CA Los Andes,Club Ciudad de Bolivar,,
+19,26/06/2027,03:00,San Martín de Tucumán,Tristan Suárez,,
+19,26/06/2027,03:00,Atlético Rafaela,Cipolletti,,
+19,26/06/2027,03:00,Defensores de Belgrano,Estudiantes de Río Cuarto,,
+19,26/06/2027,03:00,Colegiales de Munro,Estudiantes de Caseros,,
+19,26/06/2027,03:00,Deportivo Maipú,Chacarita Juniors,,
+19,26/06/2027,03:00,Colón de Santa Fe,Gimnasia y Tiro de Salta,,
+19,26/06/2027,03:00,Ferrocarril Midland,San Telmo,,
+19,26/06/2027,03:00,Atlanta,San Martín de Formosa,,
+20,03/07/2027,03:00,Ferro Carril Oeste,Temperley,,
+20,03/07/2027,03:00,Gimnasia de Jujuy,Agropecuario Argentino,,
+20,03/07/2027,03:00,Aldosivi,Almirante Brown,,
+20,03/07/2027,03:00,All Boys,Mitre de SdE,,
+20,03/07/2027,03:00,Excursionistas,Racing de Córdoba,,
+20,03/07/2027,03:00,San Martín de San Juan,Deportivo Morón,,
+20,03/07/2027,03:00,Patronato de Paraná,Almagro,,
+20,03/07/2027,03:00,Arsenal de Sarandí,Central Norte,,
+20,03/07/2027,03:00,Chaco For Ever,Quilmes,,
+20,03/07/2027,03:00,Club Ciudad de Bolivar,San Martín de Formosa,,
+20,03/07/2027,03:00,San Telmo,Atlanta,,
+20,03/07/2027,03:00,Gimnasia y Tiro de Salta,Ferrocarril Midland,,
+20,03/07/2027,03:00,Chacarita Juniors,Colón de Santa Fe,,
+20,03/07/2027,03:00,Estudiantes de Caseros,Deportivo Maipú,,
+20,03/07/2027,03:00,Estudiantes de Río Cuarto,Colegiales de Munro,,
+20,03/07/2027,03:00,Cipolletti,Defensores de Belgrano,,
+20,03/07/2027,03:00,Tristan Suárez,Atlético Rafaela,,
+20,03/07/2027,03:00,CA Los Andes,San Martín de Tucumán,,
+21,10/07/2027,03:00,Quilmes,Ferro Carril Oeste,,
+21,10/07/2027,03:00,Central Norte,Chaco For Ever,,
+21,10/07/2027,03:00,Almagro,Arsenal de Sarandí,,
+21,10/07/2027,03:00,Deportivo Morón,Patronato de Paraná,,
+21,10/07/2027,03:00,Racing de Córdoba,San Martín de San Juan,,
+21,10/07/2027,03:00,Mitre de SdE,Excursionistas,,
+21,10/07/2027,03:00,Almirante Brown,All Boys,,
+21,10/07/2027,03:00,Agropecuario Argentino,Aldosivi,,
+21,10/07/2027,03:00,Temperley,Gimnasia de Jujuy,,
+21,10/07/2027,03:00,San Martín de Tucumán,Club Ciudad de Bolivar,,
+21,10/07/2027,03:00,Atlético Rafaela,CA Los Andes,,
+21,10/07/2027,03:00,Defensores de Belgrano,Tristan Suárez,,
+21,10/07/2027,03:00,Colegiales de Munro,Cipolletti,,
+21,10/07/2027,03:00,Deportivo Maipú,Estudiantes de Río Cuarto,,
+21,10/07/2027,03:00,Colón de Santa Fe,Estudiantes de Caseros,,
+21,10/07/2027,03:00,Ferrocarril Midland,Chacarita Juniors,,
+21,10/07/2027,03:00,Atlanta,Gimnasia y Tiro de Salta,,
+21,10/07/2027,03:00,San Martín de Formosa,San Telmo,,
+22,17/07/2027,03:00,Ferro Carril Oeste,Gimnasia de Jujuy,,
+22,17/07/2027,03:00,Aldosivi,Temperley,,
+22,17/07/2027,03:00,All Boys,Agropecuario Argentino,,
+22,17/07/2027,03:00,Excursionistas,Almirante Brown,,
+22,17/07/2027,03:00,San Martín de San Juan,Mitre de SdE,,
+22,17/07/2027,03:00,Patronato de Paraná,Racing de Córdoba,,
+22,17/07/2027,03:00,Arsenal de Sarandí,Deportivo Morón,,
+22,17/07/2027,03:00,Chaco For Ever,Almagro,,
+22,17/07/2027,03:00,Quilmes,Central Norte,,
+22,17/07/2027,03:00,Club Ciudad de Bolivar,San Telmo,,
+22,17/07/2027,03:00,Gimnasia y Tiro de Salta,San Martín de Formosa,,
+22,17/07/2027,03:00,Chacarita Juniors,Atlanta,,
+22,17/07/2027,03:00,Estudiantes de Caseros,Ferrocarril Midland,,
+22,17/07/2027,03:00,Estudiantes de Río Cuarto,Colón de Santa Fe,,
+22,17/07/2027,03:00,Cipolletti,Deportivo Maipú,,
+22,17/07/2027,03:00,Tristan Suárez,Colegiales de Munro,,
+22,17/07/2027,03:00,CA Los Andes,Defensores de Belgrano,,
+22,17/07/2027,03:00,San Martín de Tucumán,Atlético Rafaela,,
+23,24/07/2027,03:00,Central Norte,Ferro Carril Oeste,,
+23,24/07/2027,03:00,Almagro,Quilmes,,
+23,24/07/2027,03:00,Deportivo Morón,Chaco For Ever,,
+23,24/07/2027,03:00,Racing de Córdoba,Arsenal de Sarandí,,
+23,24/07/2027,03:00,Mitre de SdE,Patronato de Paraná,,
+23,24/07/2027,03:00,Almirante Brown,San Martín de San Juan,,
+23,24/07/2027,03:00,Agropecuario Argentino,Excursionistas,,
+23,24/07/2027,03:00,Temperley,All Boys,,
+23,24/07/2027,03:00,Gimnasia de Jujuy,Aldosivi,,
+23,24/07/2027,03:00,Atlético Rafaela,Club Ciudad de Bolivar,,
+23,24/07/2027,03:00,Defensores de Belgrano,San Martín de Tucumán,,
+23,24/07/2027,03:00,Colegiales de Munro,CA Los Andes,,
+23,24/07/2027,03:00,Deportivo Maipú,Tristan Suárez,,
+23,24/07/2027,03:00,Colón de Santa Fe,Cipolletti,,
+23,24/07/2027,03:00,Ferrocarril Midland,Estudiantes de Río Cuarto,,
+23,24/07/2027,03:00,Atlanta,Estudiantes de Caseros,,
+23,24/07/2027,03:00,San Martín de Formosa,Chacarita Juniors,,
+23,24/07/2027,03:00,San Telmo,Gimnasia y Tiro de Salta,,
+24,31/07/2027,03:00,Ferro Carril Oeste,Aldosivi,,
+24,31/07/2027,03:00,All Boys,Gimnasia de Jujuy,,
+24,31/07/2027,03:00,Excursionistas,Temperley,,
+24,31/07/2027,03:00,San Martín de San Juan,Agropecuario Argentino,,
+24,31/07/2027,03:00,Patronato de Paraná,Almirante Brown,,
+24,31/07/2027,03:00,Arsenal de Sarandí,Mitre de SdE,,
+24,31/07/2027,03:00,Chaco For Ever,Racing de Córdoba,,
+24,31/07/2027,03:00,Quilmes,Deportivo Morón,,
+24,31/07/2027,03:00,Central Norte,Almagro,,
+24,31/07/2027,03:00,Club Ciudad de Bolivar,Gimnasia y Tiro de Salta,,
+24,31/07/2027,03:00,Chacarita Juniors,San Telmo,,
+24,31/07/2027,03:00,Estudiantes de Caseros,San Martín de Formosa,,
+24,31/07/2027,03:00,Estudiantes de Río Cuarto,Atlanta,,
+24,31/07/2027,03:00,Cipolletti,Ferrocarril Midland,,
+24,31/07/2027,03:00,Tristan Suárez,Colón de Santa Fe,,
+24,31/07/2027,03:00,CA Los Andes,Deportivo Maipú,,
+24,31/07/2027,03:00,San Martín de Tucumán,Colegiales de Munro,,
+24,31/07/2027,03:00,Atlético Rafaela,Defensores de Belgrano,,
+25,07/08/2027,03:00,Almagro,Chacarita Juniors,,
+25,07/08/2027,03:00,Deportivo Morón,Estudiantes de Caseros,,
+25,07/08/2027,03:00,Defensores de Belgrano,All Boys,,
+25,07/08/2027,03:00,Colegiales de Munro,Excursionistas,,
+25,07/08/2027,03:00,Atlanta,Ferro Carril Oeste,,
+25,07/08/2027,03:00,Temperley,CA Los Andes,,
+25,07/08/2027,03:00,Tristan Suárez,Almirante Brown,,
+25,07/08/2027,03:00,Agropecuario Argentino,Club Ciudad de Bolivar,,
+25,07/08/2027,03:00,Estudiantes de Río Cuarto,Racing de Córdoba,,
+25,07/08/2027,03:00,San Telmo,Quilmes,,
+25,07/08/2027,03:00,Gimnasia y Tiro de Salta,Central Norte,,
+25,07/08/2027,03:00,San Martín de Formosa,Chaco For Ever,,
+25,07/08/2027,03:00,San Martín de San Juan,Deportivo Maipú,,
+25,07/08/2027,03:00,San Martín de Tucumán,Gimnasia de Jujuy,,
+25,07/08/2027,03:00,Arsenal de Sarandí,Ferrocarril Midland,,
+25,07/08/2027,03:00,Patronato de Paraná,Colón de Santa Fe,,
+25,07/08/2027,03:00,Aldosivi,Atlético Rafaela,,
+25,07/08/2027,03:00,Cipolletti,Mitre de SdE,,
+26,14/08/2027,03:00,Almagro,Ferro Carril Oeste,,
+26,14/08/2027,03:00,Deportivo Morón,Central Norte,,
+26,14/08/2027,03:00,Racing de Córdoba,Quilmes,,
+26,14/08/2027,03:00,Mitre de SdE,Chaco For Ever,,
+26,14/08/2027,03:00,Almirante Brown,Arsenal de Sarandí,,
+26,14/08/2027,03:00,Agropecuario Argentino,Patronato de Paraná,,
+26,14/08/2027,03:00,Temperley,San Martín de San Juan,,
+26,14/08/2027,03:00,Gimnasia de Jujuy,Excursionistas,,
+26,14/08/2027,03:00,Aldosivi,All Boys,,
+26,14/08/2027,03:00,Defensores de Belgrano,Club Ciudad de Bolivar,,
+26,14/08/2027,03:00,Colegiales de Munro,Atlético Rafaela,,
+26,14/08/2027,03:00,Deportivo Maipú,San Martín de Tucumán,,
+26,14/08/2027,03:00,Colón de Santa Fe,CA Los Andes,,
+26,14/08/2027,03:00,Ferrocarril Midland,Tristan Suárez,,
+26,14/08/2027,03:00,Atlanta,Cipolletti,,
+26,14/08/2027,03:00,San Martín de Formosa,Estudiantes de Río Cuarto,,
+26,14/08/2027,03:00,San Telmo,Estudiantes de Caseros,,
+26,14/08/2027,03:00,Gimnasia y Tiro de Salta,Chacarita Juniors,,
+27,21/08/2027,03:00,Ferro Carril Oeste,All Boys,,
+27,21/08/2027,03:00,Excursionistas,Aldosivi,,
+27,21/08/2027,03:00,San Martín de San Juan,Gimnasia de Jujuy,,
+27,21/08/2027,03:00,Patronato de Paraná,Temperley,,
+27,21/08/2027,03:00,Arsenal de Sarandí,Agropecuario Argentino,,
+27,21/08/2027,03:00,Chaco For Ever,Almirante Brown,,
+27,21/08/2027,03:00,Quilmes,Mitre de SdE,,
+27,21/08/2027,03:00,Central Norte,Racing de Córdoba,,
+27,21/08/2027,03:00,Almagro,Deportivo Morón,,
+27,21/08/2027,03:00,Club Ciudad de Bolivar,Chacarita Juniors,,
+27,21/08/2027,03:00,Estudiantes de Caseros,Gimnasia y Tiro de Salta,,
+27,21/08/2027,03:00,Estudiantes de Río Cuarto,San Telmo,,
+27,21/08/2027,03:00,Cipolletti,San Martín de Formosa,,
+27,21/08/2027,03:00,Tristan Suárez,Atlanta,,
+27,21/08/2027,03:00,CA Los Andes,Ferrocarril Midland,,
+27,21/08/2027,03:00,San Martín de Tucumán,Colón de Santa Fe,,
+27,21/08/2027,03:00,Atlético Rafaela,Deportivo Maipú,,
+27,21/08/2027,03:00,Defensores de Belgrano,Colegiales de Munro,,
+28,28/08/2027,03:00,Deportivo Morón,Ferro Carril Oeste,,
+28,28/08/2027,03:00,Racing de Córdoba,Almagro,,
+28,28/08/2027,03:00,Mitre de SdE,Central Norte,,
+28,28/08/2027,03:00,Almirante Brown,Quilmes,,
+28,28/08/2027,03:00,Agropecuario Argentino,Chaco For Ever,,
+28,28/08/2027,03:00,Temperley,Arsenal de Sarandí,,
+28,28/08/2027,03:00,Gimnasia de Jujuy,Patronato de Paraná,,
+28,28/08/2027,03:00,Aldosivi,San Martín de San Juan,,
+28,28/08/2027,03:00,All Boys,Excursionistas,,
+28,28/08/2027,03:00,Colegiales de Munro,Club Ciudad de Bolivar,,
+28,28/08/2027,03:00,Deportivo Maipú,Defensores de Belgrano,,
+28,28/08/2027,03:00,Colón de Santa Fe,Atlético Rafaela,,
+28,28/08/2027,03:00,Ferrocarril Midland,San Martín de Tucumán,,
+28,28/08/2027,03:00,Atlanta,CA Los Andes,,
+28,28/08/2027,03:00,San Martín de Formosa,Tristan Suárez,,
+28,28/08/2027,03:00,San Telmo,Cipolletti,,
+28,28/08/2027,03:00,Gimnasia y Tiro de Salta,Estudiantes de Río Cuarto,,
+28,28/08/2027,03:00,Chacarita Juniors,Estudiantes de Caseros,,
+29,04/09/2027,03:00,Ferro Carril Oeste,Excursionistas,,
+29,04/09/2027,03:00,San Martín de San Juan,All Boys,,
+29,04/09/2027,03:00,Patronato de Paraná,Aldosivi,,
+29,04/09/2027,03:00,Arsenal de Sarandí,Gimnasia de Jujuy,,
+29,04/09/2027,03:00,Chaco For Ever,Temperley,,
+29,04/09/2027,03:00,Quilmes,Agropecuario Argentino,,
+29,04/09/2027,03:00,Central Norte,Almirante Brown,,
+29,04/09/2027,03:00,Almagro,Mitre de SdE,,
+29,04/09/2027,03:00,Deportivo Morón,Racing de Córdoba,,
+29,04/09/2027,03:00,Club Ciudad de Bolivar,Estudiantes de Caseros,,
+29,04/09/2027,03:00,Estudiantes de Río Cuarto,Chacarita Juniors,,
+29,04/09/2027,03:00,Cipolletti,Gimnasia y Tiro de Salta,,
+29,04/09/2027,03:00,Tristan Suárez,San Telmo,,
+29,04/09/2027,03:00,CA Los Andes,San Martín de Formosa,,
+29,04/09/2027,03:00,San Martín de Tucumán,Atlanta,,
+29,04/09/2027,03:00,Atlético Rafaela,Ferrocarril Midland,,
+29,04/09/2027,03:00,Defensores de Belgrano,Colón de Santa Fe,,
+29,04/09/2027,03:00,Colegiales de Munro,Deportivo Maipú,,
+30,11/09/2027,03:00,Racing de Córdoba,Ferro Carril Oeste,,
+30,11/09/2027,03:00,Mitre de SdE,Deportivo Morón,,
+30,11/09/2027,03:00,Almirante Brown,Almagro,,
+30,11/09/2027,03:00,Agropecuario Argentino,Central Norte,,
+30,11/09/2027,03:00,Temperley,Quilmes,,
+30,11/09/2027,03:00,Gimnasia de Jujuy,Chaco For Ever,,
+30,11/09/2027,03:00,Aldosivi,Arsenal de Sarandí,,
+30,11/09/2027,03:00,All Boys,Patronato de Paraná,,
+30,11/09/2027,03:00,Excursionistas,San Martín de San Juan,,
+30,11/09/2027,03:00,Deportivo Maipú,Club Ciudad de Bolivar,,
+30,11/09/2027,03:00,Colón de Santa Fe,Colegiales de Munro,,
+30,11/09/2027,03:00,Ferrocarril Midland,Defensores de Belgrano,,
+30,11/09/2027,03:00,Atlanta,Atlético Rafaela,,
+30,11/09/2027,03:00,San Martín de Formosa,San Martín de Tucumán,,
+30,11/09/2027,03:00,San Telmo,CA Los Andes,,
+30,11/09/2027,03:00,Gimnasia y Tiro de Salta,Tristan Suárez,,
+30,11/09/2027,03:00,Chacarita Juniors,Cipolletti,,
+30,11/09/2027,03:00,Estudiantes de Caseros,Estudiantes de Río Cuarto,,
+31,18/09/2027,03:00,Ferro Carril Oeste,San Martín de San Juan,,
+31,18/09/2027,03:00,Patronato de Paraná,Excursionistas,,
+31,18/09/2027,03:00,Arsenal de Sarandí,All Boys,,
+31,18/09/2027,03:00,Chaco For Ever,Aldosivi,,
+31,18/09/2027,03:00,Quilmes,Gimnasia de Jujuy,,
+31,18/09/2027,03:00,Central Norte,Temperley,,
+31,18/09/2027,03:00,Almagro,Agropecuario Argentino,,
+31,18/09/2027,03:00,Deportivo Morón,Almirante Brown,,
+31,18/09/2027,03:00,Racing de Córdoba,Mitre de SdE,,
+31,18/09/2027,03:00,Club Ciudad de Bolivar,Estudiantes de Río Cuarto,,
+31,18/09/2027,03:00,Cipolletti,Estudiantes de Caseros,,
+31,18/09/2027,03:00,Tristan Suárez,Chacarita Juniors,,
+31,18/09/2027,03:00,CA Los Andes,Gimnasia y Tiro de Salta,,
+31,18/09/2027,03:00,San Martín de Tucumán,San Telmo,,
+31,18/09/2027,03:00,Atlético Rafaela,San Martín de Formosa,,
+31,18/09/2027,03:00,Defensores de Belgrano,Atlanta,,
+31,18/09/2027,03:00,Colegiales de Munro,Ferrocarril Midland,,
+31,18/09/2027,03:00,Deportivo Maipú,Colón de Santa Fe,,
+32,25/09/2027,03:00,Mitre de SdE,Ferro Carril Oeste,,
+32,25/09/2027,03:00,Almirante Brown,Racing de Córdoba,,
+32,25/09/2027,03:00,Agropecuario Argentino,Deportivo Morón,,
+32,25/09/2027,03:00,Temperley,Almagro,,
+32,25/09/2027,03:00,Gimnasia de Jujuy,Central Norte,,
+32,25/09/2027,03:00,Aldosivi,Quilmes,,
+32,25/09/2027,03:00,All Boys,Chaco For Ever,,
+32,25/09/2027,03:00,Excursionistas,Arsenal de Sarandí,,
+32,25/09/2027,03:00,San Martín de San Juan,Patronato de Paraná,,
+32,25/09/2027,03:00,Colón de Santa Fe,Club Ciudad de Bolivar,,
+32,25/09/2027,03:00,Ferrocarril Midland,Deportivo Maipú,,
+32,25/09/2027,03:00,Atlanta,Colegiales de Munro,,
+32,25/09/2027,03:00,San Martín de Formosa,Defensores de Belgrano,,
+32,25/09/2027,03:00,San Telmo,Atlético Rafaela,,
+32,25/09/2027,03:00,Gimnasia y Tiro de Salta,San Martín de Tucumán,,
+32,25/09/2027,03:00,Chacarita Juniors,CA Los Andes,,
+32,25/09/2027,03:00,Estudiantes de Caseros,Tristan Suárez,,
+32,25/09/2027,03:00,Estudiantes de Río Cuarto,Cipolletti,,
+33,02/10/2027,03:00,Ferro Carril Oeste,Patronato de Paraná,,
+33,02/10/2027,03:00,Arsenal de Sarandí,San Martín de San Juan,,
+33,02/10/2027,03:00,Chaco For Ever,Excursionistas,,
+33,02/10/2027,03:00,Quilmes,All Boys,,
+33,02/10/2027,03:00,Central Norte,Aldosivi,,
+33,02/10/2027,03:00,Almagro,Gimnasia de Jujuy,,
+33,02/10/2027,03:00,Deportivo Morón,Temperley,,
+33,02/10/2027,03:00,Racing de Córdoba,Agropecuario Argentino,,
+33,02/10/2027,03:00,Mitre de SdE,Almirante Brown,,
+33,02/10/2027,03:00,Club Ciudad de Bolivar,Cipolletti,,
+33,02/10/2027,03:00,Tristan Suárez,Estudiantes de Río Cuarto,,
+33,02/10/2027,03:00,CA Los Andes,Estudiantes de Caseros,,
+33,02/10/2027,03:00,San Martín de Tucumán,Chacarita Juniors,,
+33,02/10/2027,03:00,Atlético Rafaela,Gimnasia y Tiro de Salta,,
+33,02/10/2027,03:00,Defensores de Belgrano,San Telmo,,
+33,02/10/2027,03:00,Colegiales de Munro,San Martín de Formosa,,
+33,02/10/2027,03:00,Deportivo Maipú,Atlanta,,
+33,02/10/2027,03:00,Colón de Santa Fe,Ferrocarril Midland,,
+34,09/10/2027,03:00,Almirante Brown,Ferro Carril Oeste,,
+34,09/10/2027,03:00,Agropecuario Argentino,Mitre de SdE,,
+34,09/10/2027,03:00,Temperley,Racing de Córdoba,,
+34,09/10/2027,03:00,Gimnasia de Jujuy,Deportivo Morón,,
+34,09/10/2027,03:00,Aldosivi,Almagro,,
+34,09/10/2027,03:00,All Boys,Central Norte,,
+34,09/10/2027,03:00,Excursionistas,Quilmes,,
+34,09/10/2027,03:00,San Martín de San Juan,Chaco For Ever,,
+34,09/10/2027,03:00,Patronato de Paraná,Arsenal de Sarandí,,
+34,09/10/2027,03:00,Ferrocarril Midland,Club Ciudad de Bolivar,,
+34,09/10/2027,03:00,Atlanta,Colón de Santa Fe,,
+34,09/10/2027,03:00,San Martín de Formosa,Deportivo Maipú,,
+34,09/10/2027,03:00,San Telmo,Colegiales de Munro,,
+34,09/10/2027,03:00,Gimnasia y Tiro de Salta,Defensores de Belgrano,,
+34,09/10/2027,03:00,Chacarita Juniors,Atlético Rafaela,,
+34,09/10/2027,03:00,Estudiantes de Caseros,San Martín de Tucumán,,
+34,09/10/2027,03:00,Estudiantes de Río Cuarto,CA Los Andes,,
+34,09/10/2027,03:00,Cipolletti,Tristan Suárez,,
+35,16/10/2027,03:00,Ferro Carril Oeste,Arsenal de Sarandí,,
+35,16/10/2027,03:00,Chaco For Ever,Patronato de Paraná,,
+35,16/10/2027,03:00,Quilmes,San Martín de San Juan,,
+35,16/10/2027,03:00,Central Norte,Excursionistas,,
+35,16/10/2027,03:00,Almagro,All Boys,,
+35,16/10/2027,03:00,Deportivo Morón,Aldosivi,,
+35,16/10/2027,03:00,Racing de Córdoba,Gimnasia de Jujuy,,
+35,16/10/2027,03:00,Mitre de SdE,Temperley,,
+35,16/10/2027,03:00,Almirante Brown,Agropecuario Argentino,,
+35,16/10/2027,03:00,Club Ciudad de Bolivar,Tristan Suárez,,
+35,16/10/2027,03:00,CA Los Andes,Cipolletti,,
+35,16/10/2027,03:00,San Martín de Tucumán,Estudiantes de Río Cuarto,,
+35,16/10/2027,03:00,Atlético Rafaela,Estudiantes de Caseros,,
+35,16/10/2027,03:00,Defensores de Belgrano,Chacarita Juniors,,
+35,16/10/2027,03:00,Colegiales de Munro,Gimnasia y Tiro de Salta,,
+35,16/10/2027,03:00,Deportivo Maipú,San Telmo,,
+35,16/10/2027,03:00,Colón de Santa Fe,San Martín de Formosa,,
+35,16/10/2027,03:00,Ferrocarril Midland,Atlanta,,
+36,30/10/2027,03:00,Agropecuario Argentino,Ferro Carril Oeste,,
+36,30/10/2027,03:00,Temperley,Almirante Brown,,
+36,30/10/2027,03:00,Gimnasia de Jujuy,Mitre de SdE,,
+36,30/10/2027,03:00,Aldosivi,Racing de Córdoba,,
+36,30/10/2027,03:00,All Boys,Deportivo Morón,,
+36,30/10/2027,03:00,Excursionistas,Almagro,,
+36,30/10/2027,03:00,San Martín de San Juan,Central Norte,,
+36,30/10/2027,03:00,Patronato de Paraná,Quilmes,,
+36,30/10/2027,03:00,Arsenal de Sarandí,Chaco For Ever,,
+36,30/10/2027,03:00,Atlanta,Club Ciudad de Bolivar,,
+36,30/10/2027,03:00,San Martín de Formosa,Ferrocarril Midland,,
+36,30/10/2027,03:00,San Telmo,Colón de Santa Fe,,
+36,30/10/2027,03:00,Gimnasia y Tiro de Salta,Deportivo Maipú,,
+36,30/10/2027,03:00,Chacarita Juniors,Colegiales de Munro,,
+36,30/10/2027,03:00,Estudiantes de Caseros,Defensores de Belgrano,,
+36,30/10/2027,03:00,Estudiantes de Río Cuarto,Atlético Rafaela,,
+36,30/10/2027,03:00,Cipolletti,San Martín de Tucumán,,
+36,30/10/2027,03:00,Tristan Suárez,CA Los Andes,,

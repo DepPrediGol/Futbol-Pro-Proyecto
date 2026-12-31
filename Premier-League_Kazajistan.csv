@@ -1,241 +1,241 @@
 ﻿matchday,date,time,home_team,away_team,result,status
-1,07/03/2026,03:00,FK Okzhetpes,FK Yelimay,1-1,Final
-1,07/03/2026,03:00,FK Altay VKO,FK Kairat,0-1,Final
-1,07/03/2026,03:00,FK Aktobe,Tobyl Kostanay,4-1,Final
-1,07/03/2026,03:00,FK Ordabasy,Irtysh Pavlodar,2-2,Final
-1,08/03/2026,03:00,FK Kyzylzhar,Kaspiy Aktau,2-1,Final
-1,08/03/2026,03:00,FK Atyrau,FK Ulytau,0-0,Final
-1,08/03/2026,03:00,Kaysar Kyzylorda,FK Zhenis,1-1,Final
-1,08/03/2026,03:00,FK Astana,Zhetysu Taldykorgan,4-1,Final
-2,16/03/2026,03:00,FK Ulytau,FK Kyzylzhar,1-0,Final
-2,16/03/2026,03:00,FK Yelimay,FK Altay VKO,1-1,Final
-2,16/03/2026,03:00,Tobyl Kostanay,Zhetysu Taldykorgan,2-2,Final
-2,16/03/2026,03:00,Irtysh Pavlodar,FK Atyrau,1-1,Final
-2,16/03/2026,03:00,Kaysar Kyzylorda,FK Astana,0-0,Final
-2,16/03/2026,03:00,FK Kairat,FK Aktobe,1-0,Final
-2,16/03/2026,03:00,FK Zhenis,FK Ordabasy,0-2,Final
-2,17/03/2026,03:00,Kaspiy Aktau,FK Okzhetpes,1-3,Final
-3,20/03/2026,03:00,FK Kyzylzhar,Irtysh Pavlodar,2-2,Final
-3,20/03/2026,03:00,FK Atyrau,FK Zhenis,0-0,Final
-3,20/03/2026,03:00,FK Ordabasy,Kaysar Kyzylorda,2-0,Final
-3,20/03/2026,03:00,FK Astana,Tobyl Kostanay,2-0,Final
-3,21/03/2026,03:00,FK Okzhetpes,FK Ulytau,2-1,Final
-3,21/03/2026,03:00,Zhetysu Taldykorgan,FK Kairat,0-0,Final
-3,21/03/2026,03:00,FK Aktobe,FK Yelimay,1-4,Final
-3,22/03/2026,03:00,FK Altay VKO,Kaspiy Aktau,0-0,Final
-4,04/04/2026,03:00,Irtysh Pavlodar,FK Altay VKO,1-0,Final
-4,04/04/2026,03:00,FK Yelimay,Tobyl Kostanay,1-0,Final
-4,04/04/2026,03:00,Kaysar Kyzylorda,FK Kyzylzhar,0-0,Final
-4,04/04/2026,03:00,FK Ordabasy,FK Atyrau,1-1,Final
-4,05/04/2026,03:00,FK Ulytau,FK Aktobe,1-1,Final
-4,05/04/2026,03:00,Kaspiy Aktau,Zhetysu Taldykorgan,0-1,Final
-4,05/04/2026,03:00,FK Kairat,FK Astana,4-0,Final
-4,05/04/2026,03:00,FK Zhenis,FK Okzhetpes,1-1,Final
-5,11/04/2026,03:00,FK Atyrau,Kaysar Kyzylorda,2-0,Final
-5,11/04/2026,03:00,Zhetysu Taldykorgan,FK Yelimay,0-1,Final
-5,11/04/2026,03:00,Tobyl Kostanay,FK Kairat,1-1,Final
-5,11/04/2026,03:00,FK Astana,FK Ordabasy,1-1,Final
-5,12/04/2026,03:00,FK Okzhetpes,Irtysh Pavlodar,2-1,Final
-5,12/04/2026,03:00,FK Altay VKO,FK Ulytau,1-2,Final
-5,12/04/2026,03:00,FK Kyzylzhar,FK Zhenis,4-0,Final
-5,12/04/2026,03:00,FK Aktobe,Kaspiy Aktau,1-0,Final
-6,18/04/2026,03:00,Irtysh Pavlodar,Zhetysu Taldykorgan,1-2,Final
-6,18/04/2026,03:00,FK Yelimay,FK Astana,2-2,Final
-6,18/04/2026,03:00,FK Kairat,Kaspiy Aktau,2-0,Final
-6,18/04/2026,03:00,FK Ordabasy,FK Okzhetpes,2-1,Final
-6,19/04/2026,03:00,FK Ulytau,Tobyl Kostanay,2-1,Final
-6,19/04/2026,03:00,FK Atyrau,FK Kyzylzhar,0-1,Final
-6,19/04/2026,03:00,FK Zhenis,FK Aktobe,1-0,Final
-6,19/04/2026,03:00,Kaysar Kyzylorda,FK Altay VKO,1-1,Final
-7,25/04/2026,03:00,FK Okzhetpes,Kaysar Kyzylorda,1-1,Final
-7,25/04/2026,03:00,FK Altay VKO,FK Zhenis,0-0,Final
-7,25/04/2026,03:00,FK Kyzylzhar,FK Ordabasy,1-2,Final
-7,25/04/2026,03:00,FK Aktobe,Irtysh Pavlodar,1-0,Final
-7,26/04/2026,03:00,Zhetysu Taldykorgan,FK Ulytau,2-0,Final
-7,26/04/2026,03:00,Tobyl Kostanay,Kaspiy Aktau,2-1,Final
-7,26/04/2026,03:00,FK Kairat,FK Yelimay,2-2,Final
-7,26/04/2026,03:00,FK Astana,FK Atyrau,2-1,Final
-8,02/05/2026,03:00,FK Kyzylzhar,FK Okzhetpes,0-1,Final
-8,02/05/2026,03:00,Irtysh Pavlodar,FK Kairat,0-1,Final
-8,02/05/2026,03:00,Kaysar Kyzylorda,Zhetysu Taldykorgan,1-1,Final
-8,03/05/2026,03:00,FK Ulytau,FK Yelimay,1-0,Final
-8,03/05/2026,03:00,FK Atyrau,FK Altay VKO,1-0,Final
-8,03/05/2026,03:00,FK Zhenis,Tobyl Kostanay,1-0,Final
-8,03/05/2026,03:00,Kaspiy Aktau,FK Astana,1-0,Final
-8,03/05/2026,03:00,FK Ordabasy,FK Aktobe,2-0,Final
-9,09/05/2026,03:00,FK Okzhetpes,FK Atyrau,0-0,Final
-9,09/05/2026,03:00,Zhetysu Taldykorgan,FK Zhenis,2-3,Final
-9,09/05/2026,03:00,FK Yelimay,Kaspiy Aktau,0-1,Final
-9,09/05/2026,03:00,FK Astana,FK Kyzylzhar,2-1,Final
-9,09/05/2026,03:00,Tobyl Kostanay,Irtysh Pavlodar,1-0,Final
-9,10/05/2026,03:00,FK Ulytau,FK Kairat,1-1,Final
-9,10/05/2026,03:00,FK Altay VKO,FK Ordabasy,0-0,Final
-9,10/05/2026,03:00,FK Aktobe,Kaysar Kyzylorda,3-0,Final
-10,16/05/2026,03:00,FK Ulytau,Kaspiy Aktau,1-0,Final
-10,16/05/2026,03:00,FK Okzhetpes,FK Astana,1-0,Final
-10,16/05/2026,03:00,Irtysh Pavlodar,FK Yelimay,2-2,Final
-10,17/05/2026,03:00,FK Kyzylzhar,FK Altay VKO,1-2,Final
-10,17/05/2026,03:00,FK Zhenis,FK Kairat,1-2,Final
-10,17/05/2026,03:00,FK Aktobe,FK Atyrau,1-1,Final
-10,17/05/2026,03:00,Kaysar Kyzylorda,Tobyl Kostanay,2-1,Final
-10,17/05/2026,03:00,FK Ordabasy,Zhetysu Taldykorgan,2-1,Final
-11,22/05/2026,03:00,FK Altay VKO,FK Okzhetpes,0-1,Final
-11,22/05/2026,03:00,FK Astana,FK Ulytau,3-0,Final
-11,22/05/2026,03:00,Kaspiy Aktau,Irtysh Pavlodar,2-2,Final
-11,23/05/2026,03:00,Zhetysu Taldykorgan,FK Atyrau,0-0,Final
-11,23/05/2026,03:00,FK Yelimay,FK Zhenis,2-1,Final
-11,23/05/2026,03:00,FK Kairat,Kaysar Kyzylorda,0-0,Final
-11,23/05/2026,03:00,FK Aktobe,FK Kyzylzhar,0-0,Final
-11,23/05/2026,03:00,Tobyl Kostanay,FK Ordabasy,0-3,Final
-12,27/05/2026,03:00,FK Altay VKO,FK Astana,1-1,Final
-12,27/05/2026,03:00,Irtysh Pavlodar,FK Ulytau,1-1,Final
-12,28/05/2026,03:00,FK Okzhetpes,FK Aktobe,2-2,Final
-12,28/05/2026,03:00,FK Kyzylzhar,Zhetysu Taldykorgan,3-2,Final
-12,28/05/2026,03:00,FK Atyrau,Tobyl Kostanay,1-1,Final
-12,28/05/2026,03:00,Kaysar Kyzylorda,FK Yelimay,2-3,Final
-12,28/05/2026,03:00,FK Zhenis,Kaspiy Aktau,1-0,Final
-12,28/05/2026,03:00,FK Ordabasy,FK Kairat,2-1,Final
-13,13/06/2026,03:00,Tobyl Kostanay,FK Kyzylzhar,2-0,Final
-13,13/06/2026,03:00,Zhetysu Taldykorgan,FK Okzhetpes,2-2,Final
-13,13/06/2026,03:00,FK Kairat,FK Atyrau,1-1,Final
-13,14/06/2026,03:00,FK Ulytau,FK Zhenis,2-1,Final
-13,14/06/2026,03:00,FK Astana,Irtysh Pavlodar,2-0,Final
-13,14/06/2026,03:00,FK Yelimay,FK Ordabasy,1-3,Final
-13,14/06/2026,03:00,FK Aktobe,FK Altay VKO,2-0,Final
-13,14/06/2026,03:00,Kaspiy Aktau,Kaysar Kyzylorda,1-2,Final
-14,20/06/2026,03:00,FK Altay VKO,Zhetysu Taldykorgan,3-3,Final
-14,20/06/2026,03:00,FK Zhenis,Irtysh Pavlodar,0-0,Final
-14,20/06/2026,03:00,Kaysar Kyzylorda,FK Ulytau,0-0,Final
-14,20/06/2026,03:00,FK Ordabasy,Kaspiy Aktau,2-0,Final
-14,21/06/2026,03:00,FK Okzhetpes,Tobyl Kostanay,2-1,Final
-14,21/06/2026,03:00,FK Kyzylzhar,FK Kairat,2-4,Final
-14,21/06/2026,03:00,FK Aktobe,FK Astana,2-0,Final
-14,14/10/2026,08:00,FK Atyrau,FK Yelimay,,
-15,27/06/2026,03:00,FK Okzhetpes,FK Kairat,1-3,Final
-15,27/06/2026,03:00,Zhetysu Taldykorgan,FK Aktobe,1-0,Final
-15,27/06/2026,03:00,FK Yelimay,FK Kyzylzhar,2-0,Final
-15,27/06/2026,03:00,Kaspiy Aktau,FK Atyrau,2-0,Final
-15,28/06/2026,03:00,Irtysh Pavlodar,Kaysar Kyzylorda,1-2,Final
-15,28/06/2026,03:00,Tobyl Kostanay,FK Altay VKO,3-1,Final
-15,28/06/2026,03:00,FK Ulytau,FK Ordabasy,0-1,Final
-15,28/06/2026,03:00,FK Zhenis,FK Astana,2-2,Final
-16,02/07/2026,03:00,FK Kairat,FK Okzhetpes,5-0,Final
-16,03/07/2026,03:00,FK Astana,FK Zhenis,1-0,Final
-16,04/07/2026,03:00,FK Altay VKO,Tobyl Kostanay,1-0,Final
-16,04/07/2026,03:00,FK Kyzylzhar,FK Yelimay,0-1,Final
-16,05/07/2026,03:00,FK Atyrau,Kaspiy Aktau,1-2,Final
-16,05/07/2026,03:00,FK Aktobe,Zhetysu Taldykorgan,2-1,Final
-16,05/07/2026,03:00,Kaysar Kyzylorda,Irtysh Pavlodar,0-0,Final
-16,05/07/2026,03:00,FK Ordabasy,FK Ulytau,1-0,Final
-17,17/06/2026,03:00,FK Kairat,FK Kyzylzhar,3-0,Final
-17,21/06/2026,03:00,FK Yelimay,FK Atyrau,1-2,Final
-17,11/07/2026,03:00,Irtysh Pavlodar,FK Zhenis,0-1,Final
-17,11/07/2026,03:00,Zhetysu Taldykorgan,FK Altay VKO,0-1,Final
-17,11/07/2026,03:00,Kaspiy Aktau,FK Ordabasy,3-2,Final
-17,12/07/2026,03:00,FK Ulytau,Kaysar Kyzylorda,1-0,Final
-17,12/07/2026,03:00,FK Astana,FK Aktobe,3-2,Final
-17,12/07/2026,03:00,Tobyl Kostanay,FK Okzhetpes,3-1,Final
-18,18/07/2026,03:00,FK Okzhetpes,Zhetysu Taldykorgan,2-0,Final
-18,18/07/2026,03:00,FK Kyzylzhar,Tobyl Kostanay,1-1,Final
-18,18/07/2026,03:00,FK Zhenis,FK Ulytau,1-1,Final
-18,18/07/2026,03:00,FK Atyrau,FK Kairat,1-3,Final
-18,18/07/2026,03:00,Kaysar Kyzylorda,Kaspiy Aktau,1-1,Final
-18,19/07/2026,03:00,FK Altay VKO,FK Aktobe,2-4,Final
-18,19/07/2026,03:00,FK Ordabasy,FK Yelimay,3-1,Final
-18,14/10/2026,06:00,Irtysh Pavlodar,FK Astana,,
-19,25/07/2026,03:00,FK Ulytau,Irtysh Pavlodar,1-2,Final
-19,25/07/2026,03:00,Zhetysu Taldykorgan,FK Kyzylzhar,1-2,Final
-19,25/07/2026,03:00,FK Aktobe,FK Okzhetpes,2-1,Final
-19,26/07/2026,03:00,Tobyl Kostanay,FK Atyrau,1-0,Final
-19,26/07/2026,03:00,FK Astana,FK Altay VKO,4-1,Final
-19,26/07/2026,03:00,FK Kairat,FK Ordabasy,2-1,Final
-19,26/07/2026,03:00,FK Yelimay,Kaysar Kyzylorda,1-1,Final
-19,26/07/2026,03:00,Kaspiy Aktau,FK Zhenis,3-2,Final
-20,06/05/2026,03:00,Kaysar Kyzylorda,FK Kairat,1-2,Final
-20,01/08/2026,03:00,Irtysh Pavlodar,Kaspiy Aktau,3-2,Final
-20,01/08/2026,03:00,FK Kyzylzhar,FK Aktobe,3-1,Final
-20,01/08/2026,03:00,FK Atyrau,Zhetysu Taldykorgan,1-1,Final
-20,02/08/2026,03:00,FK Okzhetpes,FK Altay VKO,4-1,Final
-20,02/08/2026,03:00,FK Ulytau,FK Astana,0-2,Final
-20,02/08/2026,03:00,FK Zhenis,FK Yelimay,0-0,Final
-20,02/08/2026,03:00,FK Ordabasy,Tobyl Kostanay,2-0,Final
-21,08/08/2026,03:00,FK Altay VKO,FK Kyzylzhar,2-2,Final
-21,08/08/2026,03:00,Zhetysu Taldykorgan,FK Ordabasy,0-4,Final
-21,08/08/2026,03:00,Kaspiy Aktau,FK Ulytau,1-1,Final
-21,09/08/2026,03:00,FK Astana,FK Okzhetpes,2-1,Final
-21,09/08/2026,03:00,FK Yelimay,Irtysh Pavlodar,3-1,Final
-21,09/08/2026,03:00,FK Atyrau,FK Aktobe,1-1,Final
-21,25/08/2026,03:00,Tobyl Kostanay,Kaysar Kyzylorda,3-2,Final
-21,09/09/2026,09:00,FK Kairat,FK Zhenis,,
-22,15/08/2026,03:00,FK Kairat,FK Ulytau,3-1,Final
-22,15/08/2026,03:00,FK Zhenis,Zhetysu Taldykorgan,4-1,Final
-22,15/08/2026,03:00,Kaysar Kyzylorda,FK Aktobe,1-2,Final
-22,15/08/2026,03:00,FK Ordabasy,FK Altay VKO,3-1,Final
-22,16/08/2026,03:00,Irtysh Pavlodar,Tobyl Kostanay,0-2,Final
-22,16/08/2026,03:00,Kaspiy Aktau,FK Yelimay,2-2,Final
-22,16/08/2026,03:00,FK Kyzylzhar,FK Astana,1-1,Final
-22,16/08/2026,03:00,FK Atyrau,FK Okzhetpes,0-2,Final
-23,17/10/2026,03:00,FK Altay VKO,FK Atyrau,,
-23,17/10/2026,03:00,FK Astana,Kaspiy Aktau,,
-23,17/10/2026,03:00,FK Aktobe,FK Ordabasy,,
-23,17/10/2026,03:00,FK Kairat,Irtysh Pavlodar,,
-23,17/10/2026,03:00,FK Okzhetpes,FK Kyzylzhar,,
-23,17/10/2026,03:00,Tobyl Kostanay,FK Zhenis,,
-23,17/10/2026,03:00,FK Yelimay,FK Ulytau,,
-23,17/10/2026,03:00,Zhetysu Taldykorgan,Kaysar Kyzylorda,,
-24,29/08/2026,03:00,FK Ulytau,Zhetysu Taldykorgan,3-0,Final
-24,29/08/2026,03:00,FK Zhenis,FK Altay VKO,1-0,Final
-24,29/08/2026,03:00,Kaysar Kyzylorda,FK Okzhetpes,2-3,Final
-24,29/08/2026,03:00,FK Ordabasy,FK Kyzylzhar,3-0,Final
-24,30/08/2026,03:00,Irtysh Pavlodar,FK Aktobe,2-1,Final
-24,30/08/2026,03:00,Kaspiy Aktau,Tobyl Kostanay,1-0,Final
-24,30/08/2026,03:00,FK Atyrau,FK Astana,2-3,Final
-24,31/08/2026,09:00,FK Yelimay,FK Kairat,,
-25,05/09/2026,06:00,FK Okzhetpes,FK Ordabasy,,
-25,05/09/2026,07:00,Kaspiy Aktau,FK Kairat,,
-25,05/09/2026,08:00,FK Aktobe,FK Zhenis,,
-25,05/09/2026,08:00,Zhetysu Taldykorgan,Irtysh Pavlodar,,
-25,05/09/2026,09:00,FK Kyzylzhar,FK Atyrau,,
-25,06/09/2026,07:00,FK Altay VKO,Kaysar Kyzylorda,,
-25,06/09/2026,08:00,FK Astana,FK Yelimay,,
-25,06/09/2026,08:00,Tobyl Kostanay,FK Ulytau,,
-26,12/09/2026,07:00,Kaspiy Aktau,FK Aktobe,,
-26,12/09/2026,08:00,FK Yelimay,Zhetysu Taldykorgan,,
-26,12/09/2026,09:00,FK Ordabasy,FK Astana,,
-26,12/09/2026,09:00,FK Zhenis,FK Kyzylzhar,,
-26,12/09/2026,10:00,Kaysar Kyzylorda,FK Atyrau,,
-26,13/09/2026,06:00,Irtysh Pavlodar,FK Okzhetpes,,
-26,13/09/2026,08:00,FK Ulytau,FK Altay VKO,,
-26,13/09/2026,09:00,FK Kairat,Tobyl Kostanay,,
-27,17/09/2026,08:00,Tobyl Kostanay,FK Yelimay,,
-27,17/09/2026,09:00,FK Astana,FK Kairat,,
-27,17/09/2026,10:00,FK Atyrau,FK Ordabasy,,
-27,18/09/2026,06:00,FK Okzhetpes,FK Zhenis,,
-27,18/09/2026,07:00,FK Altay VKO,Irtysh Pavlodar,,
-27,18/09/2026,07:00,Zhetysu Taldykorgan,Kaspiy Aktau,,
-27,18/09/2026,09:00,FK Kyzylzhar,Kaysar Kyzylorda,,
-27,18/09/2026,10:00,FK Aktobe,FK Ulytau,,
-28,10/10/2026,03:00,Irtysh Pavlodar,FK Kyzylzhar,,
-28,10/10/2026,03:00,FK Kairat,Zhetysu Taldykorgan,,
-28,10/10/2026,03:00,Kaysar Kyzylorda,FK Ordabasy,,
-28,10/10/2026,03:00,Kaspiy Aktau,FK Altay VKO,,
-28,10/10/2026,03:00,Tobyl Kostanay,FK Astana,,
-28,10/10/2026,03:00,FK Ulytau,FK Okzhetpes,,
-28,10/10/2026,03:00,FK Yelimay,FK Aktobe,,
-28,10/10/2026,03:00,FK Zhenis,FK Atyrau,,
-29,17/10/2026,03:00,FK Altay VKO,FK Yelimay,,
-29,17/10/2026,03:00,FK Atyrau,Irtysh Pavlodar,,
-29,17/10/2026,03:00,FK Astana,Kaysar Kyzylorda,,
-29,17/10/2026,03:00,FK Aktobe,FK Kairat,,
-29,17/10/2026,03:00,FK Kyzylzhar,FK Ulytau,,
-29,17/10/2026,03:00,FK Okzhetpes,Kaspiy Aktau,,
-29,17/10/2026,03:00,FK Ordabasy,FK Zhenis,,
-29,17/10/2026,03:00,Zhetysu Taldykorgan,Tobyl Kostanay,,
-30,01/11/2026,03:00,Irtysh Pavlodar,FK Ordabasy,,
-30,01/11/2026,03:00,FK Kairat,FK Altay VKO,,
-30,01/11/2026,03:00,Kaspiy Aktau,FK Kyzylzhar,,
-30,01/11/2026,03:00,Tobyl Kostanay,FK Aktobe,,
-30,01/11/2026,03:00,FK Ulytau,FK Atyrau,,
-30,01/11/2026,03:00,FK Yelimay,FK Okzhetpes,,
-30,01/11/2026,03:00,FK Zhenis,Kaysar Kyzylorda,,
-30,01/11/2026,03:00,Zhetysu Taldykorgan,FK Astana,,
+1,05/03/2027,03:00,FK Turan,FK Altay VKO,,
+1,05/03/2027,03:00,FK Yelimay,FK Okzhetpes,,
+1,05/03/2027,03:00,FK Atyrau,FK Ordabasy,,
+1,05/03/2027,03:00,FK Zhenis,FK Aktobe,,
+1,05/03/2027,03:00,FK Astana,FK Ulytau,,
+1,05/03/2027,03:00,Kaspiy Aktau,FK Kairat,,
+1,05/03/2027,03:00,Tobyl Kostanay,FK Kyzylzhar,,
+1,05/03/2027,03:00,Shakter Karaganda,Irtysh Pavlodar,,
+2,12/03/2027,03:00,FK Okzhetpes,Kaspiy Aktau,,
+2,12/03/2027,03:00,FK Astana,FK Yelimay,,
+2,12/03/2027,03:00,FK Kairat,FK Atyrau,,
+2,12/03/2027,03:00,FK Altay VKO,Shakter Karaganda,,
+2,12/03/2027,03:00,FK Ulytau,FK Aktobe,,
+2,12/03/2027,03:00,FK Ordabasy,FK Turan,,
+2,12/03/2027,03:00,Irtysh Pavlodar,Tobyl Kostanay,,
+2,12/03/2027,03:00,FK Kyzylzhar,FK Zhenis,,
+3,19/03/2027,03:00,FK Atyrau,FK Okzhetpes,,
+3,19/03/2027,03:00,FK Zhenis,Irtysh Pavlodar,,
+3,19/03/2027,03:00,Kaspiy Aktau,FK Astana,,
+3,19/03/2027,03:00,Shakter Karaganda,FK Ordabasy,,
+3,19/03/2027,03:00,FK Aktobe,FK Kyzylzhar,,
+3,19/03/2027,03:00,FK Yelimay,FK Ulytau,,
+3,19/03/2027,03:00,FK Turan,FK Kairat,,
+3,19/03/2027,03:00,Tobyl Kostanay,FK Altay VKO,,
+4,02/04/2027,03:00,FK Ulytau,FK Kyzylzhar,,
+4,02/04/2027,03:00,FK Ordabasy,Tobyl Kostanay,,
+4,02/04/2027,03:00,FK Yelimay,Kaspiy Aktau,,
+4,02/04/2027,03:00,FK Altay VKO,FK Zhenis,,
+4,02/04/2027,03:00,FK Astana,FK Atyrau,,
+4,02/04/2027,03:00,FK Kairat,Shakter Karaganda,,
+4,02/04/2027,03:00,Irtysh Pavlodar,FK Aktobe,,
+4,02/04/2027,03:00,FK Okzhetpes,FK Turan,,
+5,09/04/2027,03:00,Kaspiy Aktau,FK Ulytau,,
+5,09/04/2027,03:00,FK Turan,FK Astana,,
+5,09/04/2027,03:00,FK Zhenis,FK Ordabasy,,
+5,09/04/2027,03:00,FK Kyzylzhar,Irtysh Pavlodar,,
+5,09/04/2027,03:00,Tobyl Kostanay,FK Kairat,,
+5,09/04/2027,03:00,FK Atyrau,FK Yelimay,,
+5,09/04/2027,03:00,FK Aktobe,FK Altay VKO,,
+5,09/04/2027,03:00,Shakter Karaganda,FK Okzhetpes,,
+6,17/04/2027,03:00,Kaspiy Aktau,FK Atyrau,,
+6,17/04/2027,03:00,FK Ordabasy,FK Aktobe,,
+6,17/04/2027,03:00,FK Astana,Shakter Karaganda,,
+6,17/04/2027,03:00,FK Okzhetpes,Tobyl Kostanay,,
+6,17/04/2027,03:00,FK Ulytau,Irtysh Pavlodar,,
+6,17/04/2027,03:00,FK Yelimay,FK Turan,,
+6,17/04/2027,03:00,FK Kairat,FK Zhenis,,
+6,17/04/2027,03:00,FK Altay VKO,FK Kyzylzhar,,
+7,23/04/2027,03:00,FK Atyrau,FK Ulytau,,
+7,23/04/2027,03:00,FK Aktobe,FK Kairat,,
+7,23/04/2027,03:00,FK Turan,Kaspiy Aktau,,
+7,23/04/2027,03:00,FK Kyzylzhar,FK Ordabasy,,
+7,23/04/2027,03:00,Tobyl Kostanay,FK Astana,,
+7,23/04/2027,03:00,Shakter Karaganda,FK Yelimay,,
+7,23/04/2027,03:00,FK Zhenis,FK Okzhetpes,,
+7,23/04/2027,03:00,Irtysh Pavlodar,FK Altay VKO,,
+8,01/05/2027,03:00,Kaspiy Aktau,Shakter Karaganda,,
+8,01/05/2027,03:00,FK Yelimay,Tobyl Kostanay,,
+8,01/05/2027,03:00,FK Astana,FK Zhenis,,
+8,01/05/2027,03:00,FK Kairat,FK Kyzylzhar,,
+8,01/05/2027,03:00,FK Ulytau,FK Altay VKO,,
+8,01/05/2027,03:00,FK Okzhetpes,FK Aktobe,,
+8,01/05/2027,03:00,FK Ordabasy,Irtysh Pavlodar,,
+8,01/05/2027,03:00,FK Atyrau,FK Turan,,
+9,07/05/2027,03:00,FK Turan,FK Ulytau,,
+9,07/05/2027,03:00,FK Zhenis,FK Yelimay,,
+9,07/05/2027,03:00,FK Kyzylzhar,FK Okzhetpes,,
+9,07/05/2027,03:00,FK Altay VKO,FK Ordabasy,,
+9,07/05/2027,03:00,FK Aktobe,FK Astana,,
+9,07/05/2027,03:00,Tobyl Kostanay,Kaspiy Aktau,,
+9,07/05/2027,03:00,Irtysh Pavlodar,FK Kairat,,
+9,07/05/2027,03:00,Shakter Karaganda,FK Atyrau,,
+10,14/05/2027,03:00,Kaspiy Aktau,FK Zhenis,,
+10,14/05/2027,03:00,FK Yelimay,FK Aktobe,,
+10,14/05/2027,03:00,FK Astana,FK Kyzylzhar,,
+10,14/05/2027,03:00,FK Turan,Shakter Karaganda,,
+10,14/05/2027,03:00,FK Ulytau,FK Ordabasy,,
+10,14/05/2027,03:00,FK Atyrau,Tobyl Kostanay,,
+10,14/05/2027,03:00,FK Kairat,FK Altay VKO,,
+10,14/05/2027,03:00,FK Okzhetpes,Irtysh Pavlodar,,
+11,21/05/2027,03:00,Shakter Karaganda,FK Ulytau,,
+11,21/05/2027,03:00,Irtysh Pavlodar,FK Astana,,
+11,21/05/2027,03:00,FK Aktobe,Kaspiy Aktau,,
+11,21/05/2027,03:00,FK Altay VKO,FK Okzhetpes,,
+11,21/05/2027,03:00,FK Ordabasy,FK Kairat,,
+11,21/05/2027,03:00,FK Kyzylzhar,FK Yelimay,,
+11,21/05/2027,03:00,Tobyl Kostanay,FK Turan,,
+11,21/05/2027,03:00,FK Zhenis,FK Atyrau,,
+12,28/05/2027,03:00,Kaspiy Aktau,FK Kyzylzhar,,
+12,28/05/2027,03:00,FK Turan,FK Zhenis,,
+12,28/05/2027,03:00,FK Ulytau,FK Kairat,,
+12,28/05/2027,03:00,FK Yelimay,Irtysh Pavlodar,,
+12,28/05/2027,03:00,Shakter Karaganda,Tobyl Kostanay,,
+12,28/05/2027,03:00,FK Astana,FK Altay VKO,,
+12,28/05/2027,03:00,FK Atyrau,FK Aktobe,,
+12,28/05/2027,03:00,FK Okzhetpes,FK Ordabasy,,
+13,04/06/2027,03:00,Irtysh Pavlodar,Kaspiy Aktau,,
+13,04/06/2027,03:00,FK Kyzylzhar,FK Atyrau,,
+13,04/06/2027,03:00,Tobyl Kostanay,FK Ulytau,,
+13,04/06/2027,03:00,FK Aktobe,FK Turan,,
+13,04/06/2027,03:00,FK Kairat,FK Okzhetpes,,
+13,04/06/2027,03:00,FK Ordabasy,FK Astana,,
+13,04/06/2027,03:00,FK Altay VKO,FK Yelimay,,
+13,04/06/2027,03:00,FK Zhenis,Shakter Karaganda,,
+14,18/06/2027,03:00,FK Ulytau,FK Okzhetpes,,
+14,18/06/2027,03:00,FK Astana,FK Kairat,,
+14,18/06/2027,03:00,FK Atyrau,Irtysh Pavlodar,,
+14,18/06/2027,03:00,Shakter Karaganda,FK Aktobe,,
+14,18/06/2027,03:00,FK Yelimay,FK Ordabasy,,
+14,18/06/2027,03:00,FK Turan,FK Kyzylzhar,,
+14,18/06/2027,03:00,Tobyl Kostanay,FK Zhenis,,
+14,18/06/2027,03:00,Kaspiy Aktau,FK Altay VKO,,
+15,25/06/2027,03:00,Irtysh Pavlodar,FK Turan,,
+15,25/06/2027,03:00,FK Aktobe,Tobyl Kostanay,,
+15,25/06/2027,03:00,FK Okzhetpes,FK Astana,,
+15,25/06/2027,03:00,FK Altay VKO,FK Atyrau,,
+15,25/06/2027,03:00,FK Kairat,FK Yelimay,,
+15,25/06/2027,03:00,FK Zhenis,FK Ulytau,,
+15,25/06/2027,03:00,FK Ordabasy,Kaspiy Aktau,,
+15,25/06/2027,03:00,FK Kyzylzhar,Shakter Karaganda,,
+16,02/07/2027,03:00,FK Altay VKO,FK Ulytau,,
+16,02/07/2027,03:00,FK Zhenis,FK Astana,,
+16,02/07/2027,03:00,FK Aktobe,FK Okzhetpes,,
+16,02/07/2027,03:00,Irtysh Pavlodar,FK Ordabasy,,
+16,02/07/2027,03:00,Tobyl Kostanay,FK Yelimay,,
+16,02/07/2027,03:00,Shakter Karaganda,Kaspiy Aktau,,
+16,02/07/2027,03:00,FK Kyzylzhar,FK Kairat,,
+16,02/07/2027,03:00,FK Turan,FK Atyrau,,
+17,16/07/2027,03:00,FK Ulytau,FK Turan,,
+17,16/07/2027,03:00,FK Astana,FK Aktobe,,
+17,16/07/2027,03:00,Kaspiy Aktau,Tobyl Kostanay,,
+17,16/07/2027,03:00,FK Kairat,Irtysh Pavlodar,,
+17,16/07/2027,03:00,FK Yelimay,FK Zhenis,,
+17,16/07/2027,03:00,FK Okzhetpes,FK Kyzylzhar,,
+17,16/07/2027,03:00,FK Ordabasy,FK Altay VKO,,
+17,16/07/2027,03:00,FK Atyrau,Shakter Karaganda,,
+18,23/07/2027,03:00,Shakter Karaganda,FK Altay VKO,,
+18,23/07/2027,03:00,FK Aktobe,FK Ulytau,,
+18,23/07/2027,03:00,FK Atyrau,FK Kairat,,
+18,23/07/2027,03:00,Tobyl Kostanay,Irtysh Pavlodar,,
+18,23/07/2027,03:00,FK Yelimay,FK Astana,,
+18,23/07/2027,03:00,Kaspiy Aktau,FK Okzhetpes,,
+18,23/07/2027,03:00,FK Turan,FK Ordabasy,,
+18,23/07/2027,03:00,FK Zhenis,FK Kyzylzhar,,
+19,30/07/2027,03:00,FK Altay VKO,FK Turan,,
+19,30/07/2027,03:00,FK Ulytau,FK Astana,,
+19,30/07/2027,03:00,FK Kairat,Kaspiy Aktau,,
+19,30/07/2027,03:00,FK Kyzylzhar,Tobyl Kostanay,,
+19,30/07/2027,03:00,FK Okzhetpes,FK Yelimay,,
+19,30/07/2027,03:00,FK Ordabasy,FK Atyrau,,
+19,30/07/2027,03:00,FK Aktobe,FK Zhenis,,
+19,30/07/2027,03:00,Irtysh Pavlodar,Shakter Karaganda,,
+20,06/08/2027,03:00,FK Altay VKO,Irtysh Pavlodar,,
+20,06/08/2027,03:00,FK Astana,Tobyl Kostanay,,
+20,06/08/2027,03:00,FK Ulytau,FK Atyrau,,
+20,06/08/2027,03:00,FK Okzhetpes,FK Zhenis,,
+20,06/08/2027,03:00,FK Kairat,FK Aktobe,,
+20,06/08/2027,03:00,FK Yelimay,Shakter Karaganda,,
+20,06/08/2027,03:00,FK Ordabasy,FK Kyzylzhar,,
+20,06/08/2027,03:00,Kaspiy Aktau,FK Turan,,
+21,13/08/2027,03:00,FK Kyzylzhar,FK Altay VKO,,
+21,13/08/2027,03:00,Shakter Karaganda,FK Astana,,
+21,13/08/2027,03:00,FK Atyrau,Kaspiy Aktau,,
+21,13/08/2027,03:00,FK Zhenis,FK Kairat,,
+21,13/08/2027,03:00,FK Aktobe,FK Ordabasy,,
+21,13/08/2027,03:00,FK Turan,FK Yelimay,,
+21,13/08/2027,03:00,Tobyl Kostanay,FK Okzhetpes,,
+21,13/08/2027,03:00,Irtysh Pavlodar,FK Ulytau,,
+22,20/08/2027,03:00,Irtysh Pavlodar,FK Kyzylzhar,,
+22,20/08/2027,03:00,FK Kairat,Tobyl Kostanay,,
+22,20/08/2027,03:00,FK Yelimay,FK Atyrau,,
+22,20/08/2027,03:00,FK Ordabasy,FK Zhenis,,
+22,20/08/2027,03:00,FK Astana,FK Turan,,
+22,20/08/2027,03:00,FK Okzhetpes,Shakter Karaganda,,
+22,20/08/2027,03:00,FK Altay VKO,FK Aktobe,,
+22,20/08/2027,03:00,FK Ulytau,Kaspiy Aktau,,
+23,27/08/2027,03:00,FK Zhenis,FK Altay VKO,,
+23,27/08/2027,03:00,FK Atyrau,FK Astana,,
+23,27/08/2027,03:00,FK Turan,FK Okzhetpes,,
+23,27/08/2027,03:00,FK Aktobe,Irtysh Pavlodar,,
+23,27/08/2027,03:00,Tobyl Kostanay,FK Ordabasy,,
+23,27/08/2027,03:00,Kaspiy Aktau,FK Yelimay,,
+23,27/08/2027,03:00,Shakter Karaganda,FK Kairat,,
+23,27/08/2027,03:00,FK Kyzylzhar,FK Ulytau,,
+24,03/09/2027,03:00,Irtysh Pavlodar,FK Zhenis,,
+24,03/09/2027,03:00,FK Ulytau,FK Yelimay,,
+24,03/09/2027,03:00,FK Kairat,FK Turan,,
+24,03/09/2027,03:00,FK Altay VKO,Tobyl Kostanay,,
+24,03/09/2027,03:00,FK Astana,Kaspiy Aktau,,
+24,03/09/2027,03:00,FK Ordabasy,Shakter Karaganda,,
+24,03/09/2027,03:00,FK Kyzylzhar,FK Aktobe,,
+24,03/09/2027,03:00,FK Okzhetpes,FK Atyrau,,
+25,10/09/2027,03:00,FK Ulytau,Shakter Karaganda,,
+25,10/09/2027,03:00,FK Kairat,FK Ordabasy,,
+25,10/09/2027,03:00,FK Yelimay,FK Kyzylzhar,,
+25,10/09/2027,03:00,FK Turan,Tobyl Kostanay,,
+25,10/09/2027,03:00,FK Astana,Irtysh Pavlodar,,
+25,10/09/2027,03:00,Kaspiy Aktau,FK Aktobe,,
+25,10/09/2027,03:00,FK Okzhetpes,FK Altay VKO,,
+25,10/09/2027,03:00,FK Atyrau,FK Zhenis,,
+26,17/09/2027,03:00,Shakter Karaganda,FK Turan,,
+26,17/09/2027,03:00,FK Zhenis,Kaspiy Aktau,,
+26,17/09/2027,03:00,FK Ordabasy,FK Ulytau,,
+26,17/09/2027,03:00,Tobyl Kostanay,FK Atyrau,,
+26,17/09/2027,03:00,FK Altay VKO,FK Kairat,,
+26,17/09/2027,03:00,FK Aktobe,FK Yelimay,,
+26,17/09/2027,03:00,FK Kyzylzhar,FK Astana,,
+26,17/09/2027,03:00,Irtysh Pavlodar,FK Okzhetpes,,
+27,08/10/2027,03:00,FK Atyrau,FK Altay VKO,,
+27,08/10/2027,03:00,Tobyl Kostanay,FK Aktobe,,
+27,08/10/2027,03:00,FK Astana,FK Okzhetpes,,
+27,08/10/2027,03:00,FK Turan,Irtysh Pavlodar,,
+27,08/10/2027,03:00,FK Yelimay,FK Kairat,,
+27,08/10/2027,03:00,FK Ulytau,FK Zhenis,,
+27,08/10/2027,03:00,Kaspiy Aktau,FK Ordabasy,,
+27,08/10/2027,03:00,Shakter Karaganda,FK Kyzylzhar,,
+28,15/10/2027,03:00,FK Okzhetpes,FK Ulytau,,
+28,15/10/2027,03:00,FK Kairat,FK Astana,,
+28,15/10/2027,03:00,Irtysh Pavlodar,FK Atyrau,,
+28,15/10/2027,03:00,FK Aktobe,Shakter Karaganda,,
+28,15/10/2027,03:00,FK Ordabasy,FK Yelimay,,
+28,15/10/2027,03:00,FK Kyzylzhar,FK Turan,,
+28,15/10/2027,03:00,FK Zhenis,Tobyl Kostanay,,
+28,15/10/2027,03:00,FK Altay VKO,Kaspiy Aktau,,
+29,22/10/2027,03:00,Shakter Karaganda,FK Zhenis,,
+29,22/10/2027,03:00,FK Ulytau,Tobyl Kostanay,,
+29,22/10/2027,03:00,FK Atyrau,FK Kyzylzhar,,
+29,22/10/2027,03:00,FK Okzhetpes,FK Kairat,,
+29,22/10/2027,03:00,FK Astana,FK Ordabasy,,
+29,22/10/2027,03:00,FK Yelimay,FK Altay VKO,,
+29,22/10/2027,03:00,FK Turan,FK Aktobe,,
+29,22/10/2027,03:00,Kaspiy Aktau,Irtysh Pavlodar,,
+30,30/10/2027,03:00,FK Kairat,FK Ulytau,,
+30,30/10/2027,03:00,FK Altay VKO,FK Astana,,
+30,30/10/2027,03:00,Irtysh Pavlodar,FK Yelimay,,
+30,30/10/2027,03:00,FK Kyzylzhar,Kaspiy Aktau,,
+30,30/10/2027,03:00,FK Aktobe,FK Atyrau,,
+30,30/10/2027,03:00,FK Zhenis,FK Turan,,
+30,30/10/2027,03:00,Tobyl Kostanay,Shakter Karaganda,,
+30,30/10/2027,03:00,FK Ordabasy,FK Okzhetpes,,

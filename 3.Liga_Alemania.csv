@@ -6,11 +6,11 @@
 1,08/08/2026,03:00,Viktoria Köln,Jahn Regensburg,2-5,Final
 1,08/08/2026,03:00,TSV Havelse,VfB Stuttgart II,2-3,Final
 1,08/08/2026,03:00,SG Sonnenhof Großaspach,Fortuna Köln,1-0,Final
-1,09/08/2026,03:00,1899 Hoffenheim II,Hansa Rostock,2-3,Final
+1,09/08/2026,03:00,TSG Hoffenheim II,Hansa Rostock,2-3,Final
 1,09/08/2026,03:00,1. FC Saarbrücken,Rot-Weiss Essen,5-2,Final
 1,09/08/2026,03:00,Alemannia Aachen,SC Verl,4-1,Final
 2,14/08/2026,03:00,Würzburger Kickers,SV Wehen Wiesbaden,4-0,Final
-2,15/08/2026,03:00,Fortuna Düsseldorf,1899 Hoffenheim II,0-2,Final
+2,15/08/2026,03:00,Fortuna Düsseldorf,TSG Hoffenheim II,0-2,Final
 2,15/08/2026,03:00,Preußen Münster,FC Ingolstadt 04,1-1,Final
 2,15/08/2026,03:00,Rot-Weiss Essen,TSV Havelse,1-0,Final
 2,15/08/2026,03:00,Fortuna Köln,Alemannia Aachen,1-1,Final
@@ -25,221 +25,221 @@
 3,29/08/2026,03:00,SC Verl,Fortuna Köln,1-2,Final
 3,29/08/2026,03:00,SV Wehen Wiesbaden,Rot-Weiss Essen,0-0,Final
 3,29/08/2026,03:00,SG Sonnenhof Großaspach,FC Ingolstadt 04,0-2,Final
-3,29/08/2026,03:00,1899 Hoffenheim II,Jahn Regensburg,5-1,Final
+3,29/08/2026,03:00,TSG Hoffenheim II,Jahn Regensburg,5-1,Final
 3,30/08/2026,03:00,1. FC Saarbrücken,Hansa Rostock,2-4,Final
 3,30/08/2026,03:00,TSV Havelse,Waldhof Mannheim,3-2,Final
 3,30/08/2026,03:00,Viktoria Köln,Preußen Münster,4-1,Final
-4,04/09/2026,12:00,FC Ingolstadt 04,Alemannia Aachen,,
-4,05/09/2026,07:00,Hansa Rostock,SV Wehen Wiesbaden,,
-4,05/09/2026,07:00,Preußen Münster,TSV Havelse,,
-4,05/09/2026,07:00,Waldhof Mannheim,SC Verl,,
-4,05/09/2026,07:00,Jahn Regensburg,MSV Duisburg,,
-4,05/09/2026,07:00,SV Meppen,1. FC Saarbrücken,,
-4,05/09/2026,09:30,Rot-Weiss Essen,Viktoria Köln,,
-4,06/09/2026,06:30,Würzburger Kickers,VfB Stuttgart II,,
-4,06/09/2026,09:30,SG Sonnenhof Großaspach,1899 Hoffenheim II,,
-4,06/09/2026,12:30,Fortuna Köln,Fortuna Düsseldorf,,
-5,11/09/2026,12:00,Viktoria Köln,Hansa Rostock,,
-5,12/09/2026,07:00,Fortuna Düsseldorf,MSV Duisburg,,
-5,12/09/2026,07:00,Rot-Weiss Essen,Würzburger Kickers,,
-5,12/09/2026,07:00,SC Verl,SV Meppen,,
-5,12/09/2026,07:00,1. FC Saarbrücken,FC Ingolstadt 04,,
-5,12/09/2026,07:00,TSV Havelse,SG Sonnenhof Großaspach,,
-5,12/09/2026,09:30,Alemannia Aachen,Jahn Regensburg,,
-5,13/09/2026,06:30,VfB Stuttgart II,Preußen Münster,,
-5,13/09/2026,09:30,SV Wehen Wiesbaden,Waldhof Mannheim,,
-5,13/09/2026,12:30,1899 Hoffenheim II,Fortuna Köln,,
-6,15/09/2026,12:00,MSV Duisburg,TSV Havelse,,
-6,15/09/2026,12:00,Jahn Regensburg,Fortuna Düsseldorf,,
-6,15/09/2026,12:00,SV Meppen,Viktoria Köln,,
-6,15/09/2026,12:00,SG Sonnenhof Großaspach,SC Verl,,
-6,15/09/2026,12:00,Würzburger Kickers,Alemannia Aachen,,
-6,16/09/2026,12:00,FC Ingolstadt 04,1899 Hoffenheim II,,
-6,16/09/2026,12:00,Preußen Münster,1. FC Saarbrücken,,
-6,16/09/2026,12:00,Hansa Rostock,VfB Stuttgart II,,
-6,16/09/2026,12:00,Waldhof Mannheim,Rot-Weiss Essen,,
-6,16/09/2026,12:00,Fortuna Köln,SV Wehen Wiesbaden,,
-7,18/09/2026,12:00,SC Verl,Würzburger Kickers,,
-7,19/09/2026,07:00,Alemannia Aachen,Fortuna Düsseldorf,,
-7,19/09/2026,07:00,Viktoria Köln,FC Ingolstadt 04,,
-7,19/09/2026,07:00,VfB Stuttgart II,Jahn Regensburg,,
-7,19/09/2026,07:00,1899 Hoffenheim II,SV Meppen,,
-7,19/09/2026,07:00,TSV Havelse,Fortuna Köln,,
-7,19/09/2026,09:30,1. FC Saarbrücken,SG Sonnenhof Großaspach,,
-7,20/09/2026,06:30,Rot-Weiss Essen,Hansa Rostock,,
-7,20/09/2026,09:30,Waldhof Mannheim,Preußen Münster,,
-7,20/09/2026,12:30,SV Wehen Wiesbaden,MSV Duisburg,,
-8,10/10/2026,03:00,Preußen Münster,Rot-Weiss Essen,,
-8,10/10/2026,03:00,MSV Duisburg,1899 Hoffenheim II,,
-8,10/10/2026,03:00,Alemannia Aachen,Viktoria Köln,,
-8,10/10/2026,03:00,FC Ingolstadt 04,SV Wehen Wiesbaden,,
-8,10/10/2026,03:00,Jahn Regensburg,TSV Havelse,,
-8,10/10/2026,03:00,Fortuna Köln,1. FC Saarbrücken,,
-8,10/10/2026,03:00,SV Meppen,VfB Stuttgart II,,
-8,10/10/2026,03:00,SG Sonnenhof Großaspach,Waldhof Mannheim,,
-8,10/10/2026,03:00,Würzburger Kickers,Hansa Rostock,,
-8,10/10/2026,03:00,Fortuna Düsseldorf,SC Verl,,
-9,13/10/2026,03:00,Hansa Rostock,SV Meppen,,
-9,13/10/2026,03:00,Preußen Münster,Fortuna Düsseldorf,,
-9,13/10/2026,03:00,Rot-Weiss Essen,Fortuna Köln,,
-9,13/10/2026,03:00,SC Verl,Jahn Regensburg,,
-9,13/10/2026,03:00,SV Wehen Wiesbaden,Alemannia Aachen,,
-9,13/10/2026,03:00,Waldhof Mannheim,FC Ingolstadt 04,,
-9,13/10/2026,03:00,Viktoria Köln,SG Sonnenhof Großaspach,,
-9,13/10/2026,03:00,VfB Stuttgart II,1899 Hoffenheim II,,
-9,13/10/2026,03:00,1. FC Saarbrücken,MSV Duisburg,,
-9,13/10/2026,03:00,TSV Havelse,Würzburger Kickers,,
-10,17/10/2026,03:00,Fortuna Düsseldorf,1. FC Saarbrücken,,
-10,17/10/2026,03:00,MSV Duisburg,Viktoria Köln,,
-10,17/10/2026,03:00,FC Ingolstadt 04,Rot-Weiss Essen,,
-10,17/10/2026,03:00,Jahn Regensburg,SV Wehen Wiesbaden,,
-10,17/10/2026,03:00,1899 Hoffenheim II,SC Verl,,
-10,17/10/2026,03:00,Fortuna Köln,VfB Stuttgart II,,
-10,17/10/2026,03:00,SV Meppen,TSV Havelse,,
-10,17/10/2026,03:00,SG Sonnenhof Großaspach,Preußen Münster,,
-10,17/10/2026,03:00,Würzburger Kickers,Waldhof Mannheim,,
-10,17/10/2026,03:00,Alemannia Aachen,Hansa Rostock,,
-11,24/10/2026,03:00,Viktoria Köln,SC Verl,,
-11,24/10/2026,03:00,Preußen Münster,Fortuna Köln,,
-11,24/10/2026,03:00,Rot-Weiss Essen,Jahn Regensburg,,
-11,24/10/2026,03:00,Hansa Rostock,Fortuna Düsseldorf,,
-11,24/10/2026,03:00,SV Wehen Wiesbaden,SG Sonnenhof Großaspach,,
-11,24/10/2026,03:00,Waldhof Mannheim,1899 Hoffenheim II,,
-11,24/10/2026,03:00,FC Ingolstadt 04,MSV Duisburg,,
-11,24/10/2026,03:00,VfB Stuttgart II,Alemannia Aachen,,
-11,24/10/2026,03:00,TSV Havelse,1. FC Saarbrücken,,
-11,24/10/2026,03:00,SV Meppen,Würzburger Kickers,,
-12,31/10/2026,03:00,1899 Hoffenheim II,Viktoria Köln,,
-12,31/10/2026,03:00,Fortuna Düsseldorf,SV Meppen,,
-12,31/10/2026,03:00,MSV Duisburg,VfB Stuttgart II,,
-12,31/10/2026,03:00,Alemannia Aachen,Preußen Münster,,
-12,31/10/2026,03:00,SC Verl,SV Wehen Wiesbaden,,
-12,31/10/2026,03:00,Jahn Regensburg,Hansa Rostock,,
-12,31/10/2026,03:00,1. FC Saarbrücken,Waldhof Mannheim,,
-12,31/10/2026,03:00,TSV Havelse,FC Ingolstadt 04,,
-12,31/10/2026,03:00,Fortuna Köln,Würzburger Kickers,,
-12,31/10/2026,03:00,SG Sonnenhof Großaspach,Rot-Weiss Essen,,
-13,07/11/2026,03:00,Preußen Münster,MSV Duisburg,,
-13,07/11/2026,03:00,Rot-Weiss Essen,Alemannia Aachen,,
-13,07/11/2026,03:00,Hansa Rostock,SG Sonnenhof Großaspach,,
-13,07/11/2026,03:00,SV Wehen Wiesbaden,TSV Havelse,,
-13,07/11/2026,03:00,Waldhof Mannheim,Fortuna Köln,,
-13,07/11/2026,03:00,Viktoria Köln,1. FC Saarbrücken,,
-13,07/11/2026,03:00,FC Ingolstadt 04,Fortuna Düsseldorf,,
-13,07/11/2026,03:00,VfB Stuttgart II,SC Verl,,
-13,07/11/2026,03:00,SV Meppen,Jahn Regensburg,,
-13,07/11/2026,03:00,Würzburger Kickers,1899 Hoffenheim II,,
-14,21/11/2026,03:00,SC Verl,Rot-Weiss Essen,,
-14,21/11/2026,03:00,Fortuna Düsseldorf,SG Sonnenhof Großaspach,,
-14,21/11/2026,03:00,MSV Duisburg,Hansa Rostock,,
-14,21/11/2026,03:00,Alemannia Aachen,Waldhof Mannheim,,
-14,21/11/2026,03:00,Jahn Regensburg,Würzburger Kickers,,
-14,21/11/2026,03:00,VfB Stuttgart II,FC Ingolstadt 04,,
-14,21/11/2026,03:00,1. FC Saarbrücken,SV Wehen Wiesbaden,,
-14,21/11/2026,03:00,1899 Hoffenheim II,Preußen Münster,,
-14,21/11/2026,03:00,TSV Havelse,Viktoria Köln,,
-14,21/11/2026,03:00,Fortuna Köln,SV Meppen,,
-15,28/11/2026,03:00,Würzburger Kickers,Fortuna Düsseldorf,,
-15,28/11/2026,03:00,Preußen Münster,SC Verl,,
-15,28/11/2026,03:00,Rot-Weiss Essen,1899 Hoffenheim II,,
-15,28/11/2026,03:00,Hansa Rostock,TSV Havelse,,
-15,28/11/2026,03:00,SV Wehen Wiesbaden,SV Meppen,,
-15,28/11/2026,03:00,Waldhof Mannheim,VfB Stuttgart II,,
-15,28/11/2026,03:00,Viktoria Köln,Fortuna Köln,,
-15,28/11/2026,03:00,FC Ingolstadt 04,Jahn Regensburg,,
-15,28/11/2026,03:00,1. FC Saarbrücken,Alemannia Aachen,,
-15,28/11/2026,03:00,SG Sonnenhof Großaspach,MSV Duisburg,,
-16,05/12/2026,03:00,MSV Duisburg,Waldhof Mannheim,,
-16,05/12/2026,03:00,Alemannia Aachen,TSV Havelse,,
-16,05/12/2026,03:00,SC Verl,FC Ingolstadt 04,,
-16,05/12/2026,03:00,Jahn Regensburg,Preußen Münster,,
-16,05/12/2026,03:00,VfB Stuttgart II,SG Sonnenhof Großaspach,,
-16,05/12/2026,03:00,1899 Hoffenheim II,1. FC Saarbrücken,,
-16,05/12/2026,03:00,Fortuna Köln,Hansa Rostock,,
-16,05/12/2026,03:00,SV Meppen,Rot-Weiss Essen,,
-16,05/12/2026,03:00,Würzburger Kickers,Viktoria Köln,,
-16,05/12/2026,03:00,Fortuna Düsseldorf,SV Wehen Wiesbaden,,
-17,12/12/2026,03:00,Preußen Münster,SV Meppen,,
-17,12/12/2026,03:00,Rot-Weiss Essen,MSV Duisburg,,
-17,12/12/2026,03:00,Hansa Rostock,SC Verl,,
-17,12/12/2026,03:00,SV Wehen Wiesbaden,VfB Stuttgart II,,
-17,12/12/2026,03:00,Waldhof Mannheim,Jahn Regensburg,,
-17,12/12/2026,03:00,Viktoria Köln,Fortuna Düsseldorf,,
-17,12/12/2026,03:00,FC Ingolstadt 04,Fortuna Köln,,
-17,12/12/2026,03:00,1. FC Saarbrücken,Würzburger Kickers,,
-17,12/12/2026,03:00,TSV Havelse,1899 Hoffenheim II,,
-17,12/12/2026,03:00,SG Sonnenhof Großaspach,Alemannia Aachen,,
-18,19/12/2026,03:00,1899 Hoffenheim II,SV Wehen Wiesbaden,,
-18,19/12/2026,03:00,Fortuna Düsseldorf,Rot-Weiss Essen,,
-18,19/12/2026,03:00,MSV Duisburg,Alemannia Aachen,,
-18,19/12/2026,03:00,Hansa Rostock,Preußen Münster,,
-18,19/12/2026,03:00,SC Verl,TSV Havelse,,
-18,19/12/2026,03:00,Viktoria Köln,Waldhof Mannheim,,
-18,19/12/2026,03:00,Jahn Regensburg,Fortuna Köln,,
-18,19/12/2026,03:00,VfB Stuttgart II,1. FC Saarbrücken,,
-18,19/12/2026,03:00,SV Meppen,FC Ingolstadt 04,,
-18,19/12/2026,03:00,Würzburger Kickers,SG Sonnenhof Großaspach,,
-19,16/01/2027,03:00,Rot-Weiss Essen,VfB Stuttgart II,,
-19,16/01/2027,03:00,Alemannia Aachen,1899 Hoffenheim II,,
-19,16/01/2027,03:00,SV Wehen Wiesbaden,Viktoria Köln,,
-19,16/01/2027,03:00,Waldhof Mannheim,SV Meppen,,
-19,16/01/2027,03:00,FC Ingolstadt 04,Hansa Rostock,,
-19,16/01/2027,03:00,1. FC Saarbrücken,SC Verl,,
-19,16/01/2027,03:00,TSV Havelse,Fortuna Düsseldorf,,
-19,16/01/2027,03:00,Fortuna Köln,MSV Duisburg,,
-19,16/01/2027,03:00,SG Sonnenhof Großaspach,Jahn Regensburg,,
-19,16/01/2027,03:00,Preußen Münster,Würzburger Kickers,,
-20,23/01/2027,03:00,Fortuna Düsseldorf,Waldhof Mannheim,,
-20,23/01/2027,03:00,Würzburger Kickers,FC Ingolstadt 04,,
-20,23/01/2027,03:00,SV Meppen,MSV Duisburg,,
-20,23/01/2027,03:00,Preußen Münster,SV Wehen Wiesbaden,,
-20,23/01/2027,03:00,Jahn Regensburg,Viktoria Köln,,
-20,23/01/2027,03:00,Rot-Weiss Essen,1. FC Saarbrücken,,
-20,23/01/2027,03:00,Hansa Rostock,1899 Hoffenheim II,,
-20,23/01/2027,03:00,VfB Stuttgart II,TSV Havelse,,
-20,23/01/2027,03:00,SC Verl,Alemannia Aachen,,
-20,23/01/2027,03:00,Fortuna Köln,SG Sonnenhof Großaspach,,
-21,30/01/2027,03:00,1899 Hoffenheim II,Fortuna Düsseldorf,,
-21,30/01/2027,03:00,FC Ingolstadt 04,Preußen Münster,,
-21,30/01/2027,03:00,TSV Havelse,Rot-Weiss Essen,,
-21,30/01/2027,03:00,Waldhof Mannheim,Hansa Rostock,,
-21,30/01/2027,03:00,MSV Duisburg,SC Verl,,
-21,30/01/2027,03:00,1. FC Saarbrücken,Jahn Regensburg,,
-21,30/01/2027,03:00,Viktoria Köln,VfB Stuttgart II,,
-21,30/01/2027,03:00,Alemannia Aachen,Fortuna Köln,,
-21,30/01/2027,03:00,SG Sonnenhof Großaspach,SV Meppen,,
-21,30/01/2027,03:00,SV Wehen Wiesbaden,Würzburger Kickers,,
-22,06/02/2027,03:00,Waldhof Mannheim,TSV Havelse,,
-22,06/02/2027,03:00,VfB Stuttgart II,Fortuna Düsseldorf,,
-22,06/02/2027,03:00,Würzburger Kickers,MSV Duisburg,,
-22,06/02/2027,03:00,SV Meppen,Alemannia Aachen,,
-22,06/02/2027,03:00,Fortuna Köln,SC Verl,,
-22,06/02/2027,03:00,Rot-Weiss Essen,SV Wehen Wiesbaden,,
-22,06/02/2027,03:00,Preußen Münster,Viktoria Köln,,
-22,06/02/2027,03:00,Hansa Rostock,1. FC Saarbrücken,,
-22,06/02/2027,03:00,Jahn Regensburg,1899 Hoffenheim II,,
-22,06/02/2027,03:00,FC Ingolstadt 04,SG Sonnenhof Großaspach,,
-23,13/02/2027,03:00,SV Wehen Wiesbaden,Hansa Rostock,,
-23,13/02/2027,03:00,TSV Havelse,Preußen Münster,,
-23,13/02/2027,03:00,Viktoria Köln,Rot-Weiss Essen,,
-23,13/02/2027,03:00,SC Verl,Waldhof Mannheim,,
-23,13/02/2027,03:00,Alemannia Aachen,FC Ingolstadt 04,,
-23,13/02/2027,03:00,MSV Duisburg,Jahn Regensburg,,
-23,13/02/2027,03:00,Fortuna Düsseldorf,Fortuna Köln,,
-23,13/02/2027,03:00,1. FC Saarbrücken,SV Meppen,,
-23,13/02/2027,03:00,1899 Hoffenheim II,SG Sonnenhof Großaspach,,
-23,13/02/2027,03:00,VfB Stuttgart II,Würzburger Kickers,,
-24,20/02/2027,03:00,Jahn Regensburg,Alemannia Aachen,,
-24,20/02/2027,03:00,MSV Duisburg,Fortuna Düsseldorf,,
-24,20/02/2027,03:00,Würzburger Kickers,Rot-Weiss Essen,,
-24,20/02/2027,03:00,SV Meppen,SC Verl,,
-24,20/02/2027,03:00,Waldhof Mannheim,SV Wehen Wiesbaden,,
-24,20/02/2027,03:00,Hansa Rostock,Viktoria Köln,,
-24,20/02/2027,03:00,Preußen Münster,VfB Stuttgart II,,
-24,20/02/2027,03:00,FC Ingolstadt 04,1. FC Saarbrücken,,
-24,20/02/2027,03:00,Fortuna Köln,1899 Hoffenheim II,,
-24,20/02/2027,03:00,SG Sonnenhof Großaspach,TSV Havelse,,
-25,27/02/2027,03:00,1899 Hoffenheim II,FC Ingolstadt 04,,
+4,04/09/2026,03:00,FC Ingolstadt 04,Alemannia Aachen,0-3,Final
+4,05/09/2026,03:00,Hansa Rostock,SV Wehen Wiesbaden,1-1,Final
+4,05/09/2026,03:00,Preußen Münster,TSV Havelse,2-1,Final
+4,05/09/2026,03:00,Waldhof Mannheim,SC Verl,0-1,Final
+4,05/09/2026,03:00,Jahn Regensburg,MSV Duisburg,1-2,Final
+4,05/09/2026,03:00,SV Meppen,1. FC Saarbrücken,1-6,Final
+4,05/09/2026,03:00,Rot-Weiss Essen,Viktoria Köln,1-0,Final
+4,06/09/2026,03:00,Würzburger Kickers,VfB Stuttgart II,1-2,Final
+4,06/09/2026,03:00,SG Sonnenhof Großaspach,TSG Hoffenheim II,1-0,Final
+4,06/09/2026,03:00,Fortuna Köln,Fortuna Düsseldorf,0-0,Final
+5,11/09/2026,03:00,Viktoria Köln,Hansa Rostock,4-0,Final
+5,12/09/2026,03:00,Fortuna Düsseldorf,MSV Duisburg,2-1,Final
+5,12/09/2026,03:00,Rot-Weiss Essen,Würzburger Kickers,6-2,Final
+5,12/09/2026,03:00,SC Verl,SV Meppen,2-1,Final
+5,12/09/2026,03:00,1. FC Saarbrücken,FC Ingolstadt 04,0-1,Final
+5,12/09/2026,03:00,TSV Havelse,SG Sonnenhof Großaspach,2-2,Final
+5,12/09/2026,03:00,Alemannia Aachen,Jahn Regensburg,2-2,Final
+5,13/09/2026,03:00,VfB Stuttgart II,Preußen Münster,1-2,Final
+5,13/09/2026,03:00,SV Wehen Wiesbaden,Waldhof Mannheim,0-1,Final
+5,13/09/2026,03:00,TSG Hoffenheim II,Fortuna Köln,2-2,Final
+6,15/09/2026,03:00,MSV Duisburg,TSV Havelse,2-1,Final
+6,15/09/2026,03:00,Jahn Regensburg,Fortuna Düsseldorf,1-2,Final
+6,15/09/2026,03:00,SV Meppen,Viktoria Köln,1-3,Final
+6,15/09/2026,03:00,SG Sonnenhof Großaspach,SC Verl,1-1,Final
+6,15/09/2026,03:00,Würzburger Kickers,Alemannia Aachen,1-0,Final
+6,16/09/2026,03:00,FC Ingolstadt 04,TSG Hoffenheim II,1-2,Final
+6,16/09/2026,03:00,Preußen Münster,1. FC Saarbrücken,3-3,Final
+6,16/09/2026,03:00,Hansa Rostock,VfB Stuttgart II,3-2,Final
+6,16/09/2026,03:00,Waldhof Mannheim,Rot-Weiss Essen,1-2,Final
+6,16/09/2026,03:00,Fortuna Köln,SV Wehen Wiesbaden,0-2,Final
+7,18/09/2026,03:00,SC Verl,Würzburger Kickers,2-1,Final
+7,19/09/2026,03:00,Alemannia Aachen,Fortuna Düsseldorf,1-0,Final
+7,19/09/2026,03:00,Viktoria Köln,FC Ingolstadt 04,3-0,Final
+7,19/09/2026,03:00,VfB Stuttgart II,Jahn Regensburg,3-3,Final
+7,19/09/2026,03:00,TSG Hoffenheim II,SV Meppen,1-0,Final
+7,19/09/2026,03:00,1. FC Saarbrücken,SG Sonnenhof Großaspach,2-1,Final
+7,20/09/2026,03:00,Rot-Weiss Essen,Hansa Rostock,1-1,Final
+7,20/09/2026,03:00,Waldhof Mannheim,Preußen Münster,2-0,Final
+7,20/09/2026,03:00,SV Wehen Wiesbaden,MSV Duisburg,1-4,Final
+7,25/09/2026,03:00,TSV Havelse,Fortuna Köln,1-3,Final
+8,09/10/2026,03:00,Preußen Münster,Rot-Weiss Essen,3-3,Final
+8,10/10/2026,03:00,Jahn Regensburg,TSV Havelse,5-0,Final
+8,10/10/2026,03:00,Fortuna Köln,1. FC Saarbrücken,0-0,Final
+8,10/10/2026,03:00,SV Meppen,VfB Stuttgart II,1-1,Final
+8,10/10/2026,03:00,SG Sonnenhof Großaspach,Waldhof Mannheim,1-5,Final
+8,10/10/2026,03:00,Würzburger Kickers,Hansa Rostock,0-2,Final
+8,10/10/2026,03:00,MSV Duisburg,TSG Hoffenheim II,3-2,Final
+8,11/10/2026,03:00,FC Ingolstadt 04,SV Wehen Wiesbaden,2-4,Final
+8,11/10/2026,03:00,Alemannia Aachen,Viktoria Köln,2-5,Final
+8,11/10/2026,03:00,Fortuna Düsseldorf,SC Verl,2-2,Final
+9,13/10/2026,03:00,Hansa Rostock,SV Meppen,0-2,Final
+9,13/10/2026,03:00,Rot-Weiss Essen,Fortuna Köln,2-0,Final
+9,13/10/2026,03:00,VfB Stuttgart II,TSG Hoffenheim II,3-2,Final
+9,13/10/2026,03:00,1. FC Saarbrücken,MSV Duisburg,2-4,Final
+9,13/10/2026,03:00,TSV Havelse,Würzburger Kickers,2-2,Final
+9,14/10/2026,03:00,Preußen Münster,Fortuna Düsseldorf,1-2,Final
+9,14/10/2026,03:00,SC Verl,Jahn Regensburg,2-2,Final
+9,14/10/2026,03:00,SV Wehen Wiesbaden,Alemannia Aachen,3-0,Final
+9,14/10/2026,03:00,Waldhof Mannheim,FC Ingolstadt 04,0-3,Final
+9,14/10/2026,03:00,Viktoria Köln,SG Sonnenhof Großaspach,2-2,Final
+10,16/10/2026,03:00,Fortuna Köln,VfB Stuttgart II,0-1,Final
+10,17/10/2026,03:00,Fortuna Düsseldorf,1. FC Saarbrücken,1-3,Final
+10,17/10/2026,03:00,FC Ingolstadt 04,Rot-Weiss Essen,1-0,Final
+10,17/10/2026,03:00,Jahn Regensburg,SV Wehen Wiesbaden,0-0,Final
+10,17/10/2026,03:00,SG Sonnenhof Großaspach,Preußen Münster,3-2,Final
+10,17/10/2026,03:00,Alemannia Aachen,Hansa Rostock,2-0,Final
+10,17/10/2026,03:00,Würzburger Kickers,Waldhof Mannheim,2-0,Final
+10,18/10/2026,03:00,TSG Hoffenheim II,SC Verl,2-1,Final
+10,18/10/2026,03:00,MSV Duisburg,Viktoria Köln,1-1,Final
+10,18/10/2026,03:00,SV Meppen,TSV Havelse,1-1,Final
+11,23/10/2026,03:00,Rot-Weiss Essen,Jahn Regensburg,1-0,Final
+11,24/10/2026,03:00,Viktoria Köln,SC Verl,3-1,Final
+11,24/10/2026,03:00,Hansa Rostock,Fortuna Düsseldorf,1-1,Final
+11,24/10/2026,03:00,SV Wehen Wiesbaden,SG Sonnenhof Großaspach,7-1,Final
+11,24/10/2026,03:00,FC Ingolstadt 04,MSV Duisburg,2-1,Final
+11,24/10/2026,03:00,SV Meppen,Würzburger Kickers,4-0,Final
+11,24/10/2026,03:00,VfB Stuttgart II,Alemannia Aachen,1-2,Final
+11,25/10/2026,03:00,TSV Havelse,1. FC Saarbrücken,3-2,Final
+11,25/10/2026,03:00,Preußen Münster,Fortuna Köln,1-0,Final
+11,25/10/2026,03:00,Waldhof Mannheim,TSG Hoffenheim II,4-1,Final
+12,30/10/2026,03:00,Fortuna Düsseldorf,SV Meppen,0-0,Final
+12,31/10/2026,03:00,TSG Hoffenheim II,Viktoria Köln,0-1,Final
+12,31/10/2026,03:00,MSV Duisburg,VfB Stuttgart II,3-3,Final
+12,31/10/2026,03:00,SC Verl,SV Wehen Wiesbaden,1-4,Final
+12,31/10/2026,03:00,Jahn Regensburg,Hansa Rostock,2-1,Final
+12,31/10/2026,03:00,TSV Havelse,FC Ingolstadt 04,1-1,Final
+12,31/10/2026,03:00,Fortuna Köln,Würzburger Kickers,1-2,Final
+12,01/11/2026,03:00,1. FC Saarbrücken,Waldhof Mannheim,2-1,Final
+12,01/11/2026,03:00,SG Sonnenhof Großaspach,Rot-Weiss Essen,0-1,Final
+12,01/11/2026,03:00,Alemannia Aachen,Preußen Münster,2-1,Final
+13,06/11/2026,03:00,Viktoria Köln,1. FC Saarbrücken,5-3,Final
+13,07/11/2026,03:00,Rot-Weiss Essen,Alemannia Aachen,1-0,Final
+13,07/11/2026,03:00,Hansa Rostock,SG Sonnenhof Großaspach,3-0,Final
+13,07/11/2026,03:00,SV Wehen Wiesbaden,TSV Havelse,3-0,Final
+13,07/11/2026,03:00,Waldhof Mannheim,Fortuna Köln,2-1,Final
+13,07/11/2026,03:00,FC Ingolstadt 04,Fortuna Düsseldorf,3-2,Final
+13,07/11/2026,03:00,Preußen Münster,MSV Duisburg,1-2,Final
+13,08/11/2026,03:00,SV Meppen,Jahn Regensburg,2-1,Final
+13,08/11/2026,03:00,VfB Stuttgart II,SC Verl,1-0,Final
+13,08/11/2026,03:00,Würzburger Kickers,TSG Hoffenheim II,0-1,Final
+14,20/11/2026,03:00,TSV Havelse,Viktoria Köln,1-6,Final
+14,21/11/2026,03:00,SC Verl,Rot-Weiss Essen,0-3,Final
+14,21/11/2026,03:00,Fortuna Düsseldorf,SG Sonnenhof Großaspach,3-1,Final
+14,21/11/2026,03:00,Jahn Regensburg,Würzburger Kickers,2-1,Final
+14,21/11/2026,03:00,TSG Hoffenheim II,Preußen Münster,4-0,Final
+14,21/11/2026,03:00,Fortuna Köln,SV Meppen,2-1,Final
+14,21/11/2026,03:00,Alemannia Aachen,Waldhof Mannheim,3-0,Final
+14,22/11/2026,03:00,VfB Stuttgart II,FC Ingolstadt 04,5-0,Final
+14,22/11/2026,03:00,1. FC Saarbrücken,SV Wehen Wiesbaden,2-1,Final
+14,22/11/2026,03:00,MSV Duisburg,Hansa Rostock,2-0,Final
+15,27/11/2026,03:00,Hansa Rostock,TSV Havelse,2-0,Final
+15,28/11/2026,03:00,Würzburger Kickers,Fortuna Düsseldorf,3-2,Final
+15,28/11/2026,03:00,Preußen Münster,SC Verl,0-0,Final
+15,28/11/2026,03:00,Rot-Weiss Essen,TSG Hoffenheim II,2-0,Final
+15,28/11/2026,03:00,Waldhof Mannheim,VfB Stuttgart II,1-1,Final
+15,28/11/2026,03:00,1. FC Saarbrücken,Alemannia Aachen,0-1,Final
+15,28/11/2026,03:00,SG Sonnenhof Großaspach,MSV Duisburg,1-2,Final
+15,29/11/2026,03:00,Viktoria Köln,Fortuna Köln,4-1,Final
+15,29/11/2026,03:00,SV Wehen Wiesbaden,SV Meppen,1-1,Final
+15,29/11/2026,03:00,FC Ingolstadt 04,Jahn Regensburg,1-1,Final
+16,04/12/2026,03:00,MSV Duisburg,Waldhof Mannheim,3-1,Final
+16,05/12/2026,03:00,SC Verl,FC Ingolstadt 04,2-1,Final
+16,05/12/2026,03:00,VfB Stuttgart II,SG Sonnenhof Großaspach,0-4,Final
+16,05/12/2026,03:00,Fortuna Köln,Hansa Rostock,1-2,Final
+16,05/12/2026,03:00,SV Meppen,Rot-Weiss Essen,0-1,Final
+16,05/12/2026,03:00,Würzburger Kickers,Viktoria Köln,1-4,Final
+16,05/12/2026,03:00,Fortuna Düsseldorf,SV Wehen Wiesbaden,0-0,Final
+16,06/12/2026,03:00,Jahn Regensburg,Preußen Münster,1-1,Final
+16,06/12/2026,03:00,TSG Hoffenheim II,1. FC Saarbrücken,2-1,Final
+16,06/12/2026,03:00,Alemannia Aachen,TSV Havelse,5-1,Final
+17,11/12/2026,03:00,Viktoria Köln,Fortuna Düsseldorf,1-0,Final
+17,12/12/2026,03:00,Rot-Weiss Essen,MSV Duisburg,2-1,Final
+17,12/12/2026,03:00,SV Wehen Wiesbaden,VfB Stuttgart II,3-1,Final
+17,12/12/2026,03:00,Waldhof Mannheim,Jahn Regensburg,1-0,Final
+17,12/12/2026,03:00,1. FC Saarbrücken,Würzburger Kickers,3-1,Final
+17,12/12/2026,03:00,TSV Havelse,TSG Hoffenheim II,1-0,Final
+17,12/12/2026,03:00,Preußen Münster,SV Meppen,2-1,Final
+17,13/12/2026,03:00,SG Sonnenhof Großaspach,Alemannia Aachen,0-1,Final
+17,13/12/2026,03:00,FC Ingolstadt 04,Fortuna Köln,2-0,Final
+17,13/12/2026,03:00,Hansa Rostock,SC Verl,1-1,Final
+18,18/12/2026,03:00,Viktoria Köln,Waldhof Mannheim,1-0,Final
+18,19/12/2026,03:00,TSG Hoffenheim II,SV Wehen Wiesbaden,1-0,Final
+18,19/12/2026,03:00,MSV Duisburg,Alemannia Aachen,3-3,Final
+18,19/12/2026,03:00,Hansa Rostock,Preußen Münster,0-1,Final
+18,19/12/2026,03:00,Jahn Regensburg,Fortuna Köln,1-3,Final
+18,19/12/2026,03:00,Würzburger Kickers,SG Sonnenhof Großaspach,1-3,Final
+18,19/12/2026,03:00,SV Meppen,FC Ingolstadt 04,0-2,Final
+18,20/12/2026,03:00,VfB Stuttgart II,1. FC Saarbrücken,0-2,Final
+18,20/12/2026,03:00,SC Verl,TSV Havelse,4-3,Final
+18,20/12/2026,03:00,Fortuna Düsseldorf,Rot-Weiss Essen,2-1,Final
+19,15/01/2027,12:00,Alemannia Aachen,TSG Hoffenheim II,,
+19,16/01/2027,07:00,Rot-Weiss Essen,VfB Stuttgart II,,
+19,16/01/2027,07:00,Waldhof Mannheim,SV Meppen,,
+19,16/01/2027,07:00,FC Ingolstadt 04,Hansa Rostock,,
+19,16/01/2027,07:00,1. FC Saarbrücken,SC Verl,,
+19,16/01/2027,07:00,Preußen Münster,Würzburger Kickers,,
+19,16/01/2027,09:30,Fortuna Köln,MSV Duisburg,,
+19,17/01/2027,06:30,SG Sonnenhof Großaspach,Jahn Regensburg,,
+19,17/01/2027,09:30,TSV Havelse,Fortuna Düsseldorf,,
+19,17/01/2027,12:30,SV Wehen Wiesbaden,Viktoria Köln,,
+20,22/01/2027,12:00,Rot-Weiss Essen,1. FC Saarbrücken,,
+20,23/01/2027,07:00,Fortuna Düsseldorf,Waldhof Mannheim,,
+20,23/01/2027,07:00,Jahn Regensburg,Viktoria Köln,,
+20,23/01/2027,07:00,VfB Stuttgart II,TSV Havelse,,
+20,23/01/2027,07:00,SC Verl,Alemannia Aachen,,
+20,23/01/2027,07:00,Fortuna Köln,SG Sonnenhof Großaspach,,
+20,23/01/2027,09:30,Hansa Rostock,TSG Hoffenheim II,,
+20,24/01/2027,06:30,Preußen Münster,SV Wehen Wiesbaden,,
+20,24/01/2027,09:30,SV Meppen,MSV Duisburg,,
+20,24/01/2027,12:30,Würzburger Kickers,FC Ingolstadt 04,,
+21,29/01/2027,12:00,TSG Hoffenheim II,Fortuna Düsseldorf,,
+21,30/01/2027,07:00,Waldhof Mannheim,Hansa Rostock,,
+21,30/01/2027,07:00,Viktoria Köln,VfB Stuttgart II,,
+21,30/01/2027,07:00,Alemannia Aachen,Fortuna Köln,,
+21,30/01/2027,07:00,SG Sonnenhof Großaspach,SV Meppen,,
+21,30/01/2027,07:00,SV Wehen Wiesbaden,Würzburger Kickers,,
+21,30/01/2027,09:30,FC Ingolstadt 04,Preußen Münster,,
+21,31/01/2027,06:30,TSV Havelse,Rot-Weiss Essen,,
+21,31/01/2027,09:30,1. FC Saarbrücken,Jahn Regensburg,,
+21,31/01/2027,12:30,MSV Duisburg,SC Verl,,
+22,05/02/2027,12:00,Fortuna Köln,SC Verl,,
+22,06/02/2027,07:00,Waldhof Mannheim,TSV Havelse,,
+22,06/02/2027,07:00,Würzburger Kickers,MSV Duisburg,,
+22,06/02/2027,07:00,SV Meppen,Alemannia Aachen,,
+22,06/02/2027,07:00,Rot-Weiss Essen,SV Wehen Wiesbaden,,
+22,06/02/2027,07:00,Jahn Regensburg,TSG Hoffenheim II,,
+22,06/02/2027,09:30,Hansa Rostock,1. FC Saarbrücken,,
+22,07/02/2027,06:30,FC Ingolstadt 04,SG Sonnenhof Großaspach,,
+22,07/02/2027,09:30,VfB Stuttgart II,Fortuna Düsseldorf,,
+22,07/02/2027,12:30,Preußen Münster,Viktoria Köln,,
+23,12/02/2027,12:00,1. FC Saarbrücken,SV Meppen,,
+23,13/02/2027,07:00,SV Wehen Wiesbaden,Hansa Rostock,,
+23,13/02/2027,07:00,TSV Havelse,Preußen Münster,,
+23,13/02/2027,07:00,SC Verl,Waldhof Mannheim,,
+23,13/02/2027,07:00,Fortuna Düsseldorf,Fortuna Köln,,
+23,13/02/2027,07:00,VfB Stuttgart II,Würzburger Kickers,,
+23,13/02/2027,09:30,Alemannia Aachen,FC Ingolstadt 04,,
+23,14/02/2027,06:30,MSV Duisburg,Jahn Regensburg,,
+23,14/02/2027,09:30,Viktoria Köln,Rot-Weiss Essen,,
+23,14/02/2027,12:30,TSG Hoffenheim II,SG Sonnenhof Großaspach,,
+24,19/02/2027,12:00,MSV Duisburg,Fortuna Düsseldorf,,
+24,20/02/2027,07:00,Hansa Rostock,Viktoria Köln,,
+24,20/02/2027,07:00,Preußen Münster,VfB Stuttgart II,,
+24,20/02/2027,07:00,FC Ingolstadt 04,1. FC Saarbrücken,,
+24,20/02/2027,07:00,Fortuna Köln,TSG Hoffenheim II,,
+24,20/02/2027,07:00,SG Sonnenhof Großaspach,TSV Havelse,,
+24,20/02/2027,09:30,Würzburger Kickers,Rot-Weiss Essen,,
+24,21/02/2027,06:30,Jahn Regensburg,Alemannia Aachen,,
+24,21/02/2027,09:30,SV Meppen,SC Verl,,
+24,21/02/2027,12:30,Waldhof Mannheim,SV Wehen Wiesbaden,,
+25,27/02/2027,03:00,TSG Hoffenheim II,FC Ingolstadt 04,,
 25,27/02/2027,03:00,1. FC Saarbrücken,Preußen Münster,,
 25,27/02/2027,03:00,TSV Havelse,MSV Duisburg,,
 25,27/02/2027,03:00,VfB Stuttgart II,Hansa Rostock,,
@@ -256,11 +256,11 @@
 26,02/03/2027,03:00,Preußen Münster,Waldhof Mannheim,,
 26,02/03/2027,03:00,FC Ingolstadt 04,Viktoria Köln,,
 26,02/03/2027,03:00,Jahn Regensburg,VfB Stuttgart II,,
-26,02/03/2027,03:00,SV Meppen,1899 Hoffenheim II,,
+26,02/03/2027,03:00,SV Meppen,TSG Hoffenheim II,,
 26,02/03/2027,03:00,Fortuna Köln,TSV Havelse,,
 26,02/03/2027,03:00,SG Sonnenhof Großaspach,1. FC Saarbrücken,,
 27,06/03/2027,03:00,Rot-Weiss Essen,Preußen Münster,,
-27,06/03/2027,03:00,1899 Hoffenheim II,MSV Duisburg,,
+27,06/03/2027,03:00,TSG Hoffenheim II,MSV Duisburg,,
 27,06/03/2027,03:00,Viktoria Köln,Alemannia Aachen,,
 27,06/03/2027,03:00,SV Wehen Wiesbaden,FC Ingolstadt 04,,
 27,06/03/2027,03:00,TSV Havelse,Jahn Regensburg,,
@@ -276,14 +276,14 @@
 28,13/03/2027,03:00,Alemannia Aachen,SV Wehen Wiesbaden,,
 28,13/03/2027,03:00,FC Ingolstadt 04,Waldhof Mannheim,,
 28,13/03/2027,03:00,SG Sonnenhof Großaspach,Viktoria Köln,,
-28,13/03/2027,03:00,1899 Hoffenheim II,VfB Stuttgart II,,
+28,13/03/2027,03:00,TSG Hoffenheim II,VfB Stuttgart II,,
 28,13/03/2027,03:00,MSV Duisburg,1. FC Saarbrücken,,
 28,13/03/2027,03:00,Würzburger Kickers,TSV Havelse,,
 29,16/03/2027,03:00,1. FC Saarbrücken,Fortuna Düsseldorf,,
 29,16/03/2027,03:00,Viktoria Köln,MSV Duisburg,,
 29,16/03/2027,03:00,Rot-Weiss Essen,FC Ingolstadt 04,,
 29,16/03/2027,03:00,SV Wehen Wiesbaden,Jahn Regensburg,,
-29,16/03/2027,03:00,SC Verl,1899 Hoffenheim II,,
+29,16/03/2027,03:00,SC Verl,TSG Hoffenheim II,,
 29,16/03/2027,03:00,VfB Stuttgart II,Fortuna Köln,,
 29,16/03/2027,03:00,TSV Havelse,SV Meppen,,
 29,16/03/2027,03:00,Preußen Münster,SG Sonnenhof Großaspach,,
@@ -294,12 +294,12 @@
 30,20/03/2027,03:00,Jahn Regensburg,Rot-Weiss Essen,,
 30,20/03/2027,03:00,Fortuna Düsseldorf,Hansa Rostock,,
 30,20/03/2027,03:00,SG Sonnenhof Großaspach,SV Wehen Wiesbaden,,
-30,20/03/2027,03:00,1899 Hoffenheim II,Waldhof Mannheim,,
+30,20/03/2027,03:00,TSG Hoffenheim II,Waldhof Mannheim,,
 30,20/03/2027,03:00,MSV Duisburg,FC Ingolstadt 04,,
 30,20/03/2027,03:00,Alemannia Aachen,VfB Stuttgart II,,
 30,20/03/2027,03:00,1. FC Saarbrücken,TSV Havelse,,
 30,20/03/2027,03:00,Würzburger Kickers,SV Meppen,,
-31,03/04/2027,03:00,Viktoria Köln,1899 Hoffenheim II,,
+31,03/04/2027,03:00,Viktoria Köln,TSG Hoffenheim II,,
 31,03/04/2027,03:00,SV Meppen,Fortuna Düsseldorf,,
 31,03/04/2027,03:00,VfB Stuttgart II,MSV Duisburg,,
 31,03/04/2027,03:00,Preußen Münster,Alemannia Aachen,,
@@ -318,7 +318,7 @@
 32,10/04/2027,03:00,Fortuna Düsseldorf,FC Ingolstadt 04,,
 32,10/04/2027,03:00,SC Verl,VfB Stuttgart II,,
 32,10/04/2027,03:00,Jahn Regensburg,SV Meppen,,
-32,10/04/2027,03:00,1899 Hoffenheim II,Würzburger Kickers,,
+32,10/04/2027,03:00,TSG Hoffenheim II,Würzburger Kickers,,
 33,17/04/2027,03:00,Rot-Weiss Essen,SC Verl,,
 33,17/04/2027,03:00,SG Sonnenhof Großaspach,Fortuna Düsseldorf,,
 33,17/04/2027,03:00,Hansa Rostock,MSV Duisburg,,
@@ -326,12 +326,12 @@
 33,17/04/2027,03:00,Würzburger Kickers,Jahn Regensburg,,
 33,17/04/2027,03:00,FC Ingolstadt 04,VfB Stuttgart II,,
 33,17/04/2027,03:00,SV Wehen Wiesbaden,1. FC Saarbrücken,,
-33,17/04/2027,03:00,Preußen Münster,1899 Hoffenheim II,,
+33,17/04/2027,03:00,Preußen Münster,TSG Hoffenheim II,,
 33,17/04/2027,03:00,Viktoria Köln,TSV Havelse,,
 33,17/04/2027,03:00,SV Meppen,Fortuna Köln,,
 34,24/04/2027,03:00,Fortuna Düsseldorf,Würzburger Kickers,,
 34,24/04/2027,03:00,SC Verl,Preußen Münster,,
-34,24/04/2027,03:00,1899 Hoffenheim II,Rot-Weiss Essen,,
+34,24/04/2027,03:00,TSG Hoffenheim II,Rot-Weiss Essen,,
 34,24/04/2027,03:00,TSV Havelse,Hansa Rostock,,
 34,24/04/2027,03:00,SV Meppen,SV Wehen Wiesbaden,,
 34,24/04/2027,03:00,VfB Stuttgart II,Waldhof Mannheim,,
@@ -344,7 +344,7 @@
 35,27/04/2027,03:00,FC Ingolstadt 04,SC Verl,,
 35,27/04/2027,03:00,Preußen Münster,Jahn Regensburg,,
 35,27/04/2027,03:00,SG Sonnenhof Großaspach,VfB Stuttgart II,,
-35,27/04/2027,03:00,1. FC Saarbrücken,1899 Hoffenheim II,,
+35,27/04/2027,03:00,1. FC Saarbrücken,TSG Hoffenheim II,,
 35,27/04/2027,03:00,Hansa Rostock,Fortuna Köln,,
 35,27/04/2027,03:00,Rot-Weiss Essen,SV Meppen,,
 35,27/04/2027,03:00,Viktoria Köln,Würzburger Kickers,,
@@ -357,9 +357,9 @@
 36,08/05/2027,03:00,Fortuna Düsseldorf,Viktoria Köln,,
 36,08/05/2027,03:00,Fortuna Köln,FC Ingolstadt 04,,
 36,08/05/2027,03:00,Würzburger Kickers,1. FC Saarbrücken,,
-36,08/05/2027,03:00,1899 Hoffenheim II,TSV Havelse,,
+36,08/05/2027,03:00,TSG Hoffenheim II,TSV Havelse,,
 36,08/05/2027,03:00,Alemannia Aachen,SG Sonnenhof Großaspach,,
-37,15/05/2027,03:00,SV Wehen Wiesbaden,1899 Hoffenheim II,,
+37,15/05/2027,03:00,SV Wehen Wiesbaden,TSG Hoffenheim II,,
 37,15/05/2027,03:00,Rot-Weiss Essen,Fortuna Düsseldorf,,
 37,15/05/2027,03:00,Alemannia Aachen,MSV Duisburg,,
 37,15/05/2027,03:00,Preußen Münster,Hansa Rostock,,
@@ -370,7 +370,7 @@
 37,15/05/2027,03:00,FC Ingolstadt 04,SV Meppen,,
 37,15/05/2027,03:00,SG Sonnenhof Großaspach,Würzburger Kickers,,
 38,22/05/2027,03:00,VfB Stuttgart II,Rot-Weiss Essen,,
-38,22/05/2027,03:00,1899 Hoffenheim II,Alemannia Aachen,,
+38,22/05/2027,03:00,TSG Hoffenheim II,Alemannia Aachen,,
 38,22/05/2027,03:00,Viktoria Köln,SV Wehen Wiesbaden,,
 38,22/05/2027,03:00,SV Meppen,Waldhof Mannheim,,
 38,22/05/2027,03:00,Hansa Rostock,FC Ingolstadt 04,,

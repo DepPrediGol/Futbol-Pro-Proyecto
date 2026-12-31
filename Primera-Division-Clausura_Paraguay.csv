@@ -1,0 +1,133 @@
+﻿matchday,date,time,home_team,away_team,result,status
+1,24/07/2026,03:00,2 de Mayo,Club Rubio Ñu,1-0,Final
+1,24/07/2026,03:00,Cerro Porteño,Sportivo Trinidense,1-2,Final
+1,25/07/2026,03:00,Deportivo Recoleta,San Lorenzo,1-1,Final
+1,25/07/2026,03:00,Sportivo Ameliano,Club Nacional,1-1,Final
+1,26/07/2026,03:00,Club Olimpia,Libertad,0-1,Final
+1,26/07/2026,03:00,Guaraní,Sportivo Luqueño,1-2,Final
+2,28/07/2026,03:00,Club Rubio Ñu,Sportivo Ameliano,1-1,Final
+2,28/07/2026,03:00,2 de Mayo,Cerro Porteño,2-1,Final
+2,29/07/2026,03:00,Sportivo Luqueño,Sportivo Trinidense,1-4,Final
+2,29/07/2026,03:00,Club Nacional,Club Olimpia,2-0,Final
+2,30/07/2026,03:00,San Lorenzo,Guaraní,0-1,Final
+2,30/07/2026,03:00,Libertad,Deportivo Recoleta,4-1,Final
+3,01/08/2026,03:00,Sportivo Ameliano,2 de Mayo,1-1,Final
+3,01/08/2026,03:00,Cerro Porteño,Sportivo Luqueño,3-0,Final
+3,02/08/2026,03:00,Club Olimpia,Club Rubio Ñu,5-0,Final
+3,02/08/2026,03:00,Guaraní,Libertad,2-1,Final
+3,03/08/2026,03:00,Sportivo Trinidense,San Lorenzo,3-0,Final
+3,03/08/2026,03:00,Deportivo Recoleta,Club Nacional,3-2,Final
+4,07/08/2026,03:00,Club Rubio Ñu,Deportivo Recoleta,1-3,Final
+4,08/08/2026,03:00,Sportivo Ameliano,Cerro Porteño,1-0,Final
+4,08/08/2026,03:00,2 de Mayo,Club Olimpia,1-0,Final
+4,09/08/2026,03:00,San Lorenzo,Sportivo Luqueño,0-2,Final
+4,09/08/2026,03:00,Club Nacional,Guaraní,0-0,Final
+4,10/08/2026,03:00,Libertad,Sportivo Trinidense,2-1,Final
+5,14/08/2026,03:00,Deportivo Recoleta,2 de Mayo,1-2,Final
+5,15/08/2026,03:00,Guaraní,Club Rubio Ñu,2-3,Final
+5,15/08/2026,03:00,Sportivo Trinidense,Club Nacional,1-1,Final
+5,16/08/2026,03:00,Cerro Porteño,San Lorenzo,1-0,Final
+5,16/08/2026,03:00,Sportivo Luqueño,Libertad,1-2,Final
+5,16/08/2026,03:00,Club Olimpia,Sportivo Ameliano,2-1,Final
+6,21/08/2026,03:00,Club Rubio Ñu,Sportivo Trinidense,0-0,Final
+6,22/08/2026,03:00,Sportivo Ameliano,Deportivo Recoleta,3-1,Final
+6,23/08/2026,03:00,Club Olimpia,Cerro Porteño,2-1,Final
+6,24/08/2026,03:00,Club Nacional,Sportivo Luqueño,2-0,Final
+6,24/08/2026,03:00,Libertad,San Lorenzo,1-0,Final
+6,25/08/2026,03:00,2 de Mayo,Guaraní,0-0,Final
+7,28/08/2026,03:00,Sportivo Luqueño,Club Rubio Ñu,2-1,Final
+7,28/08/2026,03:00,San Lorenzo,Club Nacional,0-3,Final
+7,29/08/2026,03:00,Sportivo Trinidense,2 de Mayo,0-1,Final
+7,29/08/2026,03:00,Deportivo Recoleta,Club Olimpia,1-2,Final
+7,30/08/2026,03:00,Cerro Porteño,Libertad,1-1,Final
+7,30/08/2026,03:00,Guaraní,Sportivo Ameliano,1-1,Final
+8,01/09/2026,03:00,Club Rubio Ñu,San Lorenzo,3-1,Final
+8,01/09/2026,03:00,2 de Mayo,Sportivo Luqueño,2-2,Final
+8,02/09/2026,03:00,Sportivo Ameliano,Sportivo Trinidense,0-3,Final
+8,02/09/2026,03:00,Club Nacional,Libertad,3-0,Final
+8,02/09/2026,03:00,Club Olimpia,Guaraní,1-1,Final
+8,03/09/2026,03:00,Deportivo Recoleta,Cerro Porteño,1-3,Final
+9,05/09/2026,03:00,San Lorenzo,2 de Mayo,1-2,Final
+9,06/09/2026,03:00,Sportivo Trinidense,Club Olimpia,1-2,Final
+9,06/09/2026,03:00,Libertad,Club Rubio Ñu,4-2,Final
+9,06/09/2026,03:00,Sportivo Luqueño,Sportivo Ameliano,1-2,Final
+9,07/09/2026,03:00,Guaraní,Deportivo Recoleta,2-0,Final
+9,07/09/2026,03:00,Cerro Porteño,Club Nacional,1-0,Final
+10,11/09/2026,03:00,Sportivo Ameliano,San Lorenzo,1-0,Final
+10,11/09/2026,03:00,2 de Mayo,Libertad,0-2,Final
+10,12/09/2026,03:00,Guaraní,Cerro Porteño,1-1,Final
+10,12/09/2026,03:00,Deportivo Recoleta,Sportivo Trinidense,1-3,Final
+10,13/09/2026,03:00,Club Olimpia,Sportivo Luqueño,3-0,Final
+10,13/09/2026,03:00,Club Rubio Ñu,Club Nacional,0-1,Final
+11,18/09/2026,03:00,Sportivo Trinidense,Guaraní,0-1,Final
+11,18/09/2026,03:00,Club Nacional,2 de Mayo,3-0,Final
+11,19/09/2026,03:00,Libertad,Sportivo Ameliano,1-1,Final
+11,19/09/2026,03:00,Cerro Porteño,Club Rubio Ñu,1-0,Final
+11,20/09/2026,03:00,San Lorenzo,Club Olimpia,0-3,Final
+11,20/09/2026,03:00,Sportivo Luqueño,Deportivo Recoleta,1-0,Final
+12,25/09/2026,03:00,Sportivo Luqueño,Guaraní,0-1,Final
+12,26/09/2026,03:00,Club Nacional,Sportivo Ameliano,1-1,Final
+12,26/09/2026,03:00,Club Rubio Ñu,2 de Mayo,2-2,Final
+12,27/09/2026,03:00,Sportivo Trinidense,Cerro Porteño,2-1,Final
+12,28/09/2026,03:00,San Lorenzo,Deportivo Recoleta,0-0,Final
+12,29/09/2026,03:00,Libertad,Club Olimpia,0-1,Final
+13,03/10/2026,03:00,Guaraní,San Lorenzo,1-1,Final
+13,04/10/2026,03:00,Deportivo Recoleta,Libertad,1-2,Final
+13,05/10/2026,03:00,Sportivo Trinidense,Sportivo Luqueño,3-2,Final
+13,06/10/2026,03:00,Cerro Porteño,2 de Mayo,0-2,Final
+13,06/10/2026,03:00,Sportivo Ameliano,Club Rubio Ñu,1-2,Final
+13,07/10/2026,03:00,Club Olimpia,Club Nacional,1-1,Final
+14,10/10/2026,03:00,San Lorenzo,Sportivo Trinidense,1-1,Final
+14,11/10/2026,03:00,Sportivo Luqueño,Cerro Porteño,0-3,Final
+14,11/10/2026,03:00,Club Rubio Ñu,Club Olimpia,0-0,Final
+14,12/10/2026,03:00,Libertad,Guaraní,2-2,Final
+14,12/10/2026,03:00,2 de Mayo,Sportivo Ameliano,1-0,Final
+14,13/10/2026,03:00,Club Nacional,Deportivo Recoleta,1-0,Final
+15,17/10/2026,03:00,Deportivo Recoleta,Club Rubio Ñu,1-0,Final
+15,17/10/2026,03:00,Guaraní,Club Nacional,0-2,Final
+15,18/10/2026,03:00,Club Olimpia,2 de Mayo,3-0,Final
+15,18/10/2026,03:00,Cerro Porteño,Sportivo Ameliano,2-2,Final
+15,19/10/2026,03:00,Sportivo Trinidense,Libertad,1-0,Final
+15,19/10/2026,03:00,Sportivo Luqueño,San Lorenzo,3-2,Final
+16,23/10/2026,03:00,Club Rubio Ñu,Guaraní,0-2,Final
+16,24/10/2026,03:00,Libertad,Sportivo Luqueño,1-0,Final
+16,24/10/2026,03:00,Club Nacional,Sportivo Trinidense,0-1,Final
+16,25/10/2026,03:00,2 de Mayo,Deportivo Recoleta,1-1,Final
+16,25/10/2026,03:00,Sportivo Ameliano,Club Olimpia,2-3,Final
+16,25/10/2026,03:00,San Lorenzo,Cerro Porteño,1-3,Final
+17,30/10/2026,03:00,Guaraní,2 de Mayo,1-0,Final
+17,30/10/2026,03:00,Sportivo Trinidense,Club Rubio Ñu,2-4,Final
+17,31/10/2026,03:00,Deportivo Recoleta,Sportivo Ameliano,3-0,Final
+17,31/10/2026,03:00,Sportivo Luqueño,Club Nacional,0-3,Final
+17,31/10/2026,03:00,San Lorenzo,Libertad,2-1,Final
+17,01/11/2026,03:00,Cerro Porteño,Club Olimpia,0-2,Final
+18,03/11/2026,03:00,2 de Mayo,Sportivo Trinidense,0-0,Final
+18,03/11/2026,03:00,Club Nacional,San Lorenzo,0-2,Final
+18,04/11/2026,03:00,Libertad,Cerro Porteño,0-1,Final
+18,04/11/2026,03:00,Sportivo Ameliano,Guaraní,0-1,Final
+18,05/11/2026,03:00,Club Olimpia,Deportivo Recoleta,4-1,Final
+18,05/11/2026,03:00,Club Rubio Ñu,Sportivo Luqueño,0-5,Final
+19,07/11/2026,03:00,Guaraní,Club Olimpia,1-3,Final
+19,07/11/2026,03:00,Libertad,Club Nacional,3-0,Final
+19,08/11/2026,03:00,Cerro Porteño,Deportivo Recoleta,1-1,Final
+19,08/11/2026,03:00,Sportivo Trinidense,Sportivo Ameliano,3-0,Final
+19,09/11/2026,03:00,San Lorenzo,Club Rubio Ñu,2-2,Final
+19,09/11/2026,03:00,Sportivo Luqueño,2 de Mayo,3-0,Final
+20,20/11/2026,03:00,Sportivo Ameliano,Sportivo Luqueño,1-0,Final
+20,21/11/2026,03:00,Deportivo Recoleta,Guaraní,2-2,Final
+20,22/11/2026,03:00,Club Rubio Ñu,Libertad,1-2,Final
+20,22/11/2026,03:00,Club Olimpia,Sportivo Trinidense,2-1,Final
+20,23/11/2026,03:00,2 de Mayo,San Lorenzo,1-1,Final
+20,24/11/2026,03:00,Club Nacional,Cerro Porteño,2-0,Final
+21,27/11/2026,03:00,Club Nacional,Club Rubio Ñu,3-1,Final
+21,28/11/2026,03:00,Sportivo Luqueño,Club Olimpia,1-2,Final
+21,29/11/2026,03:00,Sportivo Trinidense,Deportivo Recoleta,1-2,Final
+21,29/11/2026,03:00,Cerro Porteño,Guaraní,0-2,Final
+21,30/11/2026,03:00,San Lorenzo,Sportivo Ameliano,4-1,Final
+21,30/11/2026,03:00,Libertad,2 de Mayo,3-1,Final
+22,02/12/2026,03:00,Deportivo Recoleta,Sportivo Luqueño,1-3,Final
+22,03/12/2026,03:00,Club Rubio Ñu,Cerro Porteño,2-3,Final
+22,04/12/2026,03:00,Club Olimpia,San Lorenzo,3-1,Final
+22,05/12/2026,03:00,Guaraní,Sportivo Trinidense,1-1,Final
+22,05/12/2026,03:00,2 de Mayo,Club Nacional,1-2,Final
+22,05/12/2026,03:00,Sportivo Ameliano,Libertad,1-1,Final

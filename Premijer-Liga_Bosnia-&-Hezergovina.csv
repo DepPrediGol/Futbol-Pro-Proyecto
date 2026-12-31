@@ -7,8 +7,8 @@
 2,14/08/2026,03:00,Čelik Zenica,Široki Brijeg,1-2,Final
 2,16/08/2026,03:00,BSK Banja Luka,Velež Mostar,2-0,Final
 2,16/08/2026,03:00,Radnik Bijeljina,Zrinjski Mostar,1-5,Final
-2,17/08/2026,03:00,Sloga Doboj,Borac Banja Luka,,
-2,09/09/2026,10:00,Željezničar Sarajevo,FK Sarajevo,,
+2,09/09/2026,03:00,Željezničar Sarajevo,FK Sarajevo,2-0,Final
+2,16/09/2026,03:00,Sloga Doboj,Borac Banja Luka,1-2,Final
 3,21/08/2026,03:00,FK Sarajevo,BSK Banja Luka,1-0,Final
 3,22/08/2026,03:00,Široki Brijeg,Radnik Bijeljina,2-1,Final
 3,22/08/2026,03:00,Velež Mostar,Sloga Doboj,2-0,Final
@@ -19,151 +19,151 @@
 4,29/08/2026,03:00,Željezničar Sarajevo,Široki Brijeg,1-1,Final
 4,29/08/2026,03:00,FK Sarajevo,Zrinjski Mostar,0-1,Final
 4,30/08/2026,03:00,Radnik Bijeljina,Borac Banja Luka,2-2,Final
-5,02/09/2026,03:00,Borac Banja Luka,Željezničar Sarajevo,,
-5,02/09/2026,03:00,Široki Brijeg,FK Sarajevo,,
-5,02/09/2026,03:00,Sloga Doboj,Čelik Zenica,,
-5,02/09/2026,03:00,Velež Mostar,Radnik Bijeljina,,
-5,02/09/2026,03:00,Zrinjski Mostar,BSK Banja Luka,,
-6,05/09/2026,03:00,BSK Banja Luka,Čelik Zenica,,
-6,05/09/2026,03:00,FK Sarajevo,Borac Banja Luka,,
-6,05/09/2026,03:00,Radnik Bijeljina,Sloga Doboj,,
-6,05/09/2026,03:00,Željezničar Sarajevo,Velež Mostar,,
-6,05/09/2026,03:00,Zrinjski Mostar,Široki Brijeg,,
-7,12/09/2026,03:00,Borac Banja Luka,Zrinjski Mostar,,
-7,12/09/2026,03:00,Čelik Zenica,Radnik Bijeljina,,
-7,12/09/2026,03:00,Široki Brijeg,BSK Banja Luka,,
-7,12/09/2026,03:00,Sloga Doboj,Željezničar Sarajevo,,
-7,12/09/2026,03:00,Velež Mostar,FK Sarajevo,,
-8,19/09/2026,03:00,BSK Banja Luka,Radnik Bijeljina,,
-8,19/09/2026,03:00,FK Sarajevo,Sloga Doboj,,
-8,19/09/2026,03:00,Široki Brijeg,Borac Banja Luka,,
-8,19/09/2026,03:00,Željezničar Sarajevo,Čelik Zenica,,
-8,19/09/2026,03:00,Zrinjski Mostar,Velež Mostar,,
-9,10/10/2026,03:00,Borac Banja Luka,BSK Banja Luka,,
-9,10/10/2026,03:00,Čelik Zenica,FK Sarajevo,,
-9,10/10/2026,03:00,Radnik Bijeljina,Željezničar Sarajevo,,
-9,10/10/2026,03:00,Sloga Doboj,Zrinjski Mostar,,
-9,10/10/2026,03:00,Velež Mostar,Široki Brijeg,,
-10,17/10/2026,10:00,BSK Banja Luka,Željezničar Sarajevo,,
-10,17/10/2026,10:00,Čelik Zenica,Zrinjski Mostar,,
-10,17/10/2026,10:00,Radnik Bijeljina,FK Sarajevo,,
-10,17/10/2026,10:00,Sloga Doboj,Široki Brijeg,,
-10,17/10/2026,10:00,Velež Mostar,Borac Banja Luka,,
-11,24/10/2026,10:00,Borac Banja Luka,Sloga Doboj,,
-11,24/10/2026,10:00,FK Sarajevo,Željezničar Sarajevo,,
-11,24/10/2026,10:00,Široki Brijeg,Čelik Zenica,,
-11,24/10/2026,10:00,Velež Mostar,BSK Banja Luka,,
-11,24/10/2026,10:00,Zrinjski Mostar,Radnik Bijeljina,,
-12,31/10/2026,10:00,BSK Banja Luka,FK Sarajevo,,
-12,31/10/2026,10:00,Čelik Zenica,Borac Banja Luka,,
-12,31/10/2026,10:00,Radnik Bijeljina,Široki Brijeg,,
-12,31/10/2026,10:00,Sloga Doboj,Velež Mostar,,
-12,31/10/2026,10:00,Željezničar Sarajevo,Zrinjski Mostar,,
-13,07/11/2026,10:00,Borac Banja Luka,Radnik Bijeljina,,
-13,07/11/2026,10:00,Široki Brijeg,Željezničar Sarajevo,,
-13,07/11/2026,10:00,Sloga Doboj,BSK Banja Luka,,
-13,07/11/2026,10:00,Velež Mostar,Čelik Zenica,,
-13,07/11/2026,10:00,Zrinjski Mostar,FK Sarajevo,,
-14,21/11/2026,10:00,BSK Banja Luka,Zrinjski Mostar,,
-14,21/11/2026,10:00,Čelik Zenica,Sloga Doboj,,
-14,21/11/2026,10:00,FK Sarajevo,Široki Brijeg,,
-14,21/11/2026,10:00,Radnik Bijeljina,Velež Mostar,,
-14,21/11/2026,10:00,Željezničar Sarajevo,Borac Banja Luka,,
-15,28/11/2026,10:00,Borac Banja Luka,FK Sarajevo,,
-15,28/11/2026,10:00,Čelik Zenica,BSK Banja Luka,,
-15,28/11/2026,10:00,Široki Brijeg,Zrinjski Mostar,,
-15,28/11/2026,10:00,Sloga Doboj,Radnik Bijeljina,,
-15,28/11/2026,10:00,Velež Mostar,Željezničar Sarajevo,,
-16,02/12/2026,10:00,BSK Banja Luka,Široki Brijeg,,
-16,02/12/2026,10:00,FK Sarajevo,Velež Mostar,,
-16,02/12/2026,10:00,Radnik Bijeljina,Čelik Zenica,,
-16,02/12/2026,10:00,Željezničar Sarajevo,Sloga Doboj,,
-16,02/12/2026,10:00,Zrinjski Mostar,Borac Banja Luka,,
-17,05/12/2026,10:00,Borac Banja Luka,Široki Brijeg,,
-17,05/12/2026,10:00,Čelik Zenica,Željezničar Sarajevo,,
-17,05/12/2026,10:00,Radnik Bijeljina,BSK Banja Luka,,
-17,05/12/2026,10:00,Sloga Doboj,FK Sarajevo,,
-17,05/12/2026,10:00,Velež Mostar,Zrinjski Mostar,,
-18,12/12/2026,10:00,BSK Banja Luka,Borac Banja Luka,,
-18,12/12/2026,10:00,FK Sarajevo,Čelik Zenica,,
-18,12/12/2026,10:00,Široki Brijeg,Velež Mostar,,
-18,12/12/2026,10:00,Željezničar Sarajevo,Radnik Bijeljina,,
-18,12/12/2026,10:00,Zrinjski Mostar,Sloga Doboj,,
+5,01/09/2026,03:00,Sloga Doboj,Čelik Zenica,0-0,Final
+5,01/09/2026,03:00,Zrinjski Mostar,BSK Banja Luka,3-1,Final
+5,02/09/2026,03:00,Velež Mostar,Radnik Bijeljina,1-1,Final
+5,02/09/2026,03:00,Borac Banja Luka,Željezničar Sarajevo,2-0,Final
+5,02/09/2026,03:00,Široki Brijeg,FK Sarajevo,1-2,Final
+6,05/09/2026,03:00,BSK Banja Luka,Čelik Zenica,3-2,Final
+6,05/09/2026,03:00,Radnik Bijeljina,Sloga Doboj,1-2,Final
+6,06/09/2026,03:00,FK Sarajevo,Borac Banja Luka,1-0,Final
+6,06/09/2026,03:00,Željezničar Sarajevo,Velež Mostar,3-1,Final
+6,06/09/2026,03:00,Zrinjski Mostar,Široki Brijeg,2-1,Final
+7,11/09/2026,03:00,Čelik Zenica,Radnik Bijeljina,3-2,Final
+7,12/09/2026,03:00,Široki Brijeg,BSK Banja Luka,1-1,Final
+7,12/09/2026,03:00,Borac Banja Luka,Zrinjski Mostar,1-0,Final
+7,13/09/2026,03:00,Sloga Doboj,Željezničar Sarajevo,1-1,Final
+7,13/09/2026,03:00,Velež Mostar,FK Sarajevo,1-0,Final
+8,18/09/2026,03:00,Željezničar Sarajevo,Čelik Zenica,1-1,Final
+8,19/09/2026,03:00,BSK Banja Luka,Radnik Bijeljina,4-4,Final
+8,19/09/2026,03:00,Zrinjski Mostar,Velež Mostar,2-0,Final
+8,20/09/2026,03:00,Široki Brijeg,Borac Banja Luka,2-3,Final
+8,20/09/2026,03:00,FK Sarajevo,Sloga Doboj,2-0,Final
+9,09/10/2026,03:00,Velež Mostar,Široki Brijeg,0-0,Final
+9,10/10/2026,03:00,Borac Banja Luka,BSK Banja Luka,2-0,Final
+9,11/10/2026,03:00,Radnik Bijeljina,Željezničar Sarajevo,3-1,Final
+9,11/10/2026,03:00,Sloga Doboj,Zrinjski Mostar,2-6,Final
+9,11/10/2026,03:00,Čelik Zenica,FK Sarajevo,0-0,Final
+10,16/10/2026,03:00,Sloga Doboj,Široki Brijeg,0-1,Final
+10,17/10/2026,03:00,BSK Banja Luka,Željezničar Sarajevo,1-1,Final
+10,17/10/2026,03:00,Radnik Bijeljina,FK Sarajevo,1-1,Final
+10,18/10/2026,03:00,Čelik Zenica,Zrinjski Mostar,0-3,Final
+10,20/12/2026,03:00,Velež Mostar,Borac Banja Luka,1-3,Final
+11,23/10/2026,03:00,Zrinjski Mostar,Radnik Bijeljina,1-0,Final
+11,24/10/2026,03:00,Široki Brijeg,Čelik Zenica,0-0,Final
+11,24/10/2026,03:00,FK Sarajevo,Željezničar Sarajevo,2-0,Final
+11,25/10/2026,03:00,Borac Banja Luka,Sloga Doboj,2-0,Final
+11,25/10/2026,03:00,Velež Mostar,BSK Banja Luka,2-3,Final
+12,31/10/2026,03:00,Radnik Bijeljina,Široki Brijeg,2-0,Final
+12,31/10/2026,03:00,Željezničar Sarajevo,Zrinjski Mostar,0-4,Final
+12,31/10/2026,03:00,Čelik Zenica,Borac Banja Luka,2-4,Final
+12,01/11/2026,03:00,BSK Banja Luka,FK Sarajevo,1-1,Final
+12,01/11/2026,03:00,Sloga Doboj,Velež Mostar,0-1,Final
+13,07/11/2026,03:00,Široki Brijeg,Željezničar Sarajevo,2-1,Final
+13,07/11/2026,03:00,Velež Mostar,Čelik Zenica,1-1,Final
+13,08/11/2026,03:00,Sloga Doboj,BSK Banja Luka,1-3,Final
+13,08/11/2026,03:00,Borac Banja Luka,Radnik Bijeljina,4-1,Final
+13,08/11/2026,03:00,Zrinjski Mostar,FK Sarajevo,0-0,Final
+14,21/11/2026,03:00,BSK Banja Luka,Zrinjski Mostar,1-2,Final
+14,21/11/2026,03:00,Radnik Bijeljina,Velež Mostar,1-1,Final
+14,21/11/2026,03:00,Željezničar Sarajevo,Borac Banja Luka,0-4,Final
+14,22/11/2026,03:00,Čelik Zenica,Sloga Doboj,2-1,Final
+14,22/11/2026,03:00,FK Sarajevo,Široki Brijeg,2-1,Final
+15,27/11/2026,03:00,Čelik Zenica,BSK Banja Luka,1-0,Final
+15,28/11/2026,03:00,Sloga Doboj,Radnik Bijeljina,0-1,Final
+15,28/11/2026,03:00,Velež Mostar,Željezničar Sarajevo,1-0,Final
+15,28/11/2026,03:00,Široki Brijeg,Zrinjski Mostar,1-2,Final
+15,29/11/2026,03:00,Borac Banja Luka,FK Sarajevo,3-2,Final
+16,01/12/2026,03:00,Radnik Bijeljina,Čelik Zenica,3-1,Final
+16,01/12/2026,03:00,Željezničar Sarajevo,Sloga Doboj,0-2,Final
+16,02/12/2026,03:00,BSK Banja Luka,Široki Brijeg,1-0,Final
+16,02/12/2026,03:00,FK Sarajevo,Velež Mostar,4-2,Final
+16,02/12/2026,03:00,Zrinjski Mostar,Borac Banja Luka,1-1,Final
+17,05/12/2026,03:00,Radnik Bijeljina,BSK Banja Luka,0-0,Final
+17,05/12/2026,03:00,Čelik Zenica,Željezničar Sarajevo,2-1,Final
+17,06/12/2026,03:00,Sloga Doboj,FK Sarajevo,1-4,Final
+17,06/12/2026,03:00,Borac Banja Luka,Široki Brijeg,1-0,Final
+17,06/12/2026,03:00,Velež Mostar,Zrinjski Mostar,0-0,Final
+18,12/12/2026,03:00,Široki Brijeg,Velež Mostar,1-0,Final
+18,12/12/2026,03:00,Zrinjski Mostar,Sloga Doboj,2-0,Final
+18,13/12/2026,03:00,BSK Banja Luka,Borac Banja Luka,0-1,Final
+18,13/12/2026,03:00,Željezničar Sarajevo,Radnik Bijeljina,1-0,Final
+18,13/12/2026,03:00,FK Sarajevo,Čelik Zenica,3-1,Final
 19,06/02/2027,03:00,Borac Banja Luka,Velež Mostar,,
 19,06/02/2027,03:00,FK Sarajevo,Radnik Bijeljina,,
-19,06/02/2027,03:00,Široki Brijeg,Sloga Doboj,,
 19,06/02/2027,03:00,Željezničar Sarajevo,BSK Banja Luka,,
 19,06/02/2027,03:00,Zrinjski Mostar,Čelik Zenica,,
-20,13/02/2027,03:00,BSK Banja Luka,Velež Mostar,,
+19,07/02/2027,03:00,Široki Brijeg,Sloga Doboj,,
 20,13/02/2027,03:00,Čelik Zenica,Široki Brijeg,,
 20,13/02/2027,03:00,Radnik Bijeljina,Zrinjski Mostar,,
 20,13/02/2027,03:00,Sloga Doboj,Borac Banja Luka,,
 20,13/02/2027,03:00,Željezničar Sarajevo,FK Sarajevo,,
+20,14/02/2027,03:00,BSK Banja Luka,Velež Mostar,,
 21,20/02/2027,03:00,Borac Banja Luka,Čelik Zenica,,
 21,20/02/2027,03:00,FK Sarajevo,BSK Banja Luka,,
-21,20/02/2027,03:00,Široki Brijeg,Radnik Bijeljina,,
 21,20/02/2027,03:00,Velež Mostar,Sloga Doboj,,
 21,20/02/2027,03:00,Zrinjski Mostar,Željezničar Sarajevo,,
-22,27/02/2027,03:00,BSK Banja Luka,Sloga Doboj,,
+21,21/02/2027,03:00,Široki Brijeg,Radnik Bijeljina,,
 22,27/02/2027,03:00,Čelik Zenica,Velež Mostar,,
 22,27/02/2027,03:00,FK Sarajevo,Zrinjski Mostar,,
 22,27/02/2027,03:00,Radnik Bijeljina,Borac Banja Luka,,
 22,27/02/2027,03:00,Željezničar Sarajevo,Široki Brijeg,,
+22,28/02/2027,03:00,BSK Banja Luka,Sloga Doboj,,
 23,03/03/2027,03:00,Borac Banja Luka,Željezničar Sarajevo,,
 23,03/03/2027,03:00,Široki Brijeg,FK Sarajevo,,
 23,03/03/2027,03:00,Sloga Doboj,Čelik Zenica,,
 23,03/03/2027,03:00,Velež Mostar,Radnik Bijeljina,,
 23,03/03/2027,03:00,Zrinjski Mostar,BSK Banja Luka,,
-24,06/03/2027,03:00,BSK Banja Luka,Čelik Zenica,,
 24,06/03/2027,03:00,FK Sarajevo,Borac Banja Luka,,
 24,06/03/2027,03:00,Radnik Bijeljina,Sloga Doboj,,
 24,06/03/2027,03:00,Željezničar Sarajevo,Velež Mostar,,
 24,06/03/2027,03:00,Zrinjski Mostar,Široki Brijeg,,
+24,07/03/2027,03:00,BSK Banja Luka,Čelik Zenica,,
 25,13/03/2027,03:00,Borac Banja Luka,Zrinjski Mostar,,
 25,13/03/2027,03:00,Čelik Zenica,Radnik Bijeljina,,
-25,13/03/2027,03:00,Široki Brijeg,BSK Banja Luka,,
 25,13/03/2027,03:00,Sloga Doboj,Željezničar Sarajevo,,
 25,13/03/2027,03:00,Velež Mostar,FK Sarajevo,,
-26,20/03/2027,03:00,BSK Banja Luka,Radnik Bijeljina,,
+25,14/03/2027,03:00,Široki Brijeg,BSK Banja Luka,,
 26,20/03/2027,03:00,FK Sarajevo,Sloga Doboj,,
-26,20/03/2027,03:00,Široki Brijeg,Borac Banja Luka,,
 26,20/03/2027,03:00,Željezničar Sarajevo,Čelik Zenica,,
 26,20/03/2027,03:00,Zrinjski Mostar,Velež Mostar,,
+26,21/03/2027,03:00,BSK Banja Luka,Radnik Bijeljina,,
+26,21/03/2027,03:00,Široki Brijeg,Borac Banja Luka,,
 27,03/04/2027,03:00,Borac Banja Luka,BSK Banja Luka,,
 27,03/04/2027,03:00,Čelik Zenica,FK Sarajevo,,
 27,03/04/2027,03:00,Radnik Bijeljina,Željezničar Sarajevo,,
 27,03/04/2027,03:00,Sloga Doboj,Zrinjski Mostar,,
 27,03/04/2027,03:00,Velež Mostar,Široki Brijeg,,
-28,10/04/2027,03:00,BSK Banja Luka,Željezničar Sarajevo,,
 28,10/04/2027,03:00,Čelik Zenica,Zrinjski Mostar,,
 28,10/04/2027,03:00,Radnik Bijeljina,FK Sarajevo,,
 28,10/04/2027,03:00,Sloga Doboj,Široki Brijeg,,
 28,10/04/2027,03:00,Velež Mostar,Borac Banja Luka,,
+28,11/04/2027,03:00,BSK Banja Luka,Željezničar Sarajevo,,
 29,17/04/2027,03:00,Borac Banja Luka,Sloga Doboj,,
 29,17/04/2027,03:00,FK Sarajevo,Željezničar Sarajevo,,
-29,17/04/2027,03:00,Široki Brijeg,Čelik Zenica,,
 29,17/04/2027,03:00,Velež Mostar,BSK Banja Luka,,
 29,17/04/2027,03:00,Zrinjski Mostar,Radnik Bijeljina,,
-30,24/04/2027,03:00,BSK Banja Luka,FK Sarajevo,,
+29,18/04/2027,03:00,Široki Brijeg,Čelik Zenica,,
 30,24/04/2027,03:00,Čelik Zenica,Borac Banja Luka,,
 30,24/04/2027,03:00,Radnik Bijeljina,Široki Brijeg,,
 30,24/04/2027,03:00,Sloga Doboj,Velež Mostar,,
 30,24/04/2027,03:00,Željezničar Sarajevo,Zrinjski Mostar,,
+30,25/04/2027,03:00,BSK Banja Luka,FK Sarajevo,,
 31,01/05/2027,03:00,Borac Banja Luka,Radnik Bijeljina,,
-31,01/05/2027,03:00,Široki Brijeg,Željezničar Sarajevo,,
 31,01/05/2027,03:00,Sloga Doboj,BSK Banja Luka,,
 31,01/05/2027,03:00,Velež Mostar,Čelik Zenica,,
 31,01/05/2027,03:00,Zrinjski Mostar,FK Sarajevo,,
-32,08/05/2027,03:00,BSK Banja Luka,Zrinjski Mostar,,
+31,02/05/2027,03:00,Široki Brijeg,Željezničar Sarajevo,,
 32,08/05/2027,03:00,Čelik Zenica,Sloga Doboj,,
 32,08/05/2027,03:00,FK Sarajevo,Široki Brijeg,,
 32,08/05/2027,03:00,Radnik Bijeljina,Velež Mostar,,
 32,08/05/2027,03:00,Željezničar Sarajevo,Borac Banja Luka,,
+32,09/05/2027,03:00,BSK Banja Luka,Zrinjski Mostar,,
 33,15/05/2027,03:00,Borac Banja Luka,FK Sarajevo,,
 33,15/05/2027,03:00,Čelik Zenica,BSK Banja Luka,,
-33,15/05/2027,03:00,Široki Brijeg,Zrinjski Mostar,,
 33,15/05/2027,03:00,Sloga Doboj,Radnik Bijeljina,,
 33,15/05/2027,03:00,Velež Mostar,Željezničar Sarajevo,,
+33,16/05/2027,03:00,Široki Brijeg,Zrinjski Mostar,,
 34,19/05/2027,03:00,BSK Banja Luka,Široki Brijeg,,
 34,19/05/2027,03:00,FK Sarajevo,Velež Mostar,,
 34,19/05/2027,03:00,Radnik Bijeljina,Čelik Zenica,,

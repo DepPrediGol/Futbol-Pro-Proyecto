@@ -1,92 +1,156 @@
 ﻿matchday,date,time,home_team,away_team,result,status
-1,14/02/2026,03:00,Mohun Bagan Super Giant,Kerala Blasters,2-0,Final
-1,14/02/2026,03:00,FC Goa,Inter Kashi,1-1,Final
-1,15/02/2026,03:00,Jamshedpur FC,Mohammedan SC,1-0,Final
-1,15/02/2026,03:00,Bengaluru FC,SC Delhi,2-0,Final
-1,16/02/2026,03:00,East Bengal Club,NorthEast United FC,3-0,Final
-1,19/02/2026,03:00,Mumbai City FC,Chennaiyin FC,1-0,Final
-1,20/02/2026,03:00,Mohammedan SC,FC Goa,0-2,Final
-2,21/02/2026,03:00,East Bengal Club,SC Delhi,4-1,Final
-2,21/02/2026,03:00,Jamshedpur FC,Punjab FC,1-0,Final
-2,22/02/2026,03:00,Bengaluru FC,NorthEast United FC,1-1,Final
-2,22/02/2026,03:00,Kerala Blasters,Mumbai City FC,0-1,Final
-2,23/02/2026,03:00,Mohun Bagan Super Giant,Chennaiyin FC,2-0,Final
-2,24/02/2026,03:00,Odisha FC,Inter Kashi,0-0,Final
-2,26/02/2026,03:00,FC Goa,SC Delhi,1-0,Final
-3,27/02/2026,03:00,East Bengal Club,Jamshedpur FC,1-2,Final
-3,27/02/2026,03:00,Bengaluru FC,Punjab FC,0-2,Final
-3,28/02/2026,03:00,Kerala Blasters,Inter Kashi,1-2,Final
-3,28/02/2026,03:00,Mohun Bagan Super Giant,Mohammedan SC,5-1,Final
-3,01/03/2026,03:00,Odisha FC,Chennaiyin FC,1-1,Final
-3,01/03/2026,03:00,Mumbai City FC,NorthEast United FC,1-1,Final
-3,05/03/2026,03:00,East Bengal Club,FC Goa,0-0,Final
-4,06/03/2026,03:00,Mohun Bagan Super Giant,Odisha FC,5-1,Final
-4,06/03/2026,03:00,Jamshedpur FC,Inter Kashi,1-0,Final
-4,07/03/2026,03:00,Mohammedan SC,Bengaluru FC,1-2,Final
-4,07/03/2026,03:00,Kerala Blasters,Chennaiyin FC,0-1,Final
-4,08/03/2026,03:00,Mumbai City FC,SC Delhi,2-2,Final
-4,09/03/2026,03:00,Punjab FC,NorthEast United FC,1-1,Final
-4,14/03/2026,03:00,East Bengal Club,Kerala Blasters,1-1,Final
-5,14/03/2026,03:00,Bengaluru FC,Mohun Bagan Super Giant,0-0,Final
-5,15/03/2026,03:00,NorthEast United FC,Jamshedpur FC,2-1,Final
-5,15/03/2026,03:00,Inter Kashi,Mumbai City FC,1-2,Final
-5,16/03/2026,03:00,Punjab FC,FC Goa,1-1,Final
-5,19/03/2026,03:00,SC Delhi,Jamshedpur FC,1-1,Final
-5,20/03/2026,03:00,NorthEast United FC,Odisha FC,1-4,Final
-5,20/03/2026,03:00,Mohun Bagan Super Giant,Mumbai City FC,0-1,Final
-6,21/03/2026,03:00,Kerala Blasters,Punjab FC,1-3,Final
-6,22/03/2026,03:00,Chennaiyin FC,FC Goa,1-1,Final
-6,22/03/2026,03:00,Inter Kashi,Bengaluru FC,1-3,Final
-6,23/03/2026,03:00,East Bengal Club,Mohammedan SC,7-0,Final
-6,03/04/2026,03:00,Punjab FC,Mohammedan SC,2-1,Final
-6,04/04/2026,03:00,Jamshedpur FC,Mohun Bagan Super Giant,1-1,Final
-6,04/04/2026,03:00,FC Goa,Bengaluru FC,0-2,Final
-7,05/04/2026,03:00,SC Delhi,Kerala Blasters,2-0,Final
-7,05/04/2026,03:00,Mumbai City FC,Odisha FC,1-0,Final
-7,07/04/2026,03:00,Chennaiyin FC,Inter Kashi,1-2,Final
-7,09/04/2026,03:00,Jamshedpur FC,Mumbai City FC,1-1,Final
-7,10/04/2026,03:00,NorthEast United FC,SC Delhi,0-3,Final
-7,10/04/2026,03:00,FC Goa,Odisha FC,3-1,Final
-7,11/04/2026,03:00,Chennaiyin FC,East Bengal Club,1-3,Final
-8,11/04/2026,03:00,Bengaluru FC,Kerala Blasters,1-2,Final
-8,12/04/2026,03:00,Inter Kashi,Mohammedan SC,1-0,Final
-8,12/04/2026,03:00,Mohun Bagan Super Giant,Punjab FC,3-2,Final
-8,15/04/2026,03:00,Kerala Blasters,NorthEast United FC,1-1,Final
-8,16/04/2026,03:00,East Bengal Club,Bengaluru FC,3-3,Final
-8,17/04/2026,03:00,Chennaiyin FC,SC Delhi,1-0,Final
-8,17/04/2026,03:00,Odisha FC,Mohammedan SC,1-1,Final
-9,18/04/2026,03:00,Kerala Blasters,Jamshedpur FC,2-0,Final
-9,18/04/2026,03:00,FC Goa,Mumbai City FC,2-0,Final
-9,19/04/2026,03:00,NorthEast United FC,Mohun Bagan Super Giant,0-1,Final
-9,20/04/2026,03:00,Punjab FC,Inter Kashi,3-0,Final
-9,21/04/2026,03:00,Chennaiyin FC,Mohammedan SC,0-0,Final
-9,23/04/2026,03:00,Kerala Blasters,Odisha FC,2-1,Final
-9,24/04/2026,03:00,NorthEast United FC,FC Goa,0-2,Final
-10,25/04/2026,03:00,Bengaluru FC,Mumbai City FC,0-0,Final
-10,25/04/2026,03:00,Jamshedpur FC,Chennaiyin FC,4-1,Final
-10,26/04/2026,03:00,SC Delhi,Mohammedan SC,2-2,Final
-10,28/04/2026,03:00,East Bengal Club,Odisha FC,3-0,Final
-10,01/05/2026,03:00,Jamshedpur FC,FC Goa,2-0,Final
-10,02/05/2026,03:00,NorthEast United FC,Inter Kashi,3-2,Final
-10,02/05/2026,03:00,SC Delhi,Punjab FC,0-0,Final
-11,04/05/2026,03:00,Odisha FC,Bengaluru FC,1-1,Final
-11,05/05/2026,03:00,Mumbai City FC,East Bengal Club,1-2,Final
-11,06/05/2026,03:00,Punjab FC,Chennaiyin FC,1-0,Final
-11,08/05/2026,03:00,SC Delhi,Odisha FC,1-2,Final
-11,09/05/2026,03:00,FC Goa,Mohun Bagan Super Giant,1-1,Final
-11,09/05/2026,03:00,Jamshedpur FC,Bengaluru FC,0-1,Final
-11,15/05/2026,03:00,Mohammedan SC,Mumbai City FC,0-4,Final
-12,10/05/2026,03:00,Kerala Blasters,Mohammedan SC,3-1,Final
-12,10/05/2026,03:00,NorthEast United FC,Chennaiyin FC,4-1,Final
-12,11/05/2026,03:00,East Bengal Club,Punjab FC,0-0,Final
-12,12/05/2026,03:00,Mohun Bagan Super Giant,Inter Kashi,0-0,Final
-12,16/05/2026,03:00,Chennaiyin FC,Bengaluru FC,1-2,Final
-12,16/05/2026,03:00,Odisha FC,Punjab FC,2-3,Final
-12,21/05/2026,03:00,Inter Kashi,East Bengal Club,1-2,Final
-13,17/05/2026,03:00,SC Delhi,Inter Kashi,0-0,Final
-13,17/05/2026,03:00,Mohun Bagan Super Giant,East Bengal Club,1-1,Final
-13,18/05/2026,03:00,Kerala Blasters,FC Goa,2-1,Final
-13,19/05/2026,03:00,NorthEast United FC,Mohammedan SC,2-0,Final
-13,21/05/2026,03:00,Jamshedpur FC,Odisha FC,0-0,Final
-13,21/05/2026,03:00,Mohun Bagan Super Giant,SC Delhi,2-1,Final
-13,21/05/2026,03:00,Punjab FC,Mumbai City FC,0-2,Final
+1,10/10/2026,03:00,Bengaluru FC,SC Delhi,3-2,Final
+1,10/10/2026,03:00,FC Goa,Chennaiyin FC,1-1,Final
+1,11/10/2026,03:00,Inter Kashi,Kerala Blasters,0-2,Final
+1,11/10/2026,03:00,Churchill Brothers,Mumbai City FC,2-1,Final
+1,12/10/2026,03:00,NorthEast United FC,Mohun Bagan Super Giant,1-0,Final
+1,14/10/2026,03:00,Punjab FC,Odisha FC,2-1,Final
+2,16/10/2026,03:00,SC Delhi,Mohun Bagan Super Giant,1-2,Final
+2,17/10/2026,03:00,Inter Kashi,Odisha FC,1-1,Final
+2,17/10/2026,03:00,Bengaluru FC,Chennaiyin FC,2-0,Final
+2,18/10/2026,03:00,Churchill Brothers,East Bengal Club,0-4,Final
+2,18/10/2026,03:00,NorthEast United FC,Kerala Blasters,4-1,Final
+2,19/10/2026,03:00,Punjab FC,Mumbai City FC,1-1,Final
+3,23/10/2026,03:00,Inter Kashi,East Bengal Club,1-5,Final
+3,24/10/2026,03:00,Odisha FC,NorthEast United FC,0-0,Final
+3,25/10/2026,03:00,Churchill Brothers,Punjab FC,2-3,Final
+3,25/10/2026,03:00,Kerala Blasters,Mumbai City FC,0-0,Final
+3,26/10/2026,03:00,Mohun Bagan Super Giant,Chennaiyin FC,1-0,Final
+3,28/10/2026,03:00,FC Goa,SC Delhi,1-1,Final
+4,30/10/2026,03:00,NorthEast United FC,Bengaluru FC,1-1,Final
+4,31/10/2026,03:00,Chennaiyin FC,Kerala Blasters,0-0,Final
+4,31/10/2026,03:00,Mohun Bagan Super Giant,Punjab FC,2-1,Final
+4,01/11/2026,03:00,Mumbai City FC,SC Delhi,2-3,Final
+4,01/11/2026,03:00,Inter Kashi,FC Goa,1-2,Final
+5,05/11/2026,03:00,Churchill Brothers,NorthEast United FC,0-2,Final
+5,05/11/2026,03:00,Mohun Bagan Super Giant,Odisha FC,3-2,Final
+5,06/11/2026,03:00,FC Goa,Bengaluru FC,1-2,Final
+5,07/11/2026,03:00,Inter Kashi,SC Delhi,0-3,Final
+5,07/11/2026,03:00,Chennaiyin FC,East Bengal Club,5-3,Final
+6,20/11/2026,03:00,East Bengal Club,SC Delhi,2-2,Final
+6,20/11/2026,03:00,Bengaluru FC,Mumbai City FC,2-0,Final
+6,21/11/2026,03:00,Chennaiyin FC,Punjab FC,1-1,Final
+6,21/11/2026,03:00,NorthEast United FC,FC Goa,0-1,Final
+6,22/11/2026,03:00,Churchill Brothers,Mohun Bagan Super Giant,1-2,Final
+6,24/11/2026,03:00,NorthEast United FC,SC Delhi,1-1,Final
+7,27/11/2026,03:00,Inter Kashi,Churchill Brothers,0-1,Final
+7,28/11/2026,03:00,Chennaiyin FC,Mumbai City FC,2-0,Final
+7,29/11/2026,03:00,FC Goa,Kerala Blasters,2-3,Final
+7,29/11/2026,03:00,East Bengal Club,Mohun Bagan Super Giant,0-1,Final
+7,30/11/2026,03:00,NorthEast United FC,Punjab FC,3-0,Final
+8,04/12/2026,03:00,Odisha FC,Bengaluru FC,1-2,Final
+8,04/12/2026,03:00,East Bengal Club,Punjab FC,0-1,Final
+8,05/12/2026,03:00,FC Goa,Mumbai City FC,2-0,Final
+8,05/12/2026,03:00,Inter Kashi,Mohun Bagan Super Giant,2-2,Final
+8,06/12/2026,03:00,Kerala Blasters,Churchill Brothers,4-1,Final
+8,06/12/2026,03:00,NorthEast United FC,Chennaiyin FC,1-3,Final
+9,09/12/2026,03:00,Odisha FC,FC Goa,3-5,Final
+9,09/12/2026,03:00,Mohun Bagan Super Giant,Bengaluru FC,0-1,Final
+9,10/12/2026,03:00,Kerala Blasters,SC Delhi,1-1,Final
+9,10/12/2026,03:00,Chennaiyin FC,Churchill Brothers,4-0,Final
+9,12/12/2026,03:00,Inter Kashi,NorthEast United FC,0-4,Final
+9,13/12/2026,03:00,Mumbai City FC,East Bengal Club,0-2,Final
+10,13/12/2026,03:00,Churchill Brothers,FC Goa,2-2,Final
+10,14/12/2026,03:00,Kerala Blasters,Punjab FC,0-0,Final
+10,16/12/2026,03:00,Chennaiyin FC,Inter Kashi,2-0,Final
+10,16/12/2026,03:00,Odisha FC,SC Delhi,0-1,Final
+10,17/12/2026,03:00,Mumbai City FC,Mohun Bagan Super Giant,2-2,Final
+10,17/12/2026,03:00,Bengaluru FC,East Bengal Club,3-3,Final
+11,20/12/2026,03:00,SC Delhi,Churchill Brothers,1-2,Final
+11,20/12/2026,03:00,Odisha FC,Kerala Blasters,0-0,Final
+11,21/12/2026,03:00,Mumbai City FC,Inter Kashi,1-0,Final
+11,22/12/2026,03:00,Bengaluru FC,Punjab FC,0-0,Final
+11,22/12/2026,03:00,FC Goa,Mohun Bagan Super Giant,2-1,Final
+12,03/01/2027,05:30,East Bengal Club,Odisha FC,,
+12,03/01/2027,08:00,Bengaluru FC,Kerala Blasters,,
+12,07/01/2027,08:00,Punjab FC,Inter Kashi,,
+13,08/01/2027,08:00,Chennaiyin FC,Odisha FC,,
+13,09/01/2027,05:30,East Bengal Club,FC Goa,,
+13,09/01/2027,08:00,Churchill Brothers,Bengaluru FC,,
+13,10/01/2027,05:30,Mohun Bagan Super Giant,Kerala Blasters,,
+13,10/01/2027,08:00,SC Delhi,Punjab FC,,
+13,12/01/2027,05:30,East Bengal Club,NorthEast United FC,,
+13,12/01/2027,08:00,Mumbai City FC,Odisha FC,,
+14,15/01/2027,05:30,Punjab FC,FC Goa,,
+14,15/01/2027,08:00,Odisha FC,Churchill Brothers,,
+14,16/01/2027,05:30,Bengaluru FC,Inter Kashi,,
+14,16/01/2027,08:00,Kerala Blasters,East Bengal Club,,
+14,17/01/2027,05:30,SC Delhi,Chennaiyin FC,,
+14,17/01/2027,08:00,Mumbai City FC,NorthEast United FC,,
+15,22/01/2027,08:00,Punjab FC,NorthEast United FC,,
+15,23/01/2027,05:30,Inter Kashi,Bengaluru FC,,
+15,23/01/2027,08:00,Kerala Blasters,Mohun Bagan Super Giant,,
+15,24/01/2027,05:30,East Bengal Club,Chennaiyin FC,,
+15,24/01/2027,08:00,SC Delhi,Mumbai City FC,,
+16,30/01/2027,05:30,Chennaiyin FC,Mohun Bagan Super Giant,,
+16,30/01/2027,08:00,East Bengal Club,Bengaluru FC,,
+16,31/01/2027,05:30,Odisha FC,Mumbai City FC,,
+16,31/01/2027,08:00,Churchill Brothers,Inter Kashi,,
+17,04/02/2027,08:00,FC Goa,Odisha FC,,
+17,05/02/2027,05:30,Punjab FC,East Bengal Club,,
+17,05/02/2027,08:00,Bengaluru FC,Churchill Brothers,,
+17,06/02/2027,05:30,Mohun Bagan Super Giant,SC Delhi,,
+17,06/02/2027,08:00,Mumbai City FC,Chennaiyin FC,,
+17,07/02/2027,05:30,Kerala Blasters,Inter Kashi,,
+17,07/02/2027,08:00,FC Goa,NorthEast United FC,,
+18,09/02/2027,08:00,SC Delhi,East Bengal Club,,
+18,12/02/2027,05:30,NorthEast United FC,Inter Kashi,,
+18,12/02/2027,08:00,Mohun Bagan Super Giant,FC Goa,,
+18,14/02/2027,05:30,Kerala Blasters,Odisha FC,,
+18,14/02/2027,08:00,Mumbai City FC,Bengaluru FC,,
+19,16/02/2027,08:00,NorthEast United FC,Churchill Brothers,,
+19,17/02/2027,08:00,Mumbai City FC,FC Goa,,
+19,18/02/2027,08:00,East Bengal Club,Inter Kashi,,
+19,20/02/2027,05:30,Mohun Bagan Super Giant,NorthEast United FC,,
+19,20/02/2027,08:00,Punjab FC,SC Delhi,,
+19,21/02/2027,05:30,Chennaiyin FC,Bengaluru FC,,
+19,21/02/2027,08:00,FC Goa,Churchill Brothers,,
+19,22/02/2027,08:00,Odisha FC,Inter Kashi,,
+20,25/02/2027,08:00,Mumbai City FC,Churchill Brothers,,
+20,27/02/2027,05:30,Odisha FC,Punjab FC,,
+20,27/02/2027,08:00,Bengaluru FC,FC Goa,,
+20,28/02/2027,05:30,Kerala Blasters,Chennaiyin FC,,
+20,28/02/2027,08:00,Mohun Bagan Super Giant,East Bengal Club,,
+20,01/03/2027,05:30,Churchill Brothers,SC Delhi,,
+20,01/03/2027,08:00,NorthEast United FC,Mumbai City FC,,
+21,03/03/2027,08:00,Punjab FC,Kerala Blasters,,
+21,05/03/2027,05:30,Mohun Bagan Super Giant,Inter Kashi,,
+21,05/03/2027,08:00,SC Delhi,FC Goa,,
+21,06/03/2027,05:30,Bengaluru FC,Odisha FC,,
+21,06/03/2027,08:00,Chennaiyin FC,NorthEast United FC,,
+21,07/03/2027,05:30,Punjab FC,Churchill Brothers,,
+21,07/03/2027,08:00,East Bengal Club,Kerala Blasters,,
+22,09/03/2027,08:00,FC Goa,Inter Kashi,,
+22,12/03/2027,05:30,East Bengal Club,Churchill Brothers,,
+22,12/03/2027,08:00,Inter Kashi,Punjab FC,,
+22,13/03/2027,05:30,Chennaiyin FC,FC Goa,,
+22,13/03/2027,08:00,Mumbai City FC,Kerala Blasters,,
+22,14/03/2027,05:30,NorthEast United FC,Odisha FC,,
+22,14/03/2027,08:00,Bengaluru FC,Mohun Bagan Super Giant,,
+23,16/03/2027,08:00,Punjab FC,Chennaiyin FC,,
+23,18/03/2027,05:30,SC Delhi,NorthEast United FC,,
+23,18/03/2027,08:00,Kerala Blasters,Bengaluru FC,,
+23,19/03/2027,08:00,Odisha FC,East Bengal Club,,
+23,20/03/2027,05:30,Mohun Bagan Super Giant,Churchill Brothers,,
+23,20/03/2027,08:00,Mumbai City FC,Punjab FC,,
+24,03/04/2027,06:30,Chennaiyin FC,SC Delhi,,
+24,03/04/2027,09:00,Kerala Blasters,FC Goa,,
+24,04/04/2027,06:30,Punjab FC,Mohun Bagan Super Giant,,
+24,04/04/2027,09:00,Bengaluru FC,NorthEast United FC,,
+24,05/04/2027,06:30,Churchill Brothers,Odisha FC,,
+24,05/04/2027,09:00,Inter Kashi,Mumbai City FC,,
+25,07/04/2027,06:30,SC Delhi,Kerala Blasters,,
+25,07/04/2027,09:00,FC Goa,East Bengal Club,,
+25,09/04/2027,06:30,Odisha FC,Chennaiyin FC,,
+25,09/04/2027,09:00,Punjab FC,Bengaluru FC,,
+25,10/04/2027,06:30,NorthEast United FC,East Bengal Club,,
+25,10/04/2027,09:00,Mohun Bagan Super Giant,Mumbai City FC,,
+25,11/04/2027,06:30,SC Delhi,Inter Kashi,,
+25,11/04/2027,09:00,Churchill Brothers,Kerala Blasters,,
+26,15/04/2027,09:00,SC Delhi,Odisha FC,,
+26,17/04/2027,09:00,Odisha FC,Mohun Bagan Super Giant,,
+26,17/04/2027,09:00,East Bengal Club,Mumbai City FC,,
+26,17/04/2027,09:00,Kerala Blasters,NorthEast United FC,,
+26,18/04/2027,09:00,SC Delhi,Bengaluru FC,,
+26,18/04/2027,09:00,FC Goa,Punjab FC,,
+26,18/04/2027,09:00,Inter Kashi,Chennaiyin FC,,

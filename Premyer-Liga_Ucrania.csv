@@ -6,8 +6,8 @@
 1,02/08/2026,03:00,Epitsentr Kamianets-Podilskyi,FK Obolon,3-0,Final
 1,03/08/2026,03:00,FK Bukovina,FC LNZ Cherkasy,0-0,Final
 1,03/08/2026,03:00,Shajtar Donetsk,FC Kudrivka,5-1,Final
-1,02/12/2026,10:00,Dynamo Kyiv,Livyi Bereh,,
-2,08/08/2026,03:00,Chernomorets Odessa,Kolos Kovalivka,,
+1,12/12/2026,03:00,Dynamo Kyiv,Livyi Bereh,1-0,Final
+2,08/08/2026,03:00,Chernomorets Odessa,Kolos Kovalivka,0-0,Final
 2,08/08/2026,03:00,Livyi Bereh,FC Kudrivka,0-0,Final
 2,08/08/2026,03:00,FK Bukovina,FK Obolon,0-0,Final
 2,09/08/2026,03:00,Zorya Lugansk,Kryvbas Kryvyi Rih,1-3,Final
@@ -29,104 +29,104 @@
 4,29/08/2026,03:00,Shajtar Donetsk,Polissya Zhytomyr,0-2,Final
 4,30/08/2026,03:00,Chernomorets Odessa,Kryvbas Kryvyi Rih,1-0,Final
 4,30/08/2026,03:00,FC LNZ Cherkasy,NK Veres,0-1,Final
-4,30/08/2026,10:00,Zorya Lugansk,FC Kharkiv,,
-4,31/08/2026,10:00,FK Bukovina,Dynamo Kyiv,,
-5,04/09/2026,05:00,Chernomorets Odessa,Livyi Bereh,,
-5,04/09/2026,10:00,Polissya Zhytomyr,FC Kudrivka,,
-5,05/09/2026,05:00,Kryvbas Kryvyi Rih,Kolos Kovalivka,,
-5,05/09/2026,07:30,FC Kharkiv,FK Obolon,,
-5,05/09/2026,10:00,Karpaty Lviv,Shajtar Donetsk,,
-5,06/09/2026,05:00,Epitsentr Kamianets-Podilskyi,FK Bukovina,,
-5,06/09/2026,07:30,NK Veres,Zorya Lugansk,,
-5,06/09/2026,10:00,Dynamo Kyiv,FC LNZ Cherkasy,,
-6,12/09/2026,03:00,FK Bukovina,Zorya Lugansk,,
-6,12/09/2026,03:00,Dynamo Kyiv,Epitsentr Kamianets-Podilskyi,,
-6,12/09/2026,03:00,Kolos Kovalivka,Karpaty Lviv,,
-6,12/09/2026,03:00,Kryvbas Kryvyi Rih,FC Kharkiv,,
-6,12/09/2026,03:00,Livyi Bereh,Polissya Zhytomyr,,
-6,12/09/2026,03:00,FC LNZ Cherkasy,FK Obolon,,
-6,12/09/2026,03:00,NK Veres,FC Kudrivka,,
-6,12/09/2026,03:00,Shajtar Donetsk,Chernomorets Odessa,,
-7,19/09/2026,03:00,Epitsentr Kamianets-Podilskyi,Livyi Bereh,,
-7,19/09/2026,03:00,FC Kharkiv,FK Bukovina,,
-7,19/09/2026,03:00,Karpaty Lviv,NK Veres,,
-7,19/09/2026,03:00,FC Kudrivka,Kolos Kovalivka,,
-7,19/09/2026,03:00,Polissya Zhytomyr,Kryvbas Kryvyi Rih,,
-7,19/09/2026,03:00,Shajtar Donetsk,FC LNZ Cherkasy,,
-7,19/09/2026,03:00,Zorya Lugansk,Dynamo Kyiv,,
-7,19/09/2026,03:00,Chernomorets Odessa,FK Obolon,,
-8,10/10/2026,03:00,FK Bukovina,Polissya Zhytomyr,,
-8,10/10/2026,03:00,Dynamo Kyiv,Karpaty Lviv,,
-8,10/10/2026,03:00,Kolos Kovalivka,Epitsentr Kamianets-Podilskyi,,
-8,10/10/2026,03:00,Livyi Bereh,Zorya Lugansk,,
-8,10/10/2026,03:00,FC LNZ Cherkasy,FC Kudrivka,,
-8,10/10/2026,03:00,NK Veres,Shajtar Donetsk,,
-8,10/10/2026,03:00,FK Obolon,Kryvbas Kryvyi Rih,,
-8,10/10/2026,03:00,Chernomorets Odessa,FC Kharkiv,,
-9,17/10/2026,03:00,FC Kharkiv,Livyi Bereh,,
-9,17/10/2026,03:00,Karpaty Lviv,Epitsentr Kamianets-Podilskyi,,
-9,17/10/2026,03:00,Kryvbas Kryvyi Rih,FC LNZ Cherkasy,,
-9,17/10/2026,03:00,FC Kudrivka,FK Bukovina,,
-9,17/10/2026,03:00,FK Obolon,NK Veres,,
-9,17/10/2026,03:00,Polissya Zhytomyr,Dynamo Kyiv,,
-9,17/10/2026,03:00,Shajtar Donetsk,Kolos Kovalivka,,
-9,17/10/2026,03:00,Zorya Lugansk,Chernomorets Odessa,,
-10,24/10/2026,03:00,FK Bukovina,Kryvbas Kryvyi Rih,,
-10,24/10/2026,03:00,Dynamo Kyiv,FC Kudrivka,,
-10,24/10/2026,03:00,Epitsentr Kamianets-Podilskyi,FC Kharkiv,,
-10,24/10/2026,03:00,Livyi Bereh,FC LNZ Cherkasy,,
-10,24/10/2026,03:00,NK Veres,Kolos Kovalivka,,
-10,24/10/2026,03:00,Polissya Zhytomyr,FK Obolon,,
-10,24/10/2026,03:00,Shajtar Donetsk,Zorya Lugansk,,
-10,24/10/2026,03:00,Chernomorets Odessa,Karpaty Lviv,,
-11,31/10/2026,03:00,Karpaty Lviv,FC Kudrivka,,
-11,31/10/2026,03:00,Kolos Kovalivka,Polissya Zhytomyr,,
-11,31/10/2026,03:00,Kryvbas Kryvyi Rih,Dynamo Kyiv,,
-11,31/10/2026,03:00,Livyi Bereh,FK Bukovina,,
-11,31/10/2026,03:00,FC LNZ Cherkasy,FC Kharkiv,,
-11,31/10/2026,03:00,NK Veres,Chernomorets Odessa,,
-11,31/10/2026,03:00,FK Obolon,Shajtar Donetsk,,
-11,31/10/2026,03:00,Zorya Lugansk,Epitsentr Kamianets-Podilskyi,,
-12,07/11/2026,03:00,FK Bukovina,Kolos Kovalivka,,
-12,07/11/2026,03:00,Epitsentr Kamianets-Podilskyi,Kryvbas Kryvyi Rih,,
-12,07/11/2026,03:00,FC Kharkiv,Karpaty Lviv,,
-12,07/11/2026,03:00,FC Kudrivka,Chernomorets Odessa,,
-12,07/11/2026,03:00,FK Obolon,Livyi Bereh,,
-12,07/11/2026,03:00,Polissya Zhytomyr,NK Veres,,
-12,07/11/2026,03:00,Shajtar Donetsk,Dynamo Kyiv,,
-12,07/11/2026,03:00,Zorya Lugansk,FC LNZ Cherkasy,,
-13,21/11/2026,03:00,Dynamo Kyiv,FK Obolon,,
-13,21/11/2026,03:00,Karpaty Lviv,Zorya Lugansk,,
-13,21/11/2026,03:00,Kolos Kovalivka,FC Kharkiv,,
-13,21/11/2026,03:00,Kryvbas Kryvyi Rih,FC Kudrivka,,
-13,21/11/2026,03:00,Livyi Bereh,Shajtar Donetsk,,
-13,21/11/2026,03:00,FC LNZ Cherkasy,Polissya Zhytomyr,,
-13,21/11/2026,03:00,NK Veres,FK Bukovina,,
-13,21/11/2026,03:00,Chernomorets Odessa,Epitsentr Kamianets-Podilskyi,,
-14,28/11/2026,03:00,Dynamo Kyiv,Chernomorets Odessa,,
-14,28/11/2026,03:00,Epitsentr Kamianets-Podilskyi,FC LNZ Cherkasy,,
-14,28/11/2026,03:00,Karpaty Lviv,Polissya Zhytomyr,,
-14,28/11/2026,03:00,Kryvbas Kryvyi Rih,NK Veres,,
-14,28/11/2026,03:00,FC Kudrivka,FC Kharkiv,,
-14,28/11/2026,03:00,Livyi Bereh,Kolos Kovalivka,,
-14,28/11/2026,03:00,FK Obolon,Zorya Lugansk,,
-14,28/11/2026,03:00,Shajtar Donetsk,FK Bukovina,,
-15,05/12/2026,03:00,FK Bukovina,Chernomorets Odessa,,
-15,05/12/2026,03:00,FC Kharkiv,Dynamo Kyiv,,
-15,05/12/2026,03:00,FC LNZ Cherkasy,Kolos Kovalivka,,
-15,05/12/2026,03:00,NK Veres,Livyi Bereh,,
-15,05/12/2026,03:00,FK Obolon,Karpaty Lviv,,
-15,05/12/2026,03:00,Polissya Zhytomyr,Epitsentr Kamianets-Podilskyi,,
-15,05/12/2026,03:00,Shajtar Donetsk,Kryvbas Kryvyi Rih,,
-15,05/12/2026,03:00,Zorya Lugansk,FC Kudrivka,,
-16,12/12/2026,03:00,Karpaty Lviv,Kryvbas Kryvyi Rih,,
-16,12/12/2026,03:00,Kolos Kovalivka,Zorya Lugansk,,
-16,12/12/2026,03:00,Livyi Bereh,Dynamo Kyiv,,
-16,12/12/2026,03:00,FC LNZ Cherkasy,FK Bukovina,,
-16,12/12/2026,03:00,NK Veres,FC Kharkiv,,
-16,12/12/2026,03:00,FK Obolon,Epitsentr Kamianets-Podilskyi,,
-16,12/12/2026,03:00,Polissya Zhytomyr,Chernomorets Odessa,,
+4,31/08/2026,03:00,Zorya Lugansk,FC Kharkiv,0-3,Final
+4,31/08/2026,03:00,FK Bukovina,Dynamo Kyiv,3-0,Final
+5,04/09/2026,03:00,Chernomorets Odessa,Livyi Bereh,0-0,Final
+5,04/09/2026,03:00,Polissya Zhytomyr,FC Kudrivka,5-1,Final
+5,05/09/2026,03:00,FC Kharkiv,FK Obolon,5-0,Final
+5,05/09/2026,03:00,Kryvbas Kryvyi Rih,Kolos Kovalivka,2-2,Final
+5,05/09/2026,03:00,Karpaty Lviv,Shajtar Donetsk,1-2,Final
+5,06/09/2026,03:00,Dynamo Kyiv,FC LNZ Cherkasy,0-0,Final
+5,06/09/2026,03:00,NK Veres,Zorya Lugansk,1-1,Final
+5,06/09/2026,03:00,Epitsentr Kamianets-Podilskyi,FK Bukovina,0-0,Final
+6,11/09/2026,03:00,Kolos Kovalivka,Karpaty Lviv,0-2,Final
+6,12/09/2026,03:00,FC LNZ Cherkasy,FK Obolon,3-1,Final
+6,13/09/2026,03:00,Polissya Zhytomyr,Livyi Bereh,1-0,Final
+6,13/09/2026,03:00,FK Bukovina,Zorya Lugansk,1-1,Final
+6,14/09/2026,03:00,Dynamo Kyiv,Epitsentr Kamianets-Podilskyi,3-0,Final
+6,14/09/2026,03:00,Shajtar Donetsk,Chernomorets Odessa,2-0,Final
+6,03/10/2026,03:00,NK Veres,FC Kudrivka,2-1,Final
+6,25/11/2026,03:00,Kryvbas Kryvyi Rih,FC Kharkiv,0-2,Final
+7,18/09/2026,03:00,Chernomorets Odessa,FK Obolon,1-1,Final
+7,18/09/2026,03:00,Polissya Zhytomyr,Kryvbas Kryvyi Rih,1-0,Final
+7,19/09/2026,03:00,FC Kharkiv,FK Bukovina,2-0,Final
+7,19/09/2026,03:00,Zorya Lugansk,Dynamo Kyiv,0-2,Final
+7,19/09/2026,03:00,Epitsentr Kamianets-Podilskyi,Livyi Bereh,0-2,Final
+7,20/09/2026,03:00,FC Kudrivka,Kolos Kovalivka,2-3,Final
+7,20/09/2026,03:00,Karpaty Lviv,NK Veres,1-1,Final
+7,20/09/2026,03:00,Shajtar Donetsk,FC LNZ Cherkasy,3-0,Final
+8,09/10/2026,03:00,NK Veres,Shajtar Donetsk,0-3,Final
+8,10/10/2026,03:00,Chernomorets Odessa,FC Kharkiv,1-2,Final
+8,10/10/2026,03:00,Kolos Kovalivka,Epitsentr Kamianets-Podilskyi,3-1,Final
+8,11/10/2026,03:00,Dynamo Kyiv,Karpaty Lviv,1-0,Final
+8,11/10/2026,03:00,FC LNZ Cherkasy,FC Kudrivka,2-1,Final
+8,11/10/2026,03:00,FK Bukovina,Polissya Zhytomyr,2-2,Final
+8,12/10/2026,03:00,Livyi Bereh,Zorya Lugansk,1-3,Final
+8,09/12/2026,03:00,FK Obolon,Kryvbas Kryvyi Rih,2-0,Final
+9,16/10/2026,03:00,FK Obolon,NK Veres,2-0,Final
+9,17/10/2026,03:00,Zorya Lugansk,Chernomorets Odessa,2-1,Final
+9,17/10/2026,03:00,FC Kudrivka,FK Bukovina,4-1,Final
+9,17/10/2026,03:00,Shajtar Donetsk,Kolos Kovalivka,2-1,Final
+9,18/10/2026,03:00,Polissya Zhytomyr,Dynamo Kyiv,3-1,Final
+9,18/10/2026,03:00,Kryvbas Kryvyi Rih,FC LNZ Cherkasy,0-3,Final
+9,18/10/2026,03:00,Karpaty Lviv,Epitsentr Kamianets-Podilskyi,2-2,Final
+9,19/10/2026,03:00,FC Kharkiv,Livyi Bereh,2-1,Final
+10,23/10/2026,03:00,Dynamo Kyiv,FC Kudrivka,3-1,Final
+10,23/10/2026,03:00,Polissya Zhytomyr,FK Obolon,3-0,Final
+10,23/10/2026,03:00,NK Veres,Kolos Kovalivka,0-2,Final
+10,24/10/2026,03:00,Epitsentr Kamianets-Podilskyi,FC Kharkiv,1-2,Final
+10,24/10/2026,03:00,Livyi Bereh,FC LNZ Cherkasy,0-0,Final
+10,24/10/2026,03:00,Shajtar Donetsk,Zorya Lugansk,0-0,Final
+10,25/10/2026,03:00,FK Bukovina,Kryvbas Kryvyi Rih,0-0,Final
+10,25/10/2026,03:00,Chernomorets Odessa,Karpaty Lviv,0-0,Final
+11,30/10/2026,03:00,Shajtar Donetsk,FK Obolon,2-0,Final
+11,31/10/2026,03:00,NK Veres,Chernomorets Odessa,1-3,Final
+11,01/11/2026,03:00,FC LNZ Cherkasy,FC Kharkiv,0-0,Final
+11,02/11/2026,03:00,Zorya Lugansk,Epitsentr Kamianets-Podilskyi,1-0,Final
+11,02/11/2026,03:00,Kryvbas Kryvyi Rih,Dynamo Kyiv,0-2,Final
+11,02/11/2026,03:00,Karpaty Lviv,FC Kudrivka,5-0,Final
+11,14/11/2026,03:00,Livyi Bereh,FK Bukovina,0-3,Final
+11,09/12/2026,03:00,Kolos Kovalivka,Polissya Zhytomyr,1-2,Final
+12,06/11/2026,03:00,FK Obolon,Livyi Bereh,1-1,Final
+12,06/11/2026,03:00,Polissya Zhytomyr,NK Veres,2-0,Final
+12,07/11/2026,03:00,Epitsentr Kamianets-Podilskyi,Kryvbas Kryvyi Rih,1-1,Final
+12,07/11/2026,03:00,FC Kudrivka,Chernomorets Odessa,1-0,Final
+12,08/11/2026,03:00,FK Bukovina,Kolos Kovalivka,1-1,Final
+12,08/11/2026,03:00,Zorya Lugansk,FC LNZ Cherkasy,1-2,Final
+12,08/11/2026,03:00,Shajtar Donetsk,Dynamo Kyiv,0-0,Final
+12,09/12/2026,03:00,FC Kharkiv,Karpaty Lviv,1-2,Final
+13,20/11/2026,03:00,Shajtar Donetsk,Livyi Bereh,1-1,Final
+13,21/11/2026,03:00,Kolos Kovalivka,FC Kharkiv,2-1,Final
+13,21/11/2026,07:10,Kryvbas Kryvyi Rih,FC Kudrivka,,
+13,21/11/2026,03:00,Karpaty Lviv,Zorya Lugansk,1-0,Final
+13,22/11/2026,03:00,Dynamo Kyiv,FK Obolon,4-2,Final
+13,22/11/2026,03:00,NK Veres,FK Bukovina,1-3,Final
+13,23/11/2026,03:00,FC LNZ Cherkasy,Polissya Zhytomyr,1-1,Final
+13,23/11/2026,03:00,Chernomorets Odessa,Epitsentr Kamianets-Podilskyi,0-1,Final
+14,27/11/2026,03:00,Livyi Bereh,Kolos Kovalivka,1-0,Final
+14,28/11/2026,03:00,Dynamo Kyiv,Chernomorets Odessa,0-2,Final
+14,28/11/2026,03:00,FK Obolon,Zorya Lugansk,0-0,Final
+14,29/11/2026,03:00,Epitsentr Kamianets-Podilskyi,FC LNZ Cherkasy,0-2,Final
+14,29/11/2026,03:00,Kryvbas Kryvyi Rih,NK Veres,2-0,Final
+14,29/11/2026,03:00,Karpaty Lviv,Polissya Zhytomyr,1-1,Final
+14,30/11/2026,03:00,FC Kudrivka,FC Kharkiv,2-2,Final
+14,30/11/2026,03:00,Shajtar Donetsk,FK Bukovina,0-0,Final
+15,04/12/2026,03:00,Shajtar Donetsk,Kryvbas Kryvyi Rih,0-0,Final
+15,05/12/2026,03:00,FC LNZ Cherkasy,Kolos Kovalivka,4-0,Final
+15,05/12/2026,03:00,Polissya Zhytomyr,Epitsentr Kamianets-Podilskyi,6-0,Final
+15,05/12/2026,03:00,Karpaty Lviv,FK Obolon,1-0,Final
+15,06/12/2026,03:00,Dynamo Kyiv,FC Kharkiv,2-0,Final
+15,06/12/2026,03:00,FK Bukovina,Chernomorets Odessa,2-1,Final
+15,07/12/2026,03:00,NK Veres,Livyi Bereh,3-2,Final
+15,07/12/2026,03:00,Zorya Lugansk,FC Kudrivka,3-0,Final
+16,12/12/2026,03:00,Livyi Bereh,Dynamo Kyiv,0-0,Final
 16,12/12/2026,03:00,Shajtar Donetsk,FC Kudrivka,,
+16,12/12/2026,03:00,FC LNZ Cherkasy,FK Bukovina,2-1,Final
+16,13/12/2026,03:00,Kolos Kovalivka,Zorya Lugansk,0-2,Final
+16,13/12/2026,03:00,NK Veres,FC Kharkiv,1-0,Final
+16,13/12/2026,03:00,Polissya Zhytomyr,Chernomorets Odessa,2-1,Final
+16,14/12/2026,03:00,FK Obolon,Epitsentr Kamianets-Podilskyi,3-1,Final
+16,14/12/2026,03:00,Karpaty Lviv,Kryvbas Kryvyi Rih,2-2,Final
 17,27/02/2027,03:00,Dynamo Kyiv,NK Veres,,
 17,27/02/2027,03:00,FC Kharkiv,Polissya Zhytomyr,,
 17,27/02/2027,03:00,Kolos Kovalivka,Chernomorets Odessa,,
@@ -164,7 +164,7 @@
 21,03/04/2027,03:00,Karpaty Lviv,Kolos Kovalivka,,
 21,03/04/2027,03:00,FC Kudrivka,NK Veres,,
 21,03/04/2027,03:00,FK Obolon,FC LNZ Cherkasy,,
-21,03/04/2027,03:00,Polissya Zhytomyr,Livyi Bereh,,
+21,03/04/2027,03:00,Livyi Bereh,Polissya Zhytomyr,,
 21,03/04/2027,03:00,Zorya Lugansk,FK Bukovina,,
 21,03/04/2027,03:00,Chernomorets Odessa,Shajtar Donetsk,,
 22,10/04/2027,03:00,FK Bukovina,FC Kharkiv,,
@@ -205,7 +205,7 @@
 26,08/05/2027,03:00,FC Kharkiv,FC LNZ Cherkasy,,
 26,08/05/2027,03:00,FC Kudrivka,Karpaty Lviv,,
 26,08/05/2027,03:00,Polissya Zhytomyr,Kolos Kovalivka,,
-26,08/05/2027,03:00,Shajtar Donetsk,FK Obolon,,
+26,08/05/2027,03:00,FK Obolon,Shajtar Donetsk,,
 26,08/05/2027,03:00,Chernomorets Odessa,NK Veres,,
 27,15/05/2027,03:00,Dynamo Kyiv,Shajtar Donetsk,,
 27,15/05/2027,03:00,Karpaty Lviv,FC Kharkiv,,
@@ -215,13 +215,13 @@
 27,15/05/2027,03:00,FC LNZ Cherkasy,Zorya Lugansk,,
 27,15/05/2027,03:00,NK Veres,Polissya Zhytomyr,,
 27,15/05/2027,03:00,Chernomorets Odessa,FC Kudrivka,,
+28,22/05/2027,03:00,Livyi Bereh,Shajtar Donetsk,,
 28,22/05/2027,03:00,FK Bukovina,NK Veres,,
 28,22/05/2027,03:00,Epitsentr Kamianets-Podilskyi,Chernomorets Odessa,,
 28,22/05/2027,03:00,FC Kharkiv,Kolos Kovalivka,,
 28,22/05/2027,03:00,FC Kudrivka,Kryvbas Kryvyi Rih,,
 28,22/05/2027,03:00,FK Obolon,Dynamo Kyiv,,
 28,22/05/2027,03:00,Polissya Zhytomyr,FC LNZ Cherkasy,,
-28,22/05/2027,03:00,Shajtar Donetsk,Livyi Bereh,,
 28,22/05/2027,03:00,Zorya Lugansk,Karpaty Lviv,,
 29,29/05/2027,03:00,FK Bukovina,Shajtar Donetsk,,
 29,29/05/2027,03:00,FC Kharkiv,FC Kudrivka,,
@@ -231,9 +231,9 @@
 29,29/05/2027,03:00,Polissya Zhytomyr,Karpaty Lviv,,
 29,29/05/2027,03:00,Zorya Lugansk,FK Obolon,,
 29,29/05/2027,03:00,Chernomorets Odessa,Dynamo Kyiv,,
-30,04/06/2027,03:00,Dynamo Kyiv,FC Kharkiv,,
+30,04/06/2027,03:00,FC Kharkiv,Dynamo Kyiv,,
+30,04/06/2027,03:00,FK Obolon,Karpaty Lviv,,
 30,04/06/2027,03:00,Epitsentr Kamianets-Podilskyi,Polissya Zhytomyr,,
-30,04/06/2027,03:00,Karpaty Lviv,FK Obolon,,
 30,04/06/2027,03:00,Kolos Kovalivka,FC LNZ Cherkasy,,
 30,04/06/2027,03:00,Kryvbas Kryvyi Rih,Shajtar Donetsk,,
 30,04/06/2027,03:00,FC Kudrivka,Zorya Lugansk,,

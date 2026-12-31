@@ -1,124 +1,124 @@
 ﻿matchday,date,time,home_team,away_team,result,status
-1,03/09/2026,03:00,US Biskra,JS Saoura,,
-1,03/09/2026,03:00,ASO Chlef,CR Bélouizdad,,
-1,03/09/2026,03:00,JS Kabylie,MB Rouissat,,
-1,03/09/2026,03:00,USM Khenchela,USM Alger,,
-1,03/09/2026,03:00,MC Alger,MC Oran,,
-1,03/09/2026,03:00,CR Témouchent,CS Constantine,,
-1,03/09/2026,13:00,ES Sétif,ES Ben Aknoun,,
-1,03/09/2026,15:00,JS El Biar,Olympique Akbou,,
-2,03/09/2026,03:00,MC Oran,CR Témouchent,,
-2,04/09/2026,03:00,CR Bélouizdad,ES Sétif,,
-2,04/09/2026,03:00,ES Ben Aknoun,US Biskra,,
-2,05/09/2026,03:00,CS Constantine,ASO Chlef,,
-2,05/09/2026,03:00,MB Rouissat,Olympique Akbou,,
-2,05/09/2026,03:00,USM Alger,JS El Biar,,
-2,22/09/2026,03:00,JS Kabylie,MC Alger,,
-2,22/09/2026,03:00,JS Saoura,USM Khenchela,,
-3,12/09/2026,03:00,US Biskra,CR Bélouizdad,,
-3,12/09/2026,03:00,ASO Chlef,MC Oran,,
-3,12/09/2026,03:00,JS El Biar,JS Saoura,,
-3,12/09/2026,03:00,USM Khenchela,ES Ben Aknoun,,
-3,12/09/2026,03:00,MC Alger,MB Rouissat,,
-3,12/09/2026,03:00,Olympique Akbou,USM Alger,,
-3,12/09/2026,03:00,ES Sétif,CS Constantine,,
-3,12/09/2026,03:00,CR Témouchent,JS Kabylie,,
-4,19/09/2026,03:00,CR Bélouizdad,USM Khenchela,,
-4,19/09/2026,03:00,ES Ben Aknoun,JS El Biar,,
-4,19/09/2026,03:00,CS Constantine,US Biskra,,
-4,19/09/2026,03:00,JS Kabylie,ASO Chlef,,
-4,19/09/2026,03:00,MC Alger,CR Témouchent,,
-4,19/09/2026,03:00,MC Oran,ES Sétif,,
-4,19/09/2026,03:00,MB Rouissat,USM Alger,,
-4,19/09/2026,03:00,JS Saoura,Olympique Akbou,,
-5,26/09/2026,03:00,US Biskra,MC Oran,,
-5,26/09/2026,03:00,ASO Chlef,MC Alger,,
-5,26/09/2026,03:00,JS El Biar,CR Bélouizdad,,
-5,26/09/2026,03:00,USM Khenchela,CS Constantine,,
-5,26/09/2026,03:00,Olympique Akbou,ES Ben Aknoun,,
-5,26/09/2026,03:00,ES Sétif,JS Kabylie,,
-5,26/09/2026,03:00,CR Témouchent,MB Rouissat,,
-5,26/09/2026,03:00,USM Alger,JS Saoura,,
-6,03/10/2026,03:00,CR Bélouizdad,Olympique Akbou,,
-6,03/10/2026,03:00,ES Ben Aknoun,USM Alger,,
-6,03/10/2026,03:00,CS Constantine,JS El Biar,,
-6,03/10/2026,03:00,JS Kabylie,US Biskra,,
-6,03/10/2026,03:00,MC Alger,ES Sétif,,
-6,03/10/2026,03:00,MC Oran,USM Khenchela,,
-6,03/10/2026,03:00,MB Rouissat,JS Saoura,,
-6,03/10/2026,03:00,CR Témouchent,ASO Chlef,,
-7,10/10/2026,03:00,US Biskra,MC Alger,,
-7,10/10/2026,03:00,ASO Chlef,MB Rouissat,,
-7,10/10/2026,03:00,JS El Biar,MC Oran,,
-7,10/10/2026,03:00,USM Khenchela,JS Kabylie,,
-7,10/10/2026,03:00,Olympique Akbou,CS Constantine,,
-7,10/10/2026,03:00,JS Saoura,ES Ben Aknoun,,
-7,10/10/2026,03:00,ES Sétif,CR Témouchent,,
-7,10/10/2026,03:00,USM Alger,CR Bélouizdad,,
-8,17/10/2026,03:00,CR Bélouizdad,JS Saoura,,
-8,17/10/2026,03:00,ASO Chlef,ES Sétif,,
-8,17/10/2026,03:00,CS Constantine,USM Alger,,
-8,17/10/2026,03:00,JS Kabylie,JS El Biar,,
-8,17/10/2026,03:00,MC Alger,USM Khenchela,,
-8,17/10/2026,03:00,MC Oran,Olympique Akbou,,
-8,17/10/2026,03:00,MB Rouissat,ES Ben Aknoun,,
-8,17/10/2026,03:00,CR Témouchent,US Biskra,,
-9,24/10/2026,03:00,ES Ben Aknoun,CR Bélouizdad,,
-9,24/10/2026,03:00,US Biskra,ASO Chlef,,
-9,24/10/2026,03:00,JS El Biar,MC Alger,,
-9,24/10/2026,03:00,USM Khenchela,CR Témouchent,,
-9,24/10/2026,03:00,Olympique Akbou,JS Kabylie,,
-9,24/10/2026,03:00,JS Saoura,CS Constantine,,
-9,24/10/2026,03:00,ES Sétif,MB Rouissat,,
-9,24/10/2026,03:00,USM Alger,MC Oran,,
-10,31/10/2026,03:00,ASO Chlef,USM Khenchela,,
-10,31/10/2026,03:00,CS Constantine,ES Ben Aknoun,,
-10,31/10/2026,03:00,JS Kabylie,USM Alger,,
-10,31/10/2026,03:00,MC Alger,Olympique Akbou,,
-10,31/10/2026,03:00,MC Oran,JS Saoura,,
-10,31/10/2026,03:00,MB Rouissat,CR Bélouizdad,,
-10,31/10/2026,03:00,ES Sétif,US Biskra,,
-10,31/10/2026,03:00,CR Témouchent,JS El Biar,,
-11,07/11/2026,03:00,CR Bélouizdad,CS Constantine,,
-11,07/11/2026,03:00,ES Ben Aknoun,MC Oran,,
-11,07/11/2026,03:00,US Biskra,MB Rouissat,,
-11,07/11/2026,03:00,JS El Biar,ASO Chlef,,
-11,07/11/2026,03:00,USM Khenchela,ES Sétif,,
-11,07/11/2026,03:00,Olympique Akbou,CR Témouchent,,
-11,07/11/2026,03:00,JS Saoura,JS Kabylie,,
-11,07/11/2026,03:00,USM Alger,MC Alger,,
-12,21/11/2026,03:00,US Biskra,USM Khenchela,,
-12,21/11/2026,03:00,ASO Chlef,Olympique Akbou,,
-12,21/11/2026,03:00,JS Kabylie,ES Ben Aknoun,,
-12,21/11/2026,03:00,MC Alger,JS Saoura,,
-12,21/11/2026,03:00,MC Oran,CR Bélouizdad,,
-12,21/11/2026,03:00,MB Rouissat,CS Constantine,,
-12,21/11/2026,03:00,ES Sétif,JS El Biar,,
-12,21/11/2026,03:00,CR Témouchent,USM Alger,,
-13,28/11/2026,03:00,CR Bélouizdad,JS Kabylie,,
-13,28/11/2026,03:00,ES Ben Aknoun,MC Alger,,
-13,28/11/2026,03:00,CS Constantine,MC Oran,,
-13,28/11/2026,03:00,JS El Biar,US Biskra,,
-13,28/11/2026,03:00,USM Khenchela,MB Rouissat,,
-13,28/11/2026,03:00,Olympique Akbou,ES Sétif,,
-13,28/11/2026,03:00,JS Saoura,CR Témouchent,,
-13,28/11/2026,03:00,USM Alger,ASO Chlef,,
-14,26/12/2026,03:00,US Biskra,Olympique Akbou,,
-14,26/12/2026,03:00,ASO Chlef,JS Saoura,,
-14,26/12/2026,03:00,JS Kabylie,CS Constantine,,
-14,26/12/2026,03:00,USM Khenchela,JS El Biar,,
-14,26/12/2026,03:00,MC Alger,CR Bélouizdad,,
-14,26/12/2026,03:00,MB Rouissat,MC Oran,,
-14,26/12/2026,03:00,ES Sétif,USM Alger,,
-14,26/12/2026,03:00,CR Témouchent,ES Ben Aknoun,,
-15,31/12/2026,03:00,CR Bélouizdad,CR Témouchent,,
-15,31/12/2026,03:00,ES Ben Aknoun,ASO Chlef,,
-15,31/12/2026,03:00,CS Constantine,MC Alger,,
-15,31/12/2026,03:00,JS El Biar,MB Rouissat,,
-15,31/12/2026,03:00,Olympique Akbou,USM Khenchela,,
-15,31/12/2026,03:00,MC Oran,JS Kabylie,,
-15,31/12/2026,03:00,JS Saoura,ES Sétif,,
-15,31/12/2026,03:00,USM Alger,US Biskra,,
+1,03/09/2026,03:00,ES Sétif,ES Ben Aknoun,0-1,Final
+1,03/09/2026,03:00,JS El Biar,Olympique Akbou,0-2,Final
+1,04/09/2026,03:00,USM Khenchela,USM Alger,0-0,Final
+1,04/09/2026,03:00,JS Kabylie,MB Rouissat,1-0,Final
+1,05/09/2026,03:00,CR Témouchent,CS Constantine,1-1,Final
+1,05/09/2026,03:00,ASO Chlef,CR Bélouizdad,3-3,Final
+1,22/09/2026,03:00,US Biskra,JS Saoura,0-0,Final
+1,04/11/2026,03:00,MC Alger,MC Oran,2-0,Final
+2,10/09/2026,03:00,ES Ben Aknoun,US Biskra,2-2,Final
+2,10/09/2026,03:00,USM Alger,JS El Biar,2-0,Final
+2,11/09/2026,03:00,MC Oran,CR Témouchent,2-0,Final
+2,11/09/2026,03:00,CR Bélouizdad,ES Sétif,1-0,Final
+2,12/09/2026,03:00,MB Rouissat,Olympique Akbou,2-0,Final
+2,12/09/2026,03:00,CS Constantine,ASO Chlef,3-0,Final
+2,13/11/2026,03:00,JS Saoura,USM Khenchela,1-1,Final
+2,23/11/2026,03:00,JS Kabylie,MC Alger,1-1,Final
+3,17/09/2026,03:00,US Biskra,CR Bélouizdad,0-1,Final
+3,17/09/2026,03:00,CR Témouchent,JS Kabylie,1-0,Final
+3,18/09/2026,03:00,JS El Biar,JS Saoura,4-0,Final
+3,18/09/2026,03:00,USM Khenchela,ES Ben Aknoun,1-1,Final
+3,18/09/2026,03:00,MC Alger,MB Rouissat,2-0,Final
+3,18/09/2026,03:00,ASO Chlef,MC Oran,0-1,Final
+3,19/09/2026,03:00,Olympique Akbou,USM Alger,2-3,Final
+3,19/09/2026,03:00,ES Sétif,CS Constantine,5-1,Final
+4,07/10/2026,03:00,ES Ben Aknoun,JS El Biar,2-2,Final
+4,07/10/2026,03:00,CS Constantine,US Biskra,4-0,Final
+4,07/10/2026,03:00,CR Bélouizdad,USM Khenchela,1-0,Final
+4,08/10/2026,03:00,MB Rouissat,USM Alger,1-0,Final
+4,08/10/2026,03:00,JS Saoura,Olympique Akbou,0-0,Final
+4,08/10/2026,03:00,MC Oran,ES Sétif,0-0,Final
+4,09/10/2026,03:00,JS Kabylie,ASO Chlef,1-0,Final
+4,09/10/2026,03:00,MC Alger,CR Témouchent,1-0,Final
+5,12/10/2026,03:00,JS El Biar,CR Bélouizdad,2-3,Final
+5,12/10/2026,03:00,USM Khenchela,CS Constantine,2-0,Final
+5,13/10/2026,03:00,US Biskra,MC Oran,0-1,Final
+5,13/10/2026,03:00,ASO Chlef,MC Alger,1-1,Final
+5,13/10/2026,03:00,USM Alger,JS Saoura,1-0,Final
+5,14/10/2026,03:00,ES Sétif,JS Kabylie,1-1,Final
+5,14/10/2026,03:00,CR Témouchent,MB Rouissat,0-2,Final
+5,16/10/2026,03:00,Olympique Akbou,ES Ben Aknoun,2-1,Final
+6,17/10/2026,03:00,CS Constantine,JS El Biar,2-4,Final
+6,17/10/2026,03:00,MC Oran,USM Khenchela,1-0,Final
+6,18/10/2026,03:00,JS Kabylie,US Biskra,4-1,Final
+6,18/10/2026,03:00,MB Rouissat,JS Saoura,1-0,Final
+6,18/10/2026,03:00,CR Témouchent,ASO Chlef,1-1,Final
+6,23/11/2026,03:00,ES Ben Aknoun,USM Alger,0-1,Final
+6,10/12/2026,03:00,MC Alger,ES Sétif,1-1,Final
+6,26/12/2026,03:00,CR Bélouizdad,Olympique Akbou,2-1,Final
+7,23/10/2026,03:00,JS El Biar,MC Oran,0-0,Final
+7,23/10/2026,03:00,Olympique Akbou,CS Constantine,3-0,Final
+7,24/10/2026,03:00,USM Khenchela,JS Kabylie,0-3,Final
+7,24/10/2026,03:00,ASO Chlef,MB Rouissat,1-1,Final
+7,24/10/2026,03:00,USM Alger,CR Bélouizdad,2-2,Final
+7,24/10/2026,03:00,JS Saoura,ES Ben Aknoun,0-0,Final
+7,24/10/2026,03:00,ES Sétif,CR Témouchent,1-2,Final
+7,27/10/2026,03:00,US Biskra,MC Alger,0-1,Final
+8,30/10/2026,03:00,ASO Chlef,ES Sétif,1-2,Final
+8,30/10/2026,03:00,JS Kabylie,JS El Biar,1-0,Final
+8,30/10/2026,03:00,MC Oran,Olympique Akbou,0-0,Final
+8,31/10/2026,03:00,MC Alger,USM Khenchela,2-0,Final
+8,31/10/2026,03:00,CS Constantine,USM Alger,0-2,Final
+8,31/10/2026,03:00,MB Rouissat,ES Ben Aknoun,1-1,Final
+8,02/11/2026,03:00,CR Témouchent,US Biskra,1-1,Final
+8,02/11/2026,03:00,CR Bélouizdad,JS Saoura,1-0,Final
+9,07/11/2026,03:00,Olympique Akbou,JS Kabylie,0-0,Final
+9,07/11/2026,03:00,ES Sétif,MB Rouissat,1-1,Final
+9,08/11/2026,03:00,US Biskra,ASO Chlef,0-0,Final
+9,08/11/2026,03:00,JS El Biar,MC Alger,1-0,Final
+9,08/11/2026,03:00,USM Khenchela,CR Témouchent,1-1,Final
+9,08/11/2026,03:00,ES Ben Aknoun,CR Bélouizdad,0-1,Final
+9,08/11/2026,03:00,JS Saoura,CS Constantine,1-0,Final
+9,11/12/2026,03:00,USM Alger,MC Oran,2-0,Final
+10,18/11/2026,03:00,CS Constantine,ES Ben Aknoun,1-0,Final
+10,18/11/2026,03:00,CR Témouchent,JS El Biar,0-0,Final
+10,19/11/2026,03:00,MC Alger,Olympique Akbou,0-1,Final
+10,19/11/2026,03:00,MB Rouissat,CR Bélouizdad,1-0,Final
+10,19/11/2026,03:00,JS Kabylie,USM Alger,2-0,Final
+10,20/11/2026,03:00,ASO Chlef,USM Khenchela,2-0,Final
+10,20/11/2026,03:00,ES Sétif,US Biskra,1-1,Final
+10,20/11/2026,03:00,MC Oran,JS Saoura,3-1,Final
+11,30/11/2026,03:00,US Biskra,MB Rouissat,0-0,Final
+11,30/11/2026,03:00,JS El Biar,ASO Chlef,2-0,Final
+11,30/11/2026,03:00,USM Khenchela,ES Sétif,1-1,Final
+11,01/12/2026,03:00,Olympique Akbou,CR Témouchent,2-0,Final
+11,01/12/2026,03:00,ES Ben Aknoun,MC Oran,1-0,Final
+11,01/12/2026,03:00,JS Saoura,JS Kabylie,1-0,Final
+11,25/12/2026,03:00,USM Alger,MC Alger,2-0,Final
+11,30/12/2026,03:00,CR Bélouizdad,CS Constantine,1-1,Final
+12,04/12/2026,03:00,US Biskra,USM Khenchela,0-0,Final
+12,04/12/2026,03:00,MB Rouissat,CS Constantine,0-2,Final
+12,04/12/2026,03:00,ES Sétif,JS El Biar,0-0,Final
+12,05/12/2026,03:00,ASO Chlef,Olympique Akbou,0-1,Final
+12,06/12/2026,03:00,JS Kabylie,ES Ben Aknoun,3-0,Final
+12,29/12/2026,03:00,CR Témouchent,USM Alger,2-0,Final
+12,29/12/2026,03:00,MC Alger,JS Saoura,3-3,Final
+12,22/01/2027,03:00,MC Oran,CR Bélouizdad,,
+13,14/12/2026,03:00,ES Ben Aknoun,MC Alger,0-0,Final
+13,15/12/2026,03:00,USM Alger,ASO Chlef,2-2,Final
+13,18/12/2026,03:00,Olympique Akbou,ES Sétif,2-1,Final
+13,18/12/2026,03:00,CS Constantine,MC Oran,1-0,Final
+13,18/12/2026,03:00,JS Saoura,CR Témouchent,4-1,Final
+13,19/12/2026,03:00,JS El Biar,US Biskra,0-1,Final
+13,19/12/2026,03:00,USM Khenchela,MB Rouissat,1-0,Final
+13,22/12/2026,03:00,CR Bélouizdad,JS Kabylie,1-1,Final
+14,02/01/2027,07:00,US Biskra,Olympique Akbou,,
+14,02/01/2027,07:00,MB Rouissat,MC Oran,,
+14,03/01/2027,07:00,USM Khenchela,JS El Biar,,
+14,03/01/2027,10:00,ASO Chlef,JS Saoura,,
+14,03/01/2027,10:00,CR Témouchent,ES Ben Aknoun,,
+14,03/01/2027,13:00,MC Alger,CR Bélouizdad,,
+14,04/01/2027,10:45,ES Sétif,USM Alger,,
+14,04/01/2027,12:00,JS Kabylie,CS Constantine,,
+15,09/01/2027,07:00,JS El Biar,MB Rouissat,,
+15,09/01/2027,07:00,Olympique Akbou,USM Khenchela,,
+15,10/01/2027,08:00,ES Ben Aknoun,ASO Chlef,,
+15,10/01/2027,11:00,JS Saoura,ES Sétif,,
+15,10/01/2027,13:00,MC Oran,JS Kabylie,,
+15,28/01/2027,10:45,CS Constantine,MC Alger,,
+15,28/01/2027,13:00,USM Alger,US Biskra,,
+15,31/01/2027,13:00,CR Bélouizdad,CR Témouchent,,
 16,30/01/2027,03:00,CR Bélouizdad,ASO Chlef,,
 16,30/01/2027,03:00,ES Ben Aknoun,ES Sétif,,
 16,30/01/2027,03:00,CS Constantine,CR Témouchent,,
